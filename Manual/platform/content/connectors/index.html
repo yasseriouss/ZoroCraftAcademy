@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>connectors - SWOOD Manual</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: #0a0e1a;
+    color: #e2e8f0;
+    line-height: 1.7;
+    padding: 0;
+  }
+  
+  .page-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+  }
+  
+  .page {
+    background: rgba(17, 24, 39, 0.7);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    backdrop-filter: blur(10px);
+    position: relative;
+  }
+  
+  .page-number {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(59, 130, 246, 0.15);
+    color: #60a5fa;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  
+  .page img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 1rem 0;
+    display: block;
+  }
+  
+  .page p {
+    margin-bottom: 0.75rem;
+    font-size: 0.95rem;
+    color: #cbd5e1;
+  }
+  
+  .page h1, .page h2, .page h3, .page h4 {
+    color: #f1f5f9;
+    margin: 1.5rem 0 0.75rem 0;
+  }
+  
+  .page h1 { font-size: 1.8rem; font-weight: 800; }
+  .page h2 { font-size: 1.4rem; font-weight: 700; }
+  .page h3 { font-size: 1.1rem; font-weight: 600; }
+  
+  .page table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.85rem;
+  }
+  
+  .page th, .page td {
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+  }
+  
+  .page th {
+    background: rgba(59, 130, 246, 0.1);
+    color: #60a5fa;
+    font-weight: 600;
+  }
+  
+  .page ul, .page ol {
+    margin: 0.75rem 0;
+    padding-left: 1.5rem;
+  }
+  
+  .page li {
+    margin-bottom: 0.35rem;
+    color: #cbd5e1;
+  }
+  
+  .page code {
+    background: rgba(255,255,255,0.06);
+    padding: 0.15rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+  }
+  
+  .nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(10, 14, 26, 0.95);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .nav-bar-title {
+    font-weight: 700;
+    color: #f1f5f9;
+    font-size: 0.95rem;
+  }
+  
+  .nav-bar-info {
+    color: #64748b;
+    font-size: 0.8rem;
+  }
+  
+  .toc {
+    background: rgba(17, 24, 39, 0.7);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .toc h2 {
+    color: #60a5fa;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .toc a {
+    color: #94a3b8;
+    text-decoration: none;
+    display: block;
+    padding: 0.3rem 0;
+    transition: color 0.2s;
+  }
+  
+  .toc a:hover {
+    color: #60a5fa;
+  }
+  
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 3px; }
+</style>
+</head>
+<body>
+<div class="nav-bar">
+<span class="nav-bar-title">📖 Connectors</span>
+<span class="nav-bar-info">6 pages</span>
+</div>
+<div class="page-container">
+<div class="page" id="page-1">
+<span class="page-number">Page 1</span>
+<p>Custom Connector Creation</p>
+<p>Olivier Guérin</p>
+<img alt="Page 1 Image 1" loading="lazy" src="images/page1_img1.png"/>
+<img alt="Page 1 Image 2" loading="lazy" src="images/page1_img2.png"/>
+</div>
+<div class="page" id="page-2">
+<span class="page-number">Page 2</span>
+<p>2</p>
+<p>SWOODBox Template</p>
+<p>When you create a connector the most important thing is to well understand how SWOOD</p>
+<p>will insert it. To understand how it works you can follow the next steps.</p>
+<p>In this section, we will take as an example the creation of fasten link connector:</p>
+<p>Picture 1: Fasten Link connector</p>
+<img alt="Page 2 Image 1" loading="lazy" src="images/page2_img1.png"/>
+<img alt="Page 2 Image 2" loading="lazy" src="images/page2_img2.png"/>
+</div>
+<div class="page" id="page-3">
+<span class="page-number">Page 3</span>
+<p>3</p>
+<p>SWOODBox Template</p>
+<p>1. In SWOOD Connector Library create a new Custom connector:</p>
+<p>To help you to understand, in the 3D view window turn view until it seems as what you want to</p>
+<p>make.</p>
+<p>In this example parts have been turned to seems like they will be assembled on the Picture 1: Fasten</p>
+<p>Link connector.</p>
+<p>Picture 2: Control the orientation of the coordinate system you need to use</p>
+<p>The most important point is to look at the orientation of the coordinate system in SWOOD</p>
+<p>Design.</p>
+<p>• The red axis (X) is the length of the contact surface</p>
+<p>• The green axis (Y) is the width of the contact surface</p>
+<p>• The blue axis (Z) is normal to the contact surface</p>
+<p>SWOOD coordinate System</p>
+<img alt="Page 3 Image 1" loading="lazy" src="images/page3_img1.png"/>
+<img alt="Page 3 Image 2" loading="lazy" src="images/page3_img2.png"/>
+<img alt="Page 3 Image 3" loading="lazy" src="images/page3_img3.png"/>
+</div>
+<div class="page" id="page-4">
+<span class="page-number">Page 4</span>
+<p>4</p>
+<p>SWOODBox Template</p>
+<p>2. Think about how you will need to build the SOLIDWORKS Part according the coordinate</p>
+<p>system of SWOOD connectors library</p>
+<p>If we go back on the picture of what we want to do, now we can draw the coordinate system we</p>
+<p>need to use to be sure that parts will be inserted as they need in the custom connector.</p>
+<p>Picture 3: Orientation of coordinate system to use</p>
+<p>3. Then make the SOLIDWORKS parts</p>
+<p>Design SOLIDWORKS parts which will be use as bodies to be removed.</p>
+<p>➢ Make two separated SOLIDWORKS parts: One part to be removed in panel 1 and</p>
+<p>other in panel 2.</p>
+<p>o Here we build one for the base, and another for the dowel: See on Picture 5 and</p>
+<p>6.</p>
+<p>➢ Design parts according the insertion coordinate system defined before.</p>
+<p>o Design the Base and the Dowel</p>
+<p>o The origin of the parts need to be located where the connector need to be</p>
+<p>inserted on the contact surface.</p>
+<p>X</p>
+<p>Y</p>
+<img alt="Page 4 Image 1" loading="lazy" src="images/page4_img1.png"/>
+<img alt="Page 4 Image 2" loading="lazy" src="images/page4_img2.png"/>
+<img alt="Page 4 Image 3" loading="lazy" src="images/page4_img3.png"/>
+<img alt="Page 4 Image 4" loading="lazy" src="images/page4_img4.png"/>
+</div>
+<div class="page" id="page-5">
+<span class="page-number">Page 5</span>
+<p>5</p>
+<p>SWOODBox Template</p>
+<p>Picture 4: Design of the SOLIDWORKS part for the base to be removed</p>
+<p>Picture 5: Design of the SOLIDWORKS part for the dowel to be removed</p>
+<p>Origin</p>
+<p>Origin</p>
+<img alt="Page 5 Image 1" loading="lazy" src="images/page5_img1.png"/>
+<img alt="Page 5 Image 2" loading="lazy" src="images/page5_img2.png"/>
+<img alt="Page 5 Image 3" loading="lazy" src="images/page5_img3.png"/>
+<img alt="Page 5 Image 4" loading="lazy" src="images/page5_img4.png"/>
+<img alt="Page 5 Image 5" loading="lazy" src="images/page5_img5.png"/>
+</div>
+<div class="page" id="page-6">
+<span class="page-number">Page 6</span>
+<p>6</p>
+<p>SWOODBox Template</p>
+<p>Picture 6: Origin of connector</p>
+<p>4. In the new custom connector which was created in the SWOOD connector library, add the</p>
+<p>new bodies: one for the base and the other one for the dowel</p>
+<p>Picture 7: Add new bodies</p>
+<p>➢ Choose which part need to be removed by the part. To do this, look at the color of the part in</p>
+<p>the 3D view window: red part is part 1, yelow is part 2.</p>
+<p>➢ This is also link with the text color.</p>
+<p>Origin point of connector</p>
+<img alt="Page 6 Image 1" loading="lazy" src="images/page6_img1.png"/>
+<img alt="Page 6 Image 2" loading="lazy" src="images/page6_img2.png"/>
+<img alt="Page 6 Image 3" loading="lazy" src="images/page6_img3.png"/>
+<img alt="Page 6 Image 4" loading="lazy" src="images/page6_img4.png"/>
+</div>
+</div>
+</body>
+</html>

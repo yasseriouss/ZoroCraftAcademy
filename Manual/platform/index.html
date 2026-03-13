@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SWOOD Learning Platform - Master SolidWorks SWOOD plugin with structured modules, progress tracking, and bilingual support."
+    />
+    <title>SWOOD Learning Platform</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Background -->
+    <div class="bg-decoration">
+      <div class="bg-orb bg-orb-1"></div>
+      <div class="bg-orb bg-orb-2"></div>
+      <div class="bg-orb bg-orb-3"></div>
+    </div>
+    <div class="grid-pattern"></div>
+
+    <!-- Landing Content -->
+    <div class="landing-container">
+      <!-- Logo -->
+      <div class="landing-logo">
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="80" height="80" rx="20" fill="url(#logoGrad)" />
+          <path
+            d="M22 52 L32 28 L40 44 L48 28 L58 52"
+            stroke="white"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"
+          />
+          <path
+            d="M20 58 L60 58"
+            stroke="rgba(255,255,255,0.4)"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+          <defs>
+            <linearGradient id="logoGrad" x1="0" y1="0" x2="80" y2="80">
+              <stop offset="0%" stop-color="#3b82f6" />
+              <stop offset="100%" stop-color="#06b6d4" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <!-- Title -->
+      <h1 class="landing-title">SWOOD Learning</h1>
+      <p class="landing-subtitle">
+        Master the SWOOD plugin for SolidWorks with structured modules, progress
+        tracking, and self-assessment quizzes.
+      </p>
+
+      <!-- Language Selection Cards -->
+      <div class="lang-cards">
+        <!-- English Card -->
+        <a href="en.html" class="lang-card en-card" id="lang-en">
+          <span class="lang-card-flag">🇬🇧</span>
+          <h2 class="lang-card-title">English</h2>
+          <p class="lang-card-desc">
+            Learn SWOOD with the complete English curriculum, tutorials, and
+            quizzes.
+          </p>
+          <div class="arrow-icon">→</div>
+        </a>
+
+        <!-- Arabic Card -->
+        <a href="ar.html" class="lang-card ar-card" id="lang-ar">
+          <span class="lang-card-flag">🇸🇦</span>
+          <h2
+            class="lang-card-title"
+            style="font-family: &quot;Cairo&quot;, sans-serif"
+          >
+            العربية
+          </h2>
+          <p
+            class="lang-card-desc"
+            style="font-family: &quot;Cairo&quot;, sans-serif"
+          >
+            تعلّم SWOOD بالعربية مع منهج كامل ودروس واختبارات تقييم ذاتي.
+          </p>
+          <div class="arrow-icon">←</div>
+        </a>
+      </div>
+
+      <!-- Overall Progress -->
+      <div class="landing-progress" id="landing-progress">
+        <div class="landing-progress-label">Overall Progress</div>
+        <div class="landing-progress-bar-container">
+          <div class="landing-progress-bar" id="landing-progress-bar"></div>
+        </div>
+        <div class="landing-progress-text" id="landing-progress-text">0%</div>
+      </div>
+    </div>
+
+    <script src="js/shared.js"></script>
+    <script>
+      // Update overall progress on landing page
+      document.addEventListener("DOMContentLoaded", () => {
+        const pct = getOverallProgress();
+        const bar = document.getElementById("landing-progress-bar");
+        const text = document.getElementById("landing-progress-text");
+
+        if (bar) {
+          setTimeout(() => {
+            bar.style.width = pct + "%";
+          }, 300);
+        }
+        if (text) {
+          text.textContent = pct + "%";
+        }
+      });
+    </script>
+  </body>
+</html>
