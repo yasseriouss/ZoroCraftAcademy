@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>swoodbox - SWOOD Manual</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: #0a0e1a;
+    color: #e2e8f0;
+    line-height: 1.7;
+    padding: 0;
+  }
+  
+  .page-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+  }
+  
+  .page {
+    background: rgba(17, 24, 39, 0.7);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    backdrop-filter: blur(10px);
+    position: relative;
+  }
+  
+  .page-number {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(59, 130, 246, 0.15);
+    color: #60a5fa;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  
+  .page img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 1rem 0;
+    display: block;
+  }
+  
+  .page p {
+    margin-bottom: 0.75rem;
+    font-size: 0.95rem;
+    color: #cbd5e1;
+  }
+  
+  .page h1, .page h2, .page h3, .page h4 {
+    color: #f1f5f9;
+    margin: 1.5rem 0 0.75rem 0;
+  }
+  
+  .page h1 { font-size: 1.8rem; font-weight: 800; }
+  .page h2 { font-size: 1.4rem; font-weight: 700; }
+  .page h3 { font-size: 1.1rem; font-weight: 600; }
+  
+  .page table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.85rem;
+  }
+  
+  .page th, .page td {
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+  }
+  
+  .page th {
+    background: rgba(59, 130, 246, 0.1);
+    color: #60a5fa;
+    font-weight: 600;
+  }
+  
+  .page ul, .page ol {
+    margin: 0.75rem 0;
+    padding-left: 1.5rem;
+  }
+  
+  .page li {
+    margin-bottom: 0.35rem;
+    color: #cbd5e1;
+  }
+  
+  .page code {
+    background: rgba(255,255,255,0.06);
+    padding: 0.15rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+  }
+  
+  .nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(10, 14, 26, 0.95);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .nav-bar-title {
+    font-weight: 700;
+    color: #f1f5f9;
+    font-size: 0.95rem;
+  }
+  
+  .nav-bar-info {
+    color: #64748b;
+    font-size: 0.8rem;
+  }
+  
+  .toc {
+    background: rgba(17, 24, 39, 0.7);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .toc h2 {
+    color: #60a5fa;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .toc a {
+    color: #94a3b8;
+    text-decoration: none;
+    display: block;
+    padding: 0.3rem 0;
+    transition: color 0.2s;
+  }
+  
+  .toc a:hover {
+    color: #60a5fa;
+  }
+  
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 3px; }
+</style>
+</head>
+<body>
+<div class="nav-bar">
+<span class="nav-bar-title">📖 Swoodbox</span>
+<span class="nav-bar-info">24 pages</span>
+</div>
+<div class="page-container">
+<div class="page" id="page-1">
+<span class="page-number">Page 1</span>
+<p>SWOOD – Simplified approach</p>
+<p>for SWOODBox</p>
+<p>Olivier Guérin</p>
+<img alt="Page 1 Image 1" loading="lazy" src="images/page1_img1.png"/>
+<img alt="Page 1 Image 2" loading="lazy" src="images/page1_img2.png"/>
+</div>
+<div class="page" id="page-2">
+<span class="page-number">Page 2</span>
+<p>2</p>
+<p>Simplified approach for SWOODBox</p>
+<p>Main point : Detail fundamentals principles and uses of SWOODBox in a simplified approach</p>
+<p>I.</p>
+<p>SWOOBox uses</p>
+<p>II.</p>
+<p>Prerequisites</p>
+<p>Use a template of SWOODBox including all the offset pre-configured</p>
+<p>SWOODBox</p>
+<p>as a way to</p>
+<p>...</p>
+<p>Insert</p>
+<p>parametric</p>
+<p>components</p>
+<p>Drive</p>
+<p>SOLIDWORKS</p>
+<p>Create</p>
+<p>machinings</p>
+<p>Create</p>
+<p>customized</p>
+<p>rules</p>
+<img alt="Page 2 Image 1" loading="lazy" src="images/page2_img1.png"/>
+<img alt="Page 2 Image 2" loading="lazy" src="images/page2_img2.png"/>
+</div>
+<div class="page" id="page-3">
+<span class="page-number">Page 3</span>
+<p>3</p>
+<p>Simplified approach for SWOODBox</p>
+<p>➢ This template can be done as a method to create a new template.</p>
+<p>➢ All the offset planes should be set to the inside direction.</p>
+<p>➢ It need to include:</p>
+<p>o All the planes resulting from an offset of the SWOODBox planes</p>
+<p>o All the parameters set as “not exposed” to control the offset dimension of the planes</p>
+<img alt="Page 3 Image 1" loading="lazy" src="images/page3_img1.png"/>
+<img alt="Page 3 Image 2" loading="lazy" src="images/page3_img2.png"/>
+</div>
+<div class="page" id="page-4">
+<span class="page-number">Page 4</span>
+<p>4</p>
+<p>Simplified approach for SWOODBox</p>
+<p>III.</p>
+<p>SWOODBox Simple Shelve</p>
+<p>1. Role of the SWOODBox Simple Shelve</p>
+<p>2. Create a new SWOODBox using the template with offset planes</p>
+<p>3. Change the value of the offsets to create the gap between the shelve and the frame</p>
+<p>Set the following values to create the gap:</p>
+<p>•</p>
+<p>Offset Back:</p>
+<p>0 mm</p>
+<p>•</p>
+<p>Offset Bottom: 0 mm</p>
+<p>•</p>
+<p>Offset Top:</p>
+<p>0 mm</p>
+<p>•</p>
+<p>Offset Front:  1 mm</p>
+<p>•</p>
+<p>Offset Right:</p>
+<p>0.5 mm</p>
+<p>•</p>
+<p>Offset Left:</p>
+<p>0.5 mm</p>
+<p>4. Hide the main planes and display only the “OFFSET_PLANES” to be sure to insert</p>
+<p>components using them</p>
+<p>5. Set exposed the offset parameters which will be used</p>
+<p>•</p>
+<p>Offset Back:</p>
+<p>0 mm</p>
+<p>•</p>
+<p>Offset Bottom: 0 mm</p>
+<p>•</p>
+<p>Offset Top:</p>
+<p>0 mm</p>
+<p>•</p>
+<p>Offset Front:  1 mm</p>
+<p>•</p>
+<p>Offset Right:  0.5 mm</p>
+<p>•</p>
+<p>Offset Left:</p>
+<p>0.5 mm</p>
+<p>Parameters to be exposed</p>
+<img alt="Page 4 Image 1" loading="lazy" src="images/page4_img1.png"/>
+<img alt="Page 4 Image 2" loading="lazy" src="images/page4_img2.png"/>
+<img alt="Page 4 Image 3" loading="lazy" src="images/page4_img3.png"/>
+<img alt="Page 4 Image 4" loading="lazy" src="images/page4_img4.png"/>
+</div>
+<div class="page" id="page-5">
+<span class="page-number">Page 5</span>
+<p>5</p>
+<p>Simplified approach for SWOODBox</p>
+<p>6. Insert a panel between the offset planes</p>
+<p>7. Test the SWOODBox and show that the panel size follow now the SWOODBox size</p>
+<p>✓ SWOODBox as a way to Insert parametric components</p>
+<p>8. Create a sketch in the part to define the position of the 3 holes</p>
+<p>Take care to constraint sketches only using planes or sketches. Do not use faces and edges.</p>
+<p>Hide solid bodies and display extrusion sketch to be sure to define position of 3 holes using planes or</p>
+<p>sketches.</p>
+<img alt="Page 5 Image 1" loading="lazy" src="images/page5_img1.png"/>
+<img alt="Page 5 Image 2" loading="lazy" src="images/page5_img2.png"/>
+<img alt="Page 5 Image 3" loading="lazy" src="images/page5_img3.png"/>
+</div>
+<div class="page" id="page-6">
+<span class="page-number">Page 6</span>
+<p>6</p>
+<p>Simplified approach for SWOODBox</p>
+<p>Use sketch points to define the position of the holes.</p>
+<p>9. Create machining using the sketches</p>
+<p>Define a new drilling pattern:</p>
+<img alt="Page 6 Image 1" loading="lazy" src="images/page6_img1.png"/>
+<img alt="Page 6 Image 2" loading="lazy" src="images/page6_img2.png"/>
+<img alt="Page 6 Image 3" loading="lazy" src="images/page6_img3.png"/>
+<img alt="Page 6 Image 4" loading="lazy" src="images/page6_img4.png"/>
+</div>
+<div class="page" id="page-7">
+<span class="page-number">Page 7</span>
+<p>7</p>
+<p>Simplified approach for SWOODBox</p>
+<p>Declare the machining definition:</p>
+<p>Apply the machining on SWOODBox faces:</p>
+<img alt="Page 7 Image 1" loading="lazy" src="images/page7_img1.png"/>
+<img alt="Page 7 Image 2" loading="lazy" src="images/page7_img2.png"/>
+<img alt="Page 7 Image 3" loading="lazy" src="images/page7_img3.png"/>
+</div>
+<div class="page" id="page-8">
+<span class="page-number">Page 8</span>
+<p>8</p>
+<p>Simplified approach for SWOODBox</p>
+<p>10. Test the SWOODBox including the machining</p>
+<p>✓ SWOODBox as a way to Create machinings</p>
+<img alt="Page 8 Image 1" loading="lazy" src="images/page8_img1.png"/>
+<img alt="Page 8 Image 2" loading="lazy" src="images/page8_img2.png"/>
+</div>
+<div class="page" id="page-9">
+<span class="page-number">Page 9</span>
+<p>9</p>
+<p>Simplified approach for SWOODBox</p>
+<p>11. Now link the position of the shelve with a new parameter</p>
+<img alt="Page 9 Image 1" loading="lazy" src="images/page9_img1.png"/>
+<img alt="Page 9 Image 2" loading="lazy" src="images/page9_img2.png"/>
+<img alt="Page 9 Image 3" loading="lazy" src="images/page9_img3.png"/>
+</div>
+<div class="page" id="page-10">
+<span class="page-number">Page 10</span>
+<p>10</p>
+<p>Simplified approach for SWOODBox</p>
+<p>12. Test the SWOODBox with the possibility to drive the shelve position</p>
+<p>Change the values of shelve position, to show the possibility to drive it!</p>
+<p>✓ SWOODBox as a way to Drive SOLIDWORKS features</p>
+<img alt="Page 10 Image 1" loading="lazy" src="images/page10_img1.png"/>
+<img alt="Page 10 Image 2" loading="lazy" src="images/page10_img2.png"/>
+</div>
+<div class="page" id="page-11">
+<span class="page-number">Page 11</span>
+<p>11</p>
+<p>Simplified approach for SWOODBox</p>
+<p>13. Create a new parameter to catch the thickness of the shelve</p>
+<p>This parameter don’t need to be exposed and to drive the thickness because it’s just to pick the</p>
+<p>value.</p>
+<p>14. Use the script to center the shelve position</p>
+<img alt="Page 11 Image 1" loading="lazy" src="images/page11_img1.png"/>
+<img alt="Page 11 Image 2" loading="lazy" src="images/page11_img2.png"/>
+<img alt="Page 11 Image 3" loading="lazy" src="images/page11_img3.png"/>
+</div>
+<div class="page" id="page-12">
+<span class="page-number">Page 12</span>
+<p>12</p>
+<p>Simplified approach for SWOODBox</p>
+<p>IV.</p>
+<p>SWOODBox Grooved Back</p>
+<p>1. Role of the SWOODBox Grooved Back</p>
+<p>•</p>
+<p>Insert the back panel into the frame</p>
+<p>•</p>
+<p>Adapt the size of the back panel</p>
+<p>according the size of the frame</p>
+<p>•</p>
+<p>Create the groove into the parts of</p>
+<p>the frame</p>
+<img alt="Page 12 Image 1" loading="lazy" src="images/page12_img1.png"/>
+<img alt="Page 12 Image 2" loading="lazy" src="images/page12_img2.png"/>
+<img alt="Page 12 Image 3" loading="lazy" src="images/page12_img3.png"/>
+</div>
+<div class="page" id="page-13">
+<span class="page-number">Page 13</span>
+<p>13</p>
+<p>Simplified approach for SWOODBox</p>
+<p>2. Create a new SWOODBox using the template with offset planes</p>
+<p>3. Flip the offset planes if needed to the correct direction</p>
+<p>4. Change the value of the offsets to create the extension of the back into the frame</p>
+<p>Set the following values to create the extension:</p>
+<p>•</p>
+<p>Offset Back:</p>
+<p>10 mm</p>
+<p>•</p>
+<p>Offset Bottom: 10 mm</p>
+<p>•</p>
+<p>Offset Top:</p>
+<p>10 mm</p>
+<p>•</p>
+<p>Offset Front:  0 mm</p>
+<p>•</p>
+<p>Offset Right:</p>
+<p>10 mm</p>
+<p>•</p>
+<p>Offset Left:</p>
+<p>10 mm</p>
+<img alt="Page 13 Image 1" loading="lazy" src="images/page13_img1.png"/>
+<img alt="Page 13 Image 2" loading="lazy" src="images/page13_img2.png"/>
+</div>
+<div class="page" id="page-14">
+<span class="page-number">Page 14</span>
+<p>14</p>
+<p>Simplified approach for SWOODBox</p>
+<p>5. Hide the main planes and display only the “OFFSET_PLANES” to be sure to insert</p>
+<p>components using them</p>
+<p>6. Set exposed the offset parameters which will be used</p>
+<p>•</p>
+<p>Offset Back:</p>
+<p>10 mm</p>
+<p>•</p>
+<p>Offset Bottom: 10 mm</p>
+<p>•</p>
+<p>Offset Top:</p>
+<p>10 mm</p>
+<p>•</p>
+<p>Offset Front:  0 mm</p>
+<p>•</p>
+<p>Offset Right:  10 mm</p>
+<p>•</p>
+<p>Offset Left:</p>
+<p>10 mm</p>
+<p>Parameters to be exposed</p>
+<img alt="Page 14 Image 1" loading="lazy" src="images/page14_img1.png"/>
+<img alt="Page 14 Image 2" loading="lazy" src="images/page14_img2.png"/>
+<img alt="Page 14 Image 3" loading="lazy" src="images/page14_img3.png"/>
+<img alt="Page 14 Image 4" loading="lazy" src="images/page14_img4.png"/>
+</div>
+<div class="page" id="page-15">
+<span class="page-number">Page 15</span>
+<p>15</p>
+<p>Simplified approach for SWOODBox</p>
+<p>7. Insert a panel between the offset planes</p>
+<p>8. Test the SWOODBox and show that the panel size follow now the SWOODBox size</p>
+<p>✓ SWOODBox as a way to Insert parametric components</p>
+<img alt="Page 15 Image 1" loading="lazy" src="images/page15_img1.png"/>
+<img alt="Page 15 Image 2" loading="lazy" src="images/page15_img2.png"/>
+</div>
+<div class="page" id="page-16">
+<span class="page-number">Page 16</span>
+<p>16</p>
+<p>Simplified approach for SWOODBox</p>
+<p>9. Create top sketch in the assembly for the grooves</p>
+<p>Take care to constraint sketches only using planes: of SWOODBox and of the part.</p>
+<img alt="Page 16 Image 1" loading="lazy" src="images/page16_img1.png"/>
+<img alt="Page 16 Image 2" loading="lazy" src="images/page16_img2.png"/>
+</div>
+<div class="page" id="page-17">
+<span class="page-number">Page 17</span>
+<p>17</p>
+<p>Simplified approach for SWOODBox</p>
+<p>10. Create sides sketch in the assembly for the grooves</p>
+<img alt="Page 17 Image 1" loading="lazy" src="images/page17_img1.png"/>
+<img alt="Page 17 Image 2" loading="lazy" src="images/page17_img2.png"/>
+</div>
+<div class="page" id="page-18">
+<span class="page-number">Page 18</span>
+<p>18</p>
+<p>Simplified approach for SWOODBox</p>
+<p>11. Create machining using the sketches</p>
+<p>12. Test the SWOODBox including the machining</p>
+<img alt="Page 18 Image 1" loading="lazy" src="images/page18_img1.png"/>
+<img alt="Page 18 Image 2" loading="lazy" src="images/page18_img2.png"/>
+</div>
+<div class="page" id="page-19">
+<span class="page-number">Page 19</span>
+<p>19</p>
+<p>Simplified approach for SWOODBox</p>
+<p>✓ SWOODBox as a way to Create machinings</p>
+<p>13. Now link the extension of the side groove with a new parameter</p>
+<img alt="Page 19 Image 1" loading="lazy" src="images/page19_img1.png"/>
+<img alt="Page 19 Image 2" loading="lazy" src="images/page19_img2.png"/>
+</div>
+<div class="page" id="page-20">
+<span class="page-number">Page 20</span>
+<p>20</p>
+<p>Simplified approach for SWOODBox</p>
+<p>14. Test the SWOODBox with the possibility to drive the groove extension</p>
+<p>Change the values of groove extensions : bottom and top, to show the possibility to drive it!</p>
+<p>Select the dimension to make the</p>
+<p>link between the SWOODBox</p>
+<p>parameter and SOLIDWORKS</p>
+<img alt="Page 20 Image 1" loading="lazy" src="images/page20_img1.png"/>
+<img alt="Page 20 Image 2" loading="lazy" src="images/page20_img2.png"/>
+<img alt="Page 20 Image 3" loading="lazy" src="images/page20_img3.png"/>
+</div>
+<div class="page" id="page-21">
+<span class="page-number">Page 21</span>
+<p>21</p>
+<p>Simplified approach for SWOODBox</p>
+<p>✓ SWOODBox as a way to Drive SOLIDWORKS features</p>
+<p>15. Create a parameter to choose the type of insertion: extended or stopped</p>
+<img alt="Page 21 Image 1" loading="lazy" src="images/page21_img1.png"/>
+<img alt="Page 21 Image 2" loading="lazy" src="images/page21_img2.png"/>
+</div>
+<div class="page" id="page-22">
+<span class="page-number">Page 22</span>
+<p>22</p>
+<p>Simplified approach for SWOODBox</p>
+<p>List of choices to create:</p>
+<p>16. Using those choices create a script to control groove extension according the type of</p>
+<p>insertion</p>
+<img alt="Page 22 Image 1" loading="lazy" src="images/page22_img1.png"/>
+<img alt="Page 22 Image 2" loading="lazy" src="images/page22_img2.png"/>
+<img alt="Page 22 Image 3" loading="lazy" src="images/page22_img3.png"/>
+<img alt="Page 22 Image 4" loading="lazy" src="images/page22_img4.png"/>
+</div>
+<div class="page" id="page-23">
+<span class="page-number">Page 23</span>
+<p>23</p>
+<p>Simplified approach for SWOODBox</p>
+<p>17. Test the SWOODBox include the script with the choice of type of insertion</p>
+<p>Figure 1: Insertion stopped</p>
+<p>Figure 2: Insertion extended</p>
+<p>✓ SWOODBox as a way to Create customized rules</p>
+<p>18. Complete the script with:</p>
+<p>•</p>
+<p>A message to inform the user</p>
+<p>•</p>
+<p>Comments</p>
+<img alt="Page 23 Image 1" loading="lazy" src="images/page23_img1.png"/>
+<img alt="Page 23 Image 2" loading="lazy" src="images/page23_img2.png"/>
+<img alt="Page 23 Image 3" loading="lazy" src="images/page23_img3.png"/>
+<img alt="Page 23 Image 4" loading="lazy" src="images/page23_img4.png"/>
+</div>
+<div class="page" id="page-24">
+<span class="page-number">Page 24</span>
+<p>24</p>
+<p>Simplified approach for SWOODBox</p>
+<p>19.  Test the final SWOODBox in a frame, and show you can turn it according the sides or</p>
+<p>transoms priority</p>
+<p>Figure 3: Insertion in a frame with sides</p>
+<p>extended</p>
+<p>Figure 4: Insertion in a frame with transoms extended</p>
+<p>Figure 5: In case of transoms priority use rotation of SWOODBox</p>
+<p>to extend groove on transoms</p>
+<img alt="Page 24 Image 1" loading="lazy" src="images/page24_img1.png"/>
+<img alt="Page 24 Image 2" loading="lazy" src="images/page24_img2.png"/>
+<img alt="Page 24 Image 3" loading="lazy" src="images/page24_img3.png"/>
+<img alt="Page 24 Image 4" loading="lazy" src="images/page24_img4.png"/>
+</div>
+</div>
+</body>
+</html>

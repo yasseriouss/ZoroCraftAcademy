@@ -1,0 +1,331 @@
+<section class="manual-page" id="page-1">
+<h1>SWOODCam Nesting 2017</h1>
+</section>
+
+<section class="manual-page" id="page-2">
+<h2>Table of contents</h2>
+<p class="toc-row"><span class="toc-title">SWOODCam Nesting</span><span class="toc-page">1</span></p>
+<p class="toc-row"><span class="toc-title">SWOODCam – NESTING 2016</span><span class="toc-page">3</span></p>
+<p class="toc-row toc-sub"><span class="toc-title">1. Activation</span><span class="toc-page">3</span></p>
+<p class="toc-row toc-sub"><span class="toc-title">2. Complete SWOODCam Nesting integration in SolidWorks</span><span class="toc-page">3</span></p>
+<p class="toc-row toc-sub"><span class="toc-title">3. Board Library configuration</span><span class="toc-page">5</span></p>
+<p class="toc-row toc-sub"><span class="toc-title">4. Conception of a new nesting project</span><span class="toc-page">7</span></p>
+<p class="toc-row toc-sub-item"><span class="toc-title">a) File Importation</span><span class="toc-page">7</span></p>
+<p class="toc-row toc-sub-item"><span class="toc-title">b) Nesting assembly parameters</span><span class="toc-page">8</span></p>
+<p class="toc-row toc-sub-item"><span class="toc-title">c) Changing the default Nesting assembly parameters</span><span class="toc-page">11</span></p>
+<p class="toc-row toc-sub-item"><span class="toc-title">d) Parts parameters</span><span class="toc-page">12</span></p>
+<p class="toc-row"><span class="toc-title">Additional information</span><span class="toc-page">14</span></p>
+<p class="toc-row toc-sub"><span class="toc-title">1. Contacts</span><span class="toc-page">14</span></p>
+<p class="toc-row toc-sub"><span class="toc-title">2. Internet Links</span><span class="toc-page">14</span></p>
+</section>
+
+<section class="manual-page" id="page-3">
+<h2>SWOODCam – NESTING 2017</h2>
+
+<h2>1. Activation</h2>
+<p>At the first launch, SWOODCam Nesting license must be activated. To do that, you have two options:</p>
+<ul>
+<li><strong>Activate the product now:</strong> Select "I want to register my SWOOD product … Now", enter your Serial number and a valid email address.</li>
+<li><strong>Activate the product later:</strong> Select "I want to register my SWOOD product … Later" and you are able to use a trial for 30 days.</li>
+</ul>
+
+<h2>2. Complete SWOODCam Nesting integration in SolidWorks</h2>
+<p>You can reach the Nesting module through the "Tools" tab of SolidWorks (FIGURE 1: NESTING MODULE ACCESS).</p>
+<figure>
+<img alt="Nesting Module Access" loading="lazy" src="content/nesting/images/p3_img4.png"/>
+<figcaption>FIGURE 1: NESTING MODULE ACCESS</figcaption>
+</figure>
+<p>The whole configuration of the nesting will be set in only one window (FIGURE 2: NESTING INTERFACE PRESENTATION).</p>
+</section>
+
+<section class="manual-page" id="page-4">
+<figure>
+<img alt="Nesting Interface Presentation" loading="lazy" src="content/nesting/images/p4_img2.png"/>
+<figcaption>FIGURE 2: NESTING INTERFACE PRESENTATION</figcaption>
+</figure>
+<p>There are three main panes in this window:</p>
+<ul>
+<li><strong>The Nesting tree view</strong> is the pane where all the Nesting assemblies will be defined. In the <strong>Source files</strong>, you will add parts or assemblies from SolidWorks project(s). Then the software will recognize automatically <strong>all the Parts for nesting</strong> <strong>based on the Boards</strong> you have selected for the nesting. You can <strong>Group</strong> assemblies to be nested in the same sheet.</li>
+<li><strong>The Nesting parameters</strong> refers to all the parameters you will be able to set for <strong>Nesting assemblies</strong>, <strong>Source files</strong>, <strong>Parts for nesting</strong>, <strong>Groups</strong> and <strong>Boards</strong>.</li>
+<li><strong>The Nesting results pane</strong> will visually show you all the Boards and the Parts for nesting inside, nested according to your parameters. This area will refresh after every rebuilding.</li>
+</ul>
+<p>The toolbar on the top, with the first four tabs, allows us to manage Nesting files. <strong>As SolidWorks, it contains a rebuild tab that will refresh the Nesting results pane. The "?" tab is dealing with</strong> SWOODCam Nesting License.</p>
+</section>
+
+<section class="manual-page" id="page-5">
+<h2>3. Board Library configuration</h2>
+<p><strong>The first step of a Nesting project is to create your own Board Library</strong>. This step needs to be done first because the automatic recognition of the Parts for nesting is based on the boards you have in your library.</p>
+<figure>
+<img alt="Board Library Command" loading="lazy" src="content/nesting/images/p5_img9.png"/>
+<figcaption>FIGURE 3: BOARD LIBRARY COMMAND</figcaption>
+</figure>
+<p>You can reach the Board Library from the Nesting interface (FIGURE 3: BOARD LIBRARY COMMAND).</p>
+<figure>
+<img alt="Board Library Configuration" loading="lazy" src="content/nesting/images/p5_img10.png"/>
+</figure>
+<p><strong>The Board Library Configuration</strong> (FIGURE 4: BOARD LIBRARY CONFIGURATION) window is divided in two panes:</p>
+<ul>
+<li><strong>The Board tree view</strong> shows all the boards you have created. <strong>To create a new Library, select Boards</strong> and do a right click <strong>on it to select the new</strong> command.</li>
+<li><strong>The Board parameters pane</strong> allows you to best define your board characteristics. This pane is also divided in "sub-panes":
+<ul>
+<li><strong>Generalities:</strong> This is the place you refer the Name of the board, its Description (if needed) and its Reference (for the report).</li>
+<li><strong>Dimensions:</strong> Here are set the raw Dimensions (length, width and thickness) of the panel.</li>
+<li><strong>Others:</strong> You need to set the right Quantity of this specific panel you have in your stock for the software to know how many it can use in the nesting. You can also set <strong>a surface Cost</strong> if you want to know the final cost in the report.</li>
+<li><strong>Materials:</strong> The Material is the SolidWorks material given to the part. Its name is important for the part to be taken into account in the nesting calculation. For SWOOD Design users, all the materials saved in your SWOOD library can be selected in the drop-down window.</li>
+</ul>
+</li>
+</ul>
+<figure>
+<img alt="Board Library Configuration Window" loading="lazy" src="content/nesting/images/p5_img1.png"/>
+<figcaption>FIGURE 4: BOARD LIBRARY CONFIGURATION</figcaption>
+</figure>
+</section>
+
+<section class="manual-page" id="page-6">
+<p><strong>If the Grain is set to "none"</strong> that means the board has no grain orientation. The other two modes are "Horizontal" and "Vertical" (FIGURE 5: BOARD GRAIN ORIENTATION) and are used with laminate or with solid wood panels for example.</p>
+<figure>
+<img alt="Board Grain Orientation" loading="lazy" src="content/nesting/images/p6_img9.png"/>
+<figcaption>FIGURE 5: BOARD GRAIN ORIENTATION</figcaption>
+</figure>
+<ul>
+<li><strong>Supplier:</strong> Information linked to the supply chain (ERP for example).</li>
+<li><strong>Nesting:</strong> This is the place you need to set the Nesting parameters for the selected board.</li>
+</ul>
+<figure>
+<img alt="Board Nesting Parameters" loading="lazy" src="content/nesting/images/p6_img14.png"/>
+</figure>
+<p><strong>First you must set the Offset</strong> you want from the hedges of your board to your nested parts (FIGURE 6: BOARD NESTING OFFSET). This option is useful if your board's hedges are bumped and they need a clean hedge trim.</p>
+<p><strong>After that you select the Corner</strong> of your board to set as an origin of nesting (FIGURE 7: BOARD NESTING CORNER).</p>
+<p><strong>The Direction (X or Y)</strong> refers to the direction you want to save most of the offcut (FIGURE 8: BOARD NESTING DIRECTION).</p>
+<p><strong>The Default priority must be higher for the boards with the same material but different sizes.</strong> For example, if you want to use one kind of panel, but first the offcut boards (priority 2) before using entire boards (priority 1).</p>
+<figure>
+<img alt="Board Nesting Offset" loading="lazy" src="content/nesting/images/p6_img10.png"/>
+<figcaption>FIGURE 6: BOARD NESTING OFFSET</figcaption>
+</figure>
+<figure>
+<img alt="Board Nesting Corner" loading="lazy" src="content/nesting/images/p6_img11.png"/>
+<figcaption>FIGURE 7: BOARD NESTING CORNER</figcaption>
+</figure>
+<figure>
+<img alt="Board Nesting Direction" loading="lazy" src="content/nesting/images/p6_img12.png"/>
+<figcaption>FIGURE 8: BOARD NESTING DIRECTION</figcaption>
+</figure>
+<p><strong>Choosing one or several Not allowed machines</strong> for a board forbids the utilization of this board in a Nesting project with the selected machine(s).</p>
+<p><strong>Finally, the three first tabs in the toolbar are used to manage the Boards (New, Save and Delete). The fourth tab is used to add Extended properties</strong> into the Board parameters (FIGURE 9: EXTENDED PROPERTIES).</p>
+<figure>
+<img alt="Extended Properties" loading="lazy" src="content/nesting/images/p6_img2.png"/>
+<figcaption>FIGURE 9: EXTENDED PROPERTIES</figcaption>
+</figure>
+</section>
+
+<section class="manual-page" id="page-7">
+<figure>
+<img alt="Properties Definition" loading="lazy" src="content/nesting/images/p7_img5.png"/>
+</figure>
+<p>Once you have filled the specifications of the extended <strong>property and checked the Properties Definition window you can see it added in the Board parameters of the Board library configuration window, in the sub-pane Extended properties</strong> (FIGURE 10: ADDED EXTENDED PROPERTY).</p>
+<figure>
+<img alt="Added Extended Property" loading="lazy" src="content/nesting/images/p7_img5.png"/>
+<figcaption>FIGURE 10: ADDED EXTENDED PROPERTY</figcaption>
+</figure>
+<p>At the right bottom, the arrow is used to transform the nesting results into a new SOLIDWORKS Assembly where every nested board is a Phase.</p>
+
+<h2>4. Conception of a new nesting project</h2>
+<p>In this section, we are going to see the whole process for a new nesting project.</p>
+
+<h3>a) File Importation</h3>
+<p>The first step of a nesting project, is to import a SolidWorks file (assembly or part) (FIGURE 11: ADDING SOURCE FILES).</p>
+<p>In order to do that you must:</p>
+<ol>
+<li>Right click on Source file in the nesting interface</li>
+<li>Click on "Add source file"</li>
+<li>Go on the CAD location for your nesting project, and you can select assemblies or parts</li>
+<li>Finally click on "Open"</li>
+</ol>
+<figure>
+<img alt="Adding Source Files" loading="lazy" src="content/nesting/images/p7_img6.png"/>
+<figcaption>FIGURE 11: ADDING SOURCE FILES</figcaption>
+</figure>
+<p>Once the first step done, your Nesting tree view should look like (FIGURE 12: NESTING TREE VIEW OF PROJECT).</p>
+</section>
+
+<section class="manual-page" id="page-8">
+<figure>
+<img alt="Nesting Tree View of Project" loading="lazy" src="content/nesting/images/p8_img8.png"/>
+<figcaption>FIGURE 12: NESTING TREE VIEW OF PROJECT</figcaption>
+</figure>
+<p><strong>First you can see the New nesting assembly</strong> where you can set general nesting parameters by clicking on it (ON PAGE 8).</p>
+<p><strong>Under Source file</strong> you should have your CAD (assemblies or parts) and if this is an assembly you are also able to see all the parts inside. When you click on a source file (assembly or part), you can set more precise parameters (FIGURE 24: SOURCE FILES PARAMETERS).</p>
+<p><strong>Under Parts for nesting</strong> the software has automatically listed the parts needed to be nested. Normally after the icon you should have the part name written in black. When you click on a Part for nesting, you can set more precise parameters (FIGURE 26: PART FOR NESTING PARAMETERS).</p>
+<p><strong>Under Boards</strong> you should only see the boards from your library that can be used in this project (in this example, we can only see 19mm boards because the parts are only in 19mm thickness).</p>
+
+<h3>b) Nesting assembly parameters</h3>
+<p><strong>When you click on New nesting assembly</strong> you can see the Nesting assembly parameters pane (FIGURE 13: NESTING ASSEMBLY PARAMETERS).</p>
+<figure>
+<img alt="Nesting Assembly Parameters" loading="lazy" src="content/nesting/images/p8_img9.png"/>
+<figcaption>FIGURE 13: NESTING ASSEMBLY PARAMETERS</figcaption>
+</figure>
+</section>
+
+<section class="manual-page" id="page-9">
+<p>The Nesting assembly parameters pane allows you to best define the nesting parameters of all the parts. As long as you change the parameters you can check the effects by clicking on the refresh button. This pane is also divided in "sub-panes":</p>
+
+<p><strong>Nesting:</strong> This is the place where you must set the nesting options:</p>
+<ul>
+<li><strong>Rectangular nesting</strong> checked will consider the nested part like rectangles (FIGURE 14: RECTANGULAR NESTING).</li>
+<li><strong>The Sequence method</strong> is for sorting the parts <strong>Perimeter</strong>-wise (from longest to shortest) or <strong>Surface</strong>-wise (from biggest to smallest) (FIGURE 15: SEQUENCE METHOD).</li>
+</ul>
+<figure>
+<img alt="Rectangular Nesting" loading="lazy" src="content/nesting/images/p9_img6.png"/>
+<figcaption>FIGURE 14: RECTANGULAR NESTING</figcaption>
+</figure>
+<figure>
+<img alt="Sequence Method" loading="lazy" src="content/nesting/images/p9_img8.png"/>
+<figcaption>FIGURE 15: SEQUENCE METHOD</figcaption>
+</figure>
+<ul>
+<li><strong>Resolution</strong> is the degree of accuracy of the nested pattern. We do an approximation of the part based on the resolution. The actual distance between the parts could be higher than the specified value by one resolution unit. The smaller the resolution, the higher is the accuracy of the nest, but it takes more time. Depending upon the desired accuracy, three broad categories can be formed: "fine", "medium" and "coarse" (TABLE 1: RESOLUTION CATEGORIES).</li>
+</ul>
+<figure>
+<img alt="Resolution Categories" loading="lazy" src="content/nesting/images/p9_img7.png"/>
+<figcaption>TABLE 1: RESOLUTION CATEGORIES</figcaption>
+</figure>
+<ul>
+<li><strong>The Tool diameter</strong> sets the standard tool diameter for the entire project, it will be possible to set a specific tool diameter for specific parts.</li>
+<li><strong>The Offset</strong>, also called CL, is the additional safety distance between two nested parts.</li>
+<li><strong>The Rotation step</strong> sets every rotation incrementation for the parts. For rectangles, it must be set to 90° for faster calculation. The smaller the Rotation step, the greater is the optimization for complex geometries, but it takes more time (FIGURE 16: ROTATION STEP).</li>
+<li><strong>There are two Part distance types</strong> (FIGURE 17: PART DISTANCE TYPE): "D1+D2+CL" is the diameter of first part's tool plus the diameter of second part's tool plus the Offset (CL). Most of the time D1 and D2 are the same. The other possibility is "MAX(D1,D2)+CL", it's the biggest diameter between D1 and D2 plus the Offset (CL). This type creates a thinner part distance.</li>
+</ul>
+</section>
+
+<section class="manual-page" id="page-10">
+<figure>
+<img alt="Rotation Step" loading="lazy" src="content/nesting/images/p10_img3.png"/>
+<figcaption>FIGURE 16: ROTATION STEP</figcaption>
+</figure>
+<figure>
+<img alt="Part Distance Type" loading="lazy" src="content/nesting/images/p10_img2.png"/>
+<figcaption>FIGURE 17: PART DISTANCE TYPE</figcaption>
+</figure>
+<ul>
+<li><strong>Fit in part</strong> checkbox is allowing or not the possibility to have a small part fitting in a bigger part's hole (FIGURE 18: FIT PART IN PART). When this box is checked, the only Part distance type allowed is "D1+D2+CL".</li>
+<li><strong>When you check Best nesting direction</strong> (FIGURE 19: BEST NESTING DIRECTION), the software compares the two Board nesting directions (FIGURE 8: BOARD NESTING DIRECTION) and chooses the one which let the bigger Offcut.</li>
+</ul>
+<figure>
+<img alt="Fit Part in Part" loading="lazy" src="content/nesting/images/p10_img4.png"/>
+<figcaption>FIGURE 18: FIT PART IN PART</figcaption>
+</figure>
+<figure>
+<img alt="Best Nesting Direction" loading="lazy" src="content/nesting/images/p10_img5.png"/>
+<figcaption>FIGURE 19: BEST NESTING DIRECTION</figcaption>
+</figure>
+<ul>
+<li><strong>Filler nesting settings</strong> (FIGURE 20: FILLER NESTING SETTINGS): Sometimes, in the manufacturing process, some parts are required repeatedly. These parts can be produced in extra numbers. In the next chapter, we will see how we can set a maximum quantity of a Part for nesting.</li>
+</ul>
+<p><strong>When Entire sheet is selected</strong>, the software will first nest the minimum quantities of all the parts in the part list. After nesting these parts, if the space is still available, then it will nest the filler parts on the entire sheet.</p>
+<p><strong>When Till the nested height is selected</strong>, the software will first nest the minimum quantities of all the parts in the part list as before. However, while nesting the filler parts, it will nest the filler parts only till the maximum nested height obtained while nesting the minimum quantities of parts.</p>
+<figure>
+<img alt="Filler Nesting Settings" loading="lazy" src="content/nesting/images/p10_img6.png"/>
+<figcaption>FIGURE 20: FILLER NESTING SETTINGS</figcaption>
+</figure>
+</section>
+
+<section class="manual-page" id="page-11">
+<p><strong>When Till the nested height for last sheet only is selected</strong>, the software will do the same nesting process than the previous one, but only for the last sheet of the nesting assembly.</p>
+<ul>
+<li><strong>The checkbox Use fillers on last sheet</strong> is just the authorization to the software to add fillers as seen before.</li>
+<li><strong>The Tolerance outlines</strong> is the tolerance in spline decomposition. The smaller the tolerance, the higher is the accuracy of the spline, but it takes more time.</li>
+</ul>
+
+<p><strong>CAM parameters:</strong> These will automatically set parameters in the future Nesting assembly and in the CAM file.</p>
+<ul>
+<li><strong>The Quantity</strong> is the amount of Nesting assembly's copies you want.</li>
+<li><strong>Default CN</strong> will be the chosen postprocessor for SWOOD CAM.</li>
+<li><strong>If One program for same sheets is checked</strong>, the software will compare all the sheets and will do just one Nesting assembly for the sheets which have exactly the same design (size, nested parts inside, …). After that, in front of the machine, the operator will have to restart the program as many times as the sheet amount.</li>
+<li><strong>If Insert not nested parts is checked</strong>, the software will put the Parts for nesting that are in red (the ones not calculated in the nesting because of an error) in the assembly but not nested.</li>
+</ul>
+
+<h3>c) Changing the default Nesting assembly parameters</h3>
+<p>By default, the parameters presented above have specific values, if a user always nest in a certain way (different from default values), the user will have to change the parameters every time.</p>
+<p>So next will be presented the methodology to change the default Nesting assembly parameters:</p>
+<ol>
+<li>Open on the Wordpad the file "SWOODCAM.cfg" which is found in (SWOODData directory) \DAT [FIGURE 21: SWOODCAM.CFG]</li>
+</ol>
+<figure>
+<img alt="SWOODCAM.CFG" loading="lazy" src="content/nesting/images/p11_img2.png"/>
+<figcaption>FIGURE 21: SWOODCAM.CFG</figcaption>
+</figure>
+<ol start="2">
+<li>Just after (CONFIG EFICN), write:<br/>
+<code>[LINK_FILE]</code><br/>
+<code>CUSTOM PROPERTY ACTIVATION = NESTING</code></li>
+<li>Then enter the custom properties [FIGURE 22: DEFAULT VALUES]</li>
+</ol>
+</section>
+
+<section class="manual-page" id="page-12">
+<figure>
+<img alt="Default Values" loading="lazy" src="content/nesting/images/p12_img5.png"/>
+<figcaption>FIGURE 22: DEFAULT VALUES</figcaption>
+</figure>
+<p>After setting the default values, the document must be saved. If the default parameters are not correctly imbedded in the Nesting assembly parameters, or the SWOODCAM.cfg document is not saved or you need to restart SOLIDWORKS once.</p>
+
+<h3>d) Parts parameters</h3>
+<p>After setting all the Nesting assembly parameters, it is possible to set specific parameters on the parts level.</p>
+<figure>
+<img alt="Example Part Parameters" loading="lazy" src="content/nesting/images/p12_img6.png"/>
+<figcaption>FIGURE 23: EXAMPLE PART PARAMETERS</figcaption>
+</figure>
+<p>To illustrate this point, will be used the following example: as source will be one assembly and one part.</p>
+
+<ul>
+<li><strong>Clicking on Source files</strong>, the parameters are [FIGURE 24: SOURCE FILES PARAMETERS]:
+<p>The possibility to enable or disable a source file (from the first level) and the possibility to set the quantity. In the example, the quantity of "Assemb_fillers" is set to 3 so all the parts inside the assembly are in the number of 3.</p>
+</li>
+</ul>
+<figure>
+<img alt="Source Files Parameters" loading="lazy" src="content/nesting/images/p12_img7.png"/>
+<figcaption>FIGURE 24: SOURCE FILES PARAMETERS</figcaption>
+</figure>
+
+<ul>
+<li><strong>Clicking on a Part or Assembly</strong> [FIGURE 25: PART/ASSEMBLY PARAMETERS] will allow the change of the quantity, like in Source file. The user will also be able to know what is the file location of the Part/Assembly. <strong>Finally, it's possible to nest with a certain SOLIDWORKS configuration of a</strong> Part/Assembly.</li>
+</ul>
+<figure>
+<img alt="Part/Assembly Parameters" loading="lazy" src="content/nesting/images/p12_img8.png"/>
+<figcaption>FIGURE 25: PART/ASSEMBLY PARAMETERS</figcaption>
+</figure>
+</section>
+
+<section class="manual-page" id="page-13">
+<ul>
+<li><strong>Clicking on a Part for nesting</strong> [FIGURE 26: PART FOR NESTING PARAMETERS] will first recap some of its properties and allow to: Set specific <strong>Rotation step</strong>, <strong>Tool diameter</strong>, <strong>Priority</strong> (over the other parts), <strong>Tolerance parts contour computing</strong>. It is also possible to change <strong>the Maximum quantity</strong>, this parameter is, by default, set to the number of copy of the part (in this example: 3) but it's possible to put more quantity in case you want to make some stock of it, like explained in page 8.</li>
+</ul>
+<figure>
+<img alt="Part for Nesting Parameters" loading="lazy" src="content/nesting/images/p13_img6.png"/>
+<figcaption>FIGURE 26: PART FOR NESTING PARAMETERS</figcaption>
+</figure>
+</section>
+
+<section class="manual-page" id="page-14">
+<h1>Additional information</h1>
+
+<h2>1. Contacts</h2>
+<p><strong>Support</strong></p>
+<p>E-mail: <a href="mailto:support@eficad.com">support@eficad.com</a></p>
+<p><strong>EFICAD</strong><br/>
+Espace H2O<br/>
+55 avenue de Melgueil<br/>
+34280 La Grande Motte<br/>
+France</p>
+<p>Tel. (33) 04 67 63 72 65<br/>
+Fax: (33) 04 99 62 94 03<br/>
+E-mail: <a href="mailto:swood@eficad.com">swood@eficad.com</a></p>
+
+<h2>2. Internet Links</h2>
+<ul>
+<li>SWOOD Web Site: <a href="http://swood.eficad.com/" target="_blank">http://swood.eficad.com/</a></li>
+<li>LinkedIn: <a href="https://www.linkedin.com/company/eficad" target="_blank">https://www.linkedin.com/company/eficad</a></li>
+<li>YouTube: <a href="https://www.youtube.com/user/SWOODEFICAD" target="_blank">https://www.youtube.com/user/SWOODEFICAD</a></li>
+<li>SOLIDWORKS Web Site: <a href="http://www.SOLIDWORKS.fr/sw/products/details.htm?productid=4731" target="_blank">SOLIDWORKS Products</a></li>
+</ul>
+</section>

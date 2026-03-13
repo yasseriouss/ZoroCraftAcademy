@@ -1,0 +1,3939 @@
+<div class="manual-toc"><h2>📖 Table of Contents</h2><ul>
+<li style="margin-left: 0px"><a href="#page-1" onclick="document.getElementById('page-1').scrollIntoView({behavior:'smooth', block:'start'}); return false;">Training manual_SWOOD Design</a></li>
+<li style="margin-left: 0px"><a href="#page-4" onclick="document.getElementById('page-4').scrollIntoView({behavior:'smooth', block:'start'}); return false;">Intercalaires_SWOOD Design</a></li>
+<li style="margin-left: 0px"><a href="#page--1" onclick="document.getElementById('page--1').scrollIntoView({behavior:'smooth', block:'start'}); return false;">SWOOD Design Training manual</a></li>
+</ul></div>
+<section class="manual-page" id="page-1">
+<h1>SWOOD</h1>
+<h1>DESIGN</h1>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p1_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p1_img3.png"/></figure>
+<h1>Training manual</h1>
+<h1>2020</h1>
+</section>
+<section class="manual-page" id="page-2">
+<h2>Table of content</h2>
+<p class="toc-row"><span class="toc-title">ABOUT SWOOD &amp; SOLIDWORKS</span><span class="toc-page">4</span></p>
+<p class="toc-row"><span class="toc-title">Convention used in the manual</span><span class="toc-page">5</span></p>
+<p class="toc-row"><span class="toc-title">File sets</span><span class="toc-page">5</span></p>
+<p class="toc-row"><span class="toc-title">Integration of SWOOD in SOLIDWORKS</span><span class="toc-page">6</span></p>
+<p class="toc-row"><span class="toc-title">Setting SOLIDWORKS for SWOOD</span><span class="toc-page">10</span></p>
+<p class="toc-row"><span class="toc-title">PANEL DESIGN</span><span class="toc-page">15</span></p>
+<p class="toc-row"><span class="toc-title">P ANEL DEFINITION IN SWOOD</span><span class="toc-page">16</span></p>
+<p class="toc-row"><span class="toc-title">Edit Panel Command and libraries</span><span class="toc-page">16</span></p>
+<p class="toc-row"><span class="toc-title">M ANAGE SWOOD MATERIAL</span><span class="toc-page">27</span></p>
+<p class="toc-row"><span class="toc-title">Library Edition Interface</span><span class="toc-page">27</span></p>
+<p class="toc-row"><span class="toc-title">M ANAGE EDGEBAND / SHAPES</span><span class="toc-page">40</span></p>
+<p class="toc-row"><span class="toc-title">Library Edition Interface</span><span class="toc-page">40</span></p>
+<p class="toc-row"><span class="toc-title">SWOOD P ANEL</span><span class="toc-page">53</span></p>
+<p class="toc-row"><span class="toc-title">Edit Panel Command Interface</span><span class="toc-page">54</span></p>
+<p class="toc-row"><span class="toc-title">FRAMES</span><span class="toc-page">65</span></p>
+<p class="toc-row"><span class="toc-title">What is a SWOOD Frame?</span><span class="toc-page">66</span></p>
+<p class="toc-row"><span class="toc-title">Useful Interfaces</span><span class="toc-page">67</span></p>
+<p class="toc-row"><span class="toc-title">CONNECTORS</span><span class="toc-page">107</span></p>
+<p class="toc-row"><span class="toc-title">What is a SWOOD Connector?</span><span class="toc-page">108</span></p>
+<p class="toc-row"><span class="toc-title">Command and Library Interfaces</span><span class="toc-page">108</span></p>
+<p class="toc-row"><span class="toc-title">Connectors Library Editing Window</span><span class="toc-page">111</span></p>
+<p class="toc-row"><span class="toc-title">SWOODBOX</span><span class="toc-page">135</span></p>
+<p class="toc-row"><span class="toc-title">What is a SWOODBox?</span><span class="toc-page">136</span></p>
+<p class="toc-row"><span class="toc-title">Useful Interfaces</span><span class="toc-page">137</span></p>
+<p class="toc-row"><span class="toc-title">LAYOUT</span><span class="toc-page">182</span></p>
+<p class="toc-row"><span class="toc-title">Layout Command Interface</span><span class="toc-page">183</span></p>
+<p class="toc-row"><span class="toc-title">SWOOD REPORT CONFIGURATION</span><span class="toc-page">196</span></p>
+<p class="toc-row"><span class="toc-title">Presentation</span><span class="toc-page">197</span></p>
+<p class="toc-row"><span class="toc-title">Report Interfaces</span><span class="toc-page">198</span></p>
+<p class="toc-row"><span class="toc-title">Prerequisites</span><span class="toc-page">200</span></p>
+<p class="toc-row"><span class="toc-title">HTML report</span><span class="toc-page">201</span></p>
+<p class="toc-row"><span class="toc-title">EXCEL report</span><span class="toc-page">206</span></p>
+<p class="toc-row"><span class="toc-title">Common model used to detail all the objects possible</span><span class="toc-page">206</span></p>
+<p class="toc-row"><span class="toc-title">Hardware object</span><span class="toc-page">207</span></p>
+<p class="toc-row"><span class="toc-title">Not Hardware object</span><span class="toc-page">208</span></p>
+<p class="toc-row"><span class="toc-title">Parts linked to a main part</span><span class="toc-page">210</span></p>
+
+
+</section>
+<section class="manual-page" id="page-3">
+<h2>Table of exercises</h2>
+<p class="toc-row"><span class="toc-title">ABOUT SWOOD &amp; SOLIDWORKS</span><span class="toc-page">4</span></p>
+<p class="toc-row"><span class="toc-title">PANEL DESIGN</span><span class="toc-page">15</span></p>
+<p class="toc-row"><span class="toc-title">From SWX Part to SWOOD Panel (From sketch)</span><span class="toc-page">19</span></p>
+<p class="toc-row"><span class="toc-title">From SWX Part to SWOOD Panel (From planes)</span><span class="toc-page">23</span></p>
+<p class="toc-row"><span class="toc-title">Create a new material</span><span class="toc-page">34</span></p>
+<p class="toc-row"><span class="toc-title">Create a new extended property</span><span class="toc-page">37</span></p>
+<p class="toc-row"><span class="toc-title">Create a new laminate</span><span class="toc-page">38</span></p>
+<p class="toc-row"><span class="toc-title">Create a new compound</span><span class="toc-page">39</span></p>
+<p class="toc-row"><span class="toc-title">Create a new edgeband</span><span class="toc-page">48</span></p>
+<p class="toc-row"><span class="toc-title">Add an extra parameter</span><span class="toc-page">61</span></p>
+<p class="toc-row"><span class="toc-title">FRAMES</span><span class="toc-page">65</span></p>
+<p class="toc-row"><span class="toc-title">Inserting a panel into a frame</span><span class="toc-page">70</span></p>
+<p class="toc-row"><span class="toc-title">Step to create a SWOOD Frame</span><span class="toc-page">75</span></p>
+<p class="toc-row"><span class="toc-title">Create a curved frame in context</span><span class="toc-page">87</span></p>
+<p class="toc-row"><span class="toc-title">CONNECTORS</span><span class="toc-page">107</span></p>
+<p class="toc-row"><span class="toc-title">Dowel creation</span><span class="toc-page">119</span></p>
+<p class="toc-row"><span class="toc-title">Pattern connector</span><span class="toc-page">125</span></p>
+<p class="toc-row"><span class="toc-title">Compound connector and customized rules</span><span class="toc-page">129</span></p>
+<p class="toc-row"><span class="toc-title">SWOODBOX</span><span class="toc-page">135</span></p>
+<p class="toc-row"><span class="toc-title">Creating a SWOODBox: SHELF</span><span class="toc-page">148</span></p>
+<p class="toc-row"><span class="toc-title">Creating a SWOODBox: SHELVES</span><span class="toc-page">157</span></p>
+<p class="toc-row"><span class="toc-title">Creating a SWOODBox: GROOVED BACK</span><span class="toc-page">166</span></p>
+<p class="toc-row"><span class="toc-title">Filling a frame with SWOODBoxes</span><span class="toc-page">175</span></p>
+<p class="toc-row"><span class="toc-title">LAYOUT</span><span class="toc-page">182</span></p>
+<p class="toc-row"><span class="toc-title">Layout creation</span><span class="toc-page">184</span></p>
+<p class="toc-row"><span class="toc-title">SWOOD REPORT CONFIGURATION</span><span class="toc-page">196</span></p>
+<p class="toc-row"><span class="toc-title">Use typed object and counters in a report</span><span class="toc-page">204</span></p>
+
+
+</section>
+<section class="manual-page" id="page-4">
+<h1>ABOUT SWOOD</h1>
+<h1>&amp; SOLIDWORKS</h1>
+<h1>At the end of this chapter, you'll be able to:</h1>
+<h1>Configure SWOOD</h1>
+<h1>Understand how SWOOD integrates with</h1>
+<h1>SOLIDWORKS</h1>
+</section>
+<section class="manual-page" id="page-5">
+<h2>Convention used in the manual</h2>
+<h2>Purpose of the document:</h2>
+<p>This document is to show how to implement SWOOD in SOLIDWORKS and learn how to</p>
+<p>use SWOOD in the working environment such as create a library, manage material, build</p>
+<p>a frame, launch a report: everything can be useful in order to efficiently adapt SWOOD to</p>
+<p>the production.</p>
+<h2>Instructions for use:</h2>
+<p>This document contains important information and is intended to draw attention to the</p>
+<p>specific elements to be considered. The different directions one can find are as follows:</p>
+<ul><li>Warning note: important information that needs to be understood.</li><li>Practice: short exercises to assimilate important functions in SWOOD.</li></ul>
+
+
+
+<h2>File sets</h2>
+<p>The File sets used within this course will be provided with the course. This will include a</p>
+<p>Zip folder, which can be unzipped by any unzipping software. These software’s include</p>
+<p>WinZip, WinRAR, 7Zip. The files can also be requested by emailing to support@eficad.com .</p>
+<p>Like SOLIDWORKS Training Courses file structures, each Lesson Folder has two sub-</p>
+<p>folders: Case Study and Exercises.</p>
+<p>The Case study files will be used during the lessons to run through live with the Instructor.</p>
+<p>The Exercise folder contains files to work through independently after the lesson, to</p>
+<p>reinforce knowledge gained throughout.</p>
+
+
+</section>
+<section class="manual-page" id="page-6">
+<h2>Integration of SWOOD in SOLIDWORKS</h2>
+<p>SWOOD is totally integrated in SOLIDWORKS as a plugin. It has its own functions, available</p>
+<p>in the tool bar menu, or in the command bar, and has its own libraries, available in the</p>
+<p>SOLIDWORKS TaskPane.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p6_img11.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p6_img9.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p6_img2.png"/></figure>
+<p>1. SWOOD Design Command bar</p>
+<p>2. SWOOD Design Menu</p>
+<p>3. SWOOD Design Libraries (Frames, SWOODBox, Panels, Edgebands, Shapes, Connectors, Materials) in the</p>
+<p>SOLIDWORKS TaskPane.</p>
+
+
+</section>
+<section class="manual-page" id="page-7">
+<h2>Add-ins</h2>
+<p>Normally, SWOOD is activated automatically when it is installed. However, it can be</p>
+<p>activated or deactivated manually from the SOLIDWORKS Add-ins Manager.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p7_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p7_img2.png"/></figure>
+<p>Activate your SWOOD Design module in SOLIDWORKS Add-ins window.</p>
+<h2>SWOOD Settings</h2>
+<p>When you use SWOOD for the first time, the SWOOD option window opens automatically</p>
+<h2>and some elements need to be filled. This window can be accessed directly from the Tools</h2>
+<h2>→ SWOOD Design → Options menu. The main elements to be filled in for a good use of</h2>
+<p>SWOOD are the Working Directory, the Language and if the Metric system is to be used</p>
+<p>or not.</p>
+
+
+</section>
+<section class="manual-page" id="page-8">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p8_img2.png"/></figure>
+<p>SWOOD Settings windows menu location</p>
+<h2>Data Directory</h2>
+<p>The Data Directory is the folder containing all the configurations and all the libraries in</p>
+<p>your SWOOD, and it is necessary to know how to feed it correctly. This folder is called</p>
+<p>SWOODData and is composed of several folders that are needed for the use of different</p>
+<p>SWOOD products. For SWOOD Design, the two that are used are SWOODDesign and</p>
+<p>DAT.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p8_img4.png"/></figure>
+<p>Set your SWOODData Directory in SWOOD Options window</p>
+
+
+</section>
+<section class="manual-page" id="page-9">
+<p>The SWOODDesign folder contains all SWOOD Design library files (frames, SWOODBox,</p>
+<p>Panels, Profiling, Edge Bands, Materials).</p>
+<p>The DAT folder is composed of the configuration files of SWOOD.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p9_img7.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p9_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p9_img10.png"/></figure>
+<p>SWOODData folder hierarchy for Design</p>
+<h2>Metric and Language</h2>
+<p>In SWOOD, the language can be changed, and the metric system option can be</p>
+<p>deactivated:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p9_img3.png"/></figure>
+<p>Set the language and choose the measure system in the Options window</p>
+
+
+</section>
+<section class="manual-page" id="page-10">
+<h2>Setting SOLIDWORKS for SWOOD</h2>
+<h2>Hardware recommendations</h2>
+<p>Hardware</p>
+<p>&amp;</p>
+<p>system</p>
+<p>requirements</p>
+<p>are</p>
+<p>the</p>
+<p>same</p>
+<p>as</p>
+<p>SOLIDWORKS.</p>
+<p>( https://www.solidworks.com/sw/support/hardware.html ).</p>
+<h2>Managing views</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p10_img5.png"/></figure>
+<p>In</p>
+<p>SOLIDWORKS,</p>
+<p>the</p>
+<p>coordinate</p>
+<p>system</p>
+<p>is</p>
+<p>configurated with the Front view oriented towards the</p>
+<p>positive Z axis. However, in the management of</p>
+<p>furniture, SWOOD directs the height of the furniture</p>
+<p>in this view. It is advised to change the standard views</p>
+<h2>so that the Front view becomes the Top view. For this,</h2>
+<h2>there is the Update Standard Views command in the</h2>
+<p>Orientation window (accessible with the keyboard</p>
+<p>space key).</p>
+<p>Set your Z orientation as Top view</p>
+<h2>Large assemblies</h2>
+<p>If an assembly includes numerous parts, it can be considered a Large assembly. In this</p>
+<p>case, components are in a lightweight mode (no editable functions). However, SWOOD</p>
+<p>functions must be editable in the project design. It is advised to change the quantity of</p>
+<p>components for the assembly to be no longer considered like a Large assembly.</p>
+<p>(SOLIDWORKS → Tools → Options → Assemblies).</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p10_img2.png"/></figure>
+<p>Activate Large Assembly mode and set the number of components to 50000</p>
+
+
+</section>
+<section class="manual-page" id="page-11">
+<h2>Customize the command manager</h2>
+<p>To work efficiently, it is necessary to configure the environment by adding the SWOOD Tab</p>
+<p>in order to have a quick access to all functionalities.</p>
+<p>When activating the SWOOD Design module, the command bar is automatically added in</p>
+<p>the SOLIDWORKS bar manager. If it is not available, you can display it by right-clicking on</p>
+<p>the bar, then "Customize the bar". A new window will appear. Right-click on the bar again,</p>
+<p>select "Add tab" and look for the SWOOD Design tab.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p11_img5.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p11_img2.png"/></figure>
+<p>1. Open the Customize CommandManager Window</p>
+<p>2. Activate the SWOOD Design CommandBar</p>
+
+
+</section>
+<section class="manual-page" id="page-12">
+<h2>Dynamic highlight</h2>
+<p>To use the SWOOD Design drag and drop functions, the "dynamic graphical view Highlight"</p>
+<p>must be activated in the SOLIDWORKS options. For this, it is necessary to verify that the</p>
+<h2>option is checked in Tools → Options → Viewing/Selection → Highlight Dynamic</h2>
+<h2>Graphics View . This allows to drag and drop in SWOOD.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p12_img4.png"/></figure>
+<p>Activate Dynamic highlight mode</p>
+<h2>Document Templates</h2>
+<p>The document templates are the default Part/Assembly which will be used when creating</p>
+<p>a new part/assembly that includes user-defined parameters and are the basis for new</p>
+<p>documents. SWOOD has 4 re-defined templates:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p12_img2.png"/></figure>
+<p>SWOOD Design Templates available in New SOLIDWORKS Document window</p>
+<p>By default, these templates are not filled up, they must be completed manually.</p>
+
+
+</section>
+<section class="manual-page" id="page-13">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p13_img2.png"/></figure>
+<p>Set your SWOOD Document Templates</p>
+<h2>Materials and textures</h2>
+<p>The materials and textures are linked with SOLIDWORKS functions, the SWOODData has</p>
+<p>folders for:</p>
+<ul><li>Materials: SWOODData\SWOODDesign\Materials</li><li>Textures: SWOODData\SWOODDesign\Materials\Textures</li></ul>
+
+
+
+<p>These folders are automatically filled up in SOLIDWORKS:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p13_img8.png"/></figure>
+<p>Set your material Databases</p>
+
+
+</section>
+<section class="manual-page" id="page-14">
+<h2>Custom property files</h2>
+<p>The Custom Property Files is where SOLIDWORKS has the Property Tab Builder. It is a</p>
+<p>stand-alone utility to create a customized interface for entering properties into</p>
+<p>SOLIDWORKS files. In the basic SWOODData, the SWForm folder contains custom</p>
+<p>property files useful for SWOOD.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p14_img2.png"/></figure>
+<p>Set your Custom Property Files</p>
+<h2>Custom – Appearances</h2>
+<p>When a texture is applied from material in SWOOD, it uses the SOLIDWORKS Custom-</p>
+<p>Appearances property. As the previous configuration, this file can be modified:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p14_img4.png"/></figure>
+<p>Set your Custom Appearances</p>
+
+
+</section>
+<section class="manual-page" id="page-15">
+<h1>PANEL</h1>
+<h1>DESIGN</h1>
+<h1>At the end of this chapter, you'll be able to:</h1>
+<h1>Create any types of material</h1>
+<h1>Create edgebands</h1>
+<h1>Manage all the parameters of a SWOOD</h1>
+<h1>Panel</h1>
+</section>
+<section class="manual-page" id="page-16">
+<h1>Panel definition in SWOOD</h1>
+<p>SWOOD allows to bring information to a SOLIDWOKRS part to define it as a panel.</p>
+<p>Therefore, it is important to understand the information that must be entered in</p>
+<p>SOLIDWORKS for SWOOD to recognize a part as a panel.</p>
+<p>The most important thing to remember, and which will be repeated throughout this</p>
+<p>section, is that a SWOOD panel is a SOLIDWORKS part that is associated to material from</p>
+<p>the SWOOD library. It is possible to add, on a panel, other elements such as laminates,</p>
+<p>parametric dimensions, edges, etc.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p16_img4.png"/></figure>
+<p>A SWOOD Panel is a SOLIDWORKS part to which a SWOOD material is added.</p>
+<h2>Edit Panel Command and libraries</h2>
+<p>The</p>
+<p>command allows you to modify all the information that defines the</p>
+<p>part as a panel. It is divided into four categories, described in the following table:</p>
+<h2>Categories</h2>
+<h2>Description</h2>
+<h2>Dimensions</h2>
+<p>To view and control the length, width and thickness of</p>
+<p>the panel.</p>
+<h2>Panel</h2>
+<p>To define the orientation of the panel but also choose its</p>
+<p>type (simple, curved or multiple stocks).</p>
+<h2>Material</h2>
+<p>To check the main material and laminates of the panel</p>
+<p>and the dimensions of the stock.</p>
+<h2>Parameters</h2>
+<p>To control custom properties specific to the panel.</p>
+<p>Edit Panel Command categories</p>
+
+
+</section>
+<section class="manual-page" id="page-17">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p17_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p17_img4.png"/></figure>
+<p>1. Edit Panel Command in the Command Manager</p>
+<p>2. Panel library in the TaskPane</p>
+<p>When you create a panel in SOLIDWORKS, we recommend saving it directly to the</p>
+<p>SWOOD Date panel folder so as to access it directly in the panel library in the TaskPane.</p>
+<p>This will be useful for quick access when editing it, but also when creating frames. In the</p>
+<p>TaskPane there are also edgebands, profiles and materials libraries which are very useful</p>
+<p>for panel creation.</p>
+<p>We will first create a panel from scratch to understand how SWOOD can control</p>
+<p>SOLIDWORKS parts as panels.</p>
+
+
+</section>
+<section class="manual-page" id="page-18">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p18_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p18_img2.png"/></figure>
+<p>Useful libraries for panel creation.</p>
+
+
+</section>
+<section class="manual-page" id="page-19">
+<h2>From SWX Part to SWOOD Panel (Sketch method)</h2>
+<p>This lesson introduces the basics for creating a panel in SWOOD Design. A SWOOD panel</p>
+<p>is a parametric SOLIDWORKS part based on a sketch created on the XY plane (Bottom) ,</p>
+<p>then extruded in the Z axis. The panel also has three custom properties linked to</p>
+<h2>dimensions Length, Width and Thickness .</h2>
+<h2>1. Click on</h2>
+<h2>, then click on New SOLIDWORKS part.</h2>
+<h2>2. Reorient your view so that the Z axis is normal to the bottom plane.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p19_img4.png"/></figure>
+<h2>The Z axis must be along the thickness and planes should be renamed if necessary.</h2>
+<h2>Refer to SOLIDWORKS pre-requisites.</h2>
+<h2>3. Create a new corner rectangle sketch on the XY plane (Bottom) and add some smart</h2>
+<p>dimensions. The origin must be fixed on the sketch like below:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p19_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-20">
+<h2>4. Create a new feature by clicking on Extruded Boss/Base and save your</h2>
+<p>SOLIDWORKS part.</p>
+<h2>5. When you use the SWOOD Design</h2>
+<p>tool, there is no included</p>
+<p>information about dimensions. Thus, the SWOOD panel cannot be modified.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p20_img4.png"/></figure>
+<h2>6. The next step is to link the dimensions from the SOLIDWORKS part feature</h2>
+<p>(Length/Width/Thickness) with properties in the file. Then those dimensions will be</p>
+<h2>available when using the SWOOD Design Edit panel tool.</h2>
+<h2>7. Open the custom properties dialogue box</h2>
+<p>and add the three custom properties</p>
+<p>like shown below, then link them to the correspondent sketch dimensions:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p20_img8.png"/></figure>
+<p>To add a new custom property:</p>
+<p>1. Select the Sketch in the SOLIDWORKS tree.</p>
+<p>2. Select the “value/text expression” to activate it.</p>
+<p>3. Select the smart dimension corresponding to the property name.</p>
+
+
+</section>
+<section class="manual-page" id="page-21">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p21_img7.png"/></figure>
+<h2>8. Once the properties are added, they can be used to quickly make dimension changes</h2>
+<p>to the panel.</p>
+<h2>Test it by clicking on the Edit panel command. The properties added to the part in the</h2>
+<p>previous operation have now been populated in the panel dimensions dialogue box:</p>
+<h2>9. To define your SOLIDWORKS part as a SWOOD panel, apply a SWOOD material on</h2>
+<p>your part.</p>
+<p>Drag and drop the material on your part from your Material library:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p21_img3.png"/></figure>
+<p>Applying a SWOOD material is crucial.</p>
+
+
+</section>
+<section class="manual-page" id="page-22">
+<p>The thickness of the part is driven by the core and laminate materials. After applying</p>
+<p>a SWOOD material on a part, the thickness properties will not be editable (except if</p>
+<p>the thickness of the material is declared as 0 or -1).</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p22_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-23">
+<h2>From SWX Part to SWOOD Panel (Planes method)</h2>
+<p>This lesson introduces another mean for creating a panel in SWOODDesign. With this</p>
+<p>method the SWOODPanel will be an extruded part from sketch driven by planes. The</p>
+<h2>distance between planes will be three custom properties linked to the dimensions Length,</h2>
+<h2>Width and Thickness ,</h2>
+<p>This method is privileged because SOLIDWORKS references works best by planes.</p>
+<h2>1.</h2>
+<p>Click on</p>
+<h2>, then click on New SOLIDWORKS part.</h2>
+<h2>2. Reorient your view so that the Z axis is normal to the bottom plane.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p23_img4.png"/></figure>
+<h2>The Z axis must be along the thickness and planes should be renamed if necessary.</h2>
+<h2>Refer to SOLIDWORKS pre-requisites.</h2>
+<h2>3. Now to insert this panel in an assembly (a frame) , it will be necessary to fix the sketch</h2>
+<p>on main planes. By default, there are 3 planes to define the panel: Bottom/Front and</p>
+<p>Left .</p>
+<p>It will be necessary to create 3 other planes (Top/Back and Right) to correctly define</p>
+<p>the panel.</p>
+<h2>To create a new plane – for example the Top one:</h2>
+<p>1. Select the first plane – Bottom.</p>
+<p>2. Select Ctrl + drag the mouse.</p>
+<p>3. Chose a distance between the two planes (for example 19 mm).</p>
+<p>4. Rename your new plan – Top.</p>
+
+
+</section>
+<section class="manual-page" id="page-24">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p24_img4.png"/></figure>
+<p>Ctrl + drag and drop</p>
+<h2>4. Create the three custom properties Length, Width and Thickness and link them to the</h2>
+<p>new distances between planes by selecting them in the view:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p24_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-25">
+<h2>5.</h2>
+<p>Create a sketch to define panel on the bottom plane. Start from the origin and</p>
+<p>constrain the two free lines with the plane Right and Back.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p25_img4.png"/></figure>
+<p>Colinear relation</p>
+<p>Colinear relation</p>
+<h2>6. Extrud this sketch by using the option Up To Surface and select the Top plane. Then</h2>
+<p>validate.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p25_img2.png"/></figure>
+<h2>7. Apply a material on the extruded part by drag and drop from the material library.</h2>
+<h2>8. Click on the Edit panel section and modify the Length and Width like below :</h2>
+<p>Note the Thickness cannot be changed due to the applied material.</p>
+
+
+</section>
+<section class="manual-page" id="page-26">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p26_img3.png"/></figure>
+<h2>9. The expected result is like this:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p26_img5.png"/></figure>
+<h2>Note : In the default template of panel, the middle planes (Half-Length / Half-Width /</h2>
+<p>Half-Thickness) have been created to help you insert a panel in your frame.</p>
+
+
+</section>
+<section class="manual-page" id="page-27">
+<h2>10. Save your panel as a SWOOD part template and define this part as the default part</h2>
+<p>template for SOLIDWORKS.</p>
+<p>Use the “Save As” command in SOLIDWORKS and select the type “*.prtdot”</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p27_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p27_img6.png"/></figure>
+<h1>Manage SWOOD material</h1>
+<p>As explained before, applying a SWOOD material on a part is very useful as it provides a</p>
+<p>lot of information related to “panel’ information, such as dimensions, grain direction, stock</p>
+<p>extension etc. All this information will be extracted in the SWOOD report at the end of your</p>
+<p>project.</p>
+<p>SWOOD material types are classified into 3 categories:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p27_img2.png"/></figure>
+<p>Before we see how to create and use materials in SWOOD, we will introduce the main</p>
+<p>window which is used for editing the materials library.</p>
+<h2>Library Edition Interface</h2>
+<p>The materials library is available in the SWOOD Design tab of TaskPane. To edit it, just</p>
+<p>right-click on one of the materials and press Edit:</p>
+
+
+</section>
+<section class="manual-page" id="page-28">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p28_img4.png"/></figure>
+<p>In the materials library edition window, many parameters are accessible to define the</p>
+<p>materials. These parameters are divided into six categories described and explained</p>
+<p>below.</p>
+<p>Some settings are only available depending on the material type. In the following tables,</p>
+<h2>these parameters will be displayed with a different colour: BLUE for panel, ORANGE for</h2>
+<h2>laminates and GREEN for compound.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p28_img2.png"/></figure>
+<p>Materials library edition window</p>
+
+
+</section>
+<section class="manual-page" id="page-29">
+<h2>Main</h2>
+<p>This category is used to define the main properties of the material.</p>
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Name</h2>
+<p>Name of material.</p>
+<h2>Description</h2>
+<p>Description of material.</p>
+<h2>Material type</h2>
+<p>Material type to define which type of panel. There are 3 different types:</p>
+<ul><li>Panel</li><li>Compound</li></ul>
+
+
+
+<p>- Laminate</p>
+<h2>Thickness</h2>
+<p>Thickness of material for the value on the part, material is applied: if the</p>
+<p>material has a thickness = 0, it keeps the SOLIDWORKS value.</p>
+
+
+</section>
+<section class="manual-page" id="page-30">
+<p>Laminate impact on the thickness of the panel. There are 3</p>
+<p>different parameters:</p>
+<h2>Laminate impact on</h2>
+<h2>panel thickness</h2>
+<ul></ul>
+<h2>Add : the laminate’s thickness will be added to the panel.</h2>
+
+<h2>Ignore : the laminate’s thickness is not added to the panel.</h2>
+
+<h2>Remove : the laminate’s thickness will be removed from</h2>
+<p>the panel.</p>
+<h2>Grain</h2>
+<p>Grain direction if your material has fiber and need to change the</p>
+<p>orientation.</p>
+<h2>Cost</h2>
+<p>Cost of material.</p>
+<h2>(ONLY FOR LAMINATES)</h2>
+<h2>Costing type</h2>
+<p>Costing type: 4 different calculations are available to evaluate the</p>
+<p>cost</p>
+<p>and</p>
+<p>the</p>
+<p>sum</p>
+<p>in</p>
+<p>the</p>
+<p>final</p>
+<p>report:</p>
+<ul><li>Volumic(m</li></ul>
+
+<p>3 )</p>
+<ul><li>Linear(m)</li><li>Surface(m</li></ul>
+
+
+
+<p>2 )</p>
+<p>- Unitary</p>
+<h2>Machining cost factor</h2>
+<p>Machining cost factor is to add a multiplicator to the cost.</p>
+<h2>Density</h2>
+<p>Density of your material (kg/m</p>
+<p>3 ).</p>
+<p>Compound type is used to define a material with several layers.</p>
+<h2>Material layers</h2>
+<h2>(ONLY FOR COMPOUND)</h2>
+<p>The different layers can be defined and edited by clicking on</p>
+<p>Main parameters</p>
+<p>For compound materials, an additional window is used to manage the different layers,</p>
+<p>their number but also their order:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p30_img3.png"/></figure>
+<p>Material Layers edition window</p>
+
+
+</section>
+<section class="manual-page" id="page-31">
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Name</h2>
+<p>Material for this layer.</p>
+<h2>Layer type</h2>
+<p>We have 2 options:</p>
+<p>- Simple</p>
+<p>- Frame: if you want to add a frame other than a</p>
+<p>rectangular panel.</p>
+<h2>Grain direction</h2>
+<p>Grain direction, if you want:</p>
+<p>- Same as main panel.</p>
+<p>- Opposite to main panel.</p>
+<h2>Stock offset</h2>
+<p>If you want to add a stock offset on this layer.</p>
+<h2>Saw cut Reference</h2>
+<p>Name of material that will appear in the saw cut file. It</p>
+<p>references to the main compound material.</p>
+<h2>Thickness</h2>
+<p>Thickness of the layer.</p>
+<h2>Layer name</h2>
+<p>Name of layer, if you want to change it.</p>
+<p>Material Layers parameters</p>
+<h2>Thickness calibration</h2>
+<p>Allows the thickness of the material to be overwritten after being applied. The thickness</p>
+<p>can be modified when you click on “Edit panel”. The minimum thickness allows you to set</p>
+<p>up an error message if you exceed this value. This is a specific property mostly used for</p>
+<p>hardwood. By default, this box is not checked.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p31_img2.png"/></figure>
+<p>Thickness calibration paramteres</p>
+
+
+</section>
+<section class="manual-page" id="page-32">
+<h2>Appearance</h2>
+<p>Allows control of the visual effect of the material.</p>
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Colour</h2>
+<p>Colour of material.</p>
+<h2>Transparency</h2>
+<p>Percentage of transparency.</p>
+<h2>Texture</h2>
+<p>Texture</p>
+<p>file</p>
+<p>of</p>
+<p>material</p>
+<p>(need</p>
+<p>to</p>
+<p>be</p>
+<p>in</p>
+<p>SWOODData\SWOODDesign\Materials\Textures folder).</p>
+<h2>Texture Height</h2>
+<p>Texture height is the dimension of the picture. The less the</p>
+<p>value, the more is the zoom. The higher the value, less is the</p>
+<p>zoom.</p>
+<h2>Texture Direction</h2>
+<p>Texture direction is when you have a grain into your picture</p>
+<p>and set the grain direction in the same way, horizontal or</p>
+<p>vertical.</p>
+<h2>Top / Bottom</h2>
+<h2>(ONLY FOR PANEL)</h2>
+<h2>Color</h2>
+<p>Color of top/bottom picture.</p>
+<h2>Texture</h2>
+<p>Texture of top/bottom picture.</p>
+<h2>Texture Direction</h2>
+<p>Texture direction, horizontal or vertical.</p>
+<h2>Texture Angle</h2>
+<p>Angle of the texture.</p>
+<p>Appearance parameters</p>
+<h2>Saw</h2>
+<p>If checked, the panels created with these materials will be included in the exported</p>
+<h2>document (Report) to the panel saw. It is also possible to specify a Saw cut Reference</h2>
+<p>according to the material reference from the optimisation software.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p32_img2.png"/></figure>
+<p>Saw parameters</p>
+
+
+</section>
+<section class="manual-page" id="page-33">
+<h2>Edgeband</h2>
+<p>This functionality creates a link between the edgeband to be used and the material applied</p>
+<p>on the panel.</p>
+<p>It is useful if you are always using the same edgeband with the same material.</p>
+<p>Edgeband parameter</p>
+<p>This edgeband will appear on the faces you applied the edgeband “from material” to:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p33_img4.png"/></figure>
+<p>Special edgeband can be used from the edgeband library</p>
+<h2>Extended Properties</h2>
+<p>Additional variables can be created by using the button</p>
+<p>on the toolbar. It is possible</p>
+<p>to create variable types:  String / Integer / Real / Boolean. Those variables are exported</p>
+<p>when creating the SWOOD report and can be used to categorise different types of</p>
+<p>materials.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p33_img8.png"/></figure>
+<p>Extended Properties parameters</p>
+
+
+</section>
+<section class="manual-page" id="page-34">
+<h2>Create a new material</h2>
+<p>In this exercise, you will learn how to create a new material including a core texture and</p>
+<p>top and bottom colour:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p34_img2.png"/></figure>
+<h2>1. Create a new part using the SWOOD Panel Template.</h2>
+<h2>2. Open the material library edition window.</h2>
+<p>The materials library is available in the SWOOD Design tab of TaskPane. To edit it, right-</p>
+<p>click on one of the materials and press Edit [ Material Library Edition Interface ].</p>
+<h2>3. Create a new folder “Training” by right-clicking on “Materials” and selecting “New</h2>
+<p>folder”:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p34_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p34_img7.png"/></figure>
+<h2>4. Create new material clicking on the New icon.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p34_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-35">
+<h2>5. Fill up the “Main parameters” like the picture below:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p35_img2.png"/></figure>
+<h2>6. Change the appearance parameters as follow:</h2>
+<p>- Main texture: Chipboard</p>
+<p>- Top colour: Turquoise</p>
+<p>- Bottom colour: White</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p35_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p35_img5.png"/></figure>
+<h2>7. Click on</h2>
+<p>to save your new material and exit the edition window.</p>
+<h2>8. The new material is added on the library. Drag &amp; drop it on the panel. It will take on the</h2>
+<p>parameter that you filled up before:</p>
+
+
+</section>
+<section class="manual-page" id="page-36">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p36_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-37">
+<h2>Create a new extended property</h2>
+<p>Now, you will learn how to create a new extended property for a material:</p>
+<h2>1. Open the material library.</h2>
+<h2>2. Open the extended properties in the material library by clicking on the third icon.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p37_img4.png"/></figure>
+<h2>3. Create a new string variable in the extended property, name it “Supplier” then validate</h2>
+<p>it.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p37_img7.png"/></figure>
+<h2>4. Now, a new variable is available in the material. It is possible to fill the value in the</h2>
+<p>“Extended properties”. If you check the box, a new value “Supplier” will be available to</p>
+<p>be filled.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p37_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-38">
+<h2>Create a new laminate</h2>
+<p>In this exercise, you will learn how to create a new laminate:</p>
+<h2>1. Open material library.</h2>
+<h2>2. Create a new material.</h2>
+<h2>3. Fill up the information like the picture below:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p38_img2.png"/></figure>
+<h2>4. Apply this laminate on your panel by dragging and dropping. The thickness of the part</h2>
+<p>is modified to panel + laminate thickness (19mm + 0.8mm = 19.8mm):</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p38_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-39">
+<h2>Create a new compound</h2>
+<p>This exercise shows how to create a compound panel, composed of 2 layers:</p>
+<h2>1. Open the material library and create a new material “GENERIC 32 Training”.</h2>
+<h2>2. In the material library, under “Material type”, choose “Compound".</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p39_img1.png"/></figure>
+<h2>3. Click on the pen</h2>
+<p>to edit the layers of the compound material:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p39_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p39_img6.png"/></figure>
+<h2>4. In the new window, click on</h2>
+<p>to add a new layer and fill it up like below:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p39_img9.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p39_img10.png"/></figure>
+<h2>5. Click on</h2>
+<p>to copy the “GENERIC 16”.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p39_img12.png"/></figure>
+<h2>6.</h2>
+<p>Exit the two windows by clicking on</p>
+<p>to save your new compound material.</p>
+
+
+</section>
+<section class="manual-page" id="page-40">
+<h1>Manage edgeband/shapes</h1>
+<p>The edgebanding function allows to quickly add edge information on SWOOD panels. There</p>
+<p>is a range of edgebands available in the library, but it is possible to edit them or create</p>
+<p>new versions.</p>
+<h2>Library Edition Interface</h2>
+<p>The edgeband library is available in the SWOOD Design TaskPane tab. To edit it, just right-</p>
+<p>click on one of the materials and click Edit:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p40_img4.png"/></figure>
+<p>Edit the materials library</p>
+<p>In the edgeband edition window, you have access to numerous parameters to define your</p>
+<p>edgebands. You also have access to three libraries that allow you to manage the shape</p>
+<p>of the edgeband (top/bottom and end) and to associate specific machining operations to</p>
+<p>it.</p>
+<p>Edgeband shapes libraries (from left to right):</p>
+<p>- Top/Bottom shaping library</p>
+<p>- End shaping library</p>
+<p>- Additional shape library</p>
+<p>These parameters and libraries are described and explained below.</p>
+
+
+</section>
+<section class="manual-page" id="page-41">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p41_img2.png"/></figure>
+<p>Edgeband library edition window</p>
+<h2>Main</h2>
+<p>This category is used to define the main properties of the edgeband.</p>
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Name</h2>
+<p>Name of edgeband.</p>
+<h2>Description</h2>
+<p>Optional description (shown in brackets).</p>
+<h2>Cost</h2>
+<p>Cost per metre.</p>
+<h2>Reference</h2>
+<p>Reference of the edgeband.</p>
+<h2>Thickness</h2>
+<p>Thickness for the edgeband.</p>
+<h2>Minimum width</h2>
+<p>The minimum width usable for the edgeband.</p>
+<h2>Maximum width</h2>
+<p>The maximum width usable for the edgeband.</p>
+
+
+</section>
+<section class="manual-page" id="page-42">
+<h2>Create body</h2>
+<h2>Add : adds body. The edgeband is added on top of the</h2>
+<p>panel dimensions.</p>
+<h2>None : no body added and no change to the dimensions</h2>
+<p>of the panel.</p>
+<h2>Remove : body added, but the overall panel dimensions</h2>
+<p>are retained.</p>
+<h2>Stock Offset</h2>
+<p>Changes the size of the stock panel. Useful if your</p>
+<p>edgebander does not remove the same thickness as your</p>
+<p>edgeband.</p>
+<h2>Force Stock Exclusion</h2>
+<p>The edgeband is excluded from the stock. It does not</p>
+<p>affect the stock dimensions of the panel.</p>
+<h2>It will not be shown on the exported image.</h2>
+<h2>Reference/ Width table</h2>
+<p>This table will allow the edgeband to choose a different</p>
+<p>reference based on the thickness of the panel it is applied</p>
+<p>to.</p>
+<p>Main parameters</p>
+<h2>There are two parameters that require some extra precision :  "Create body" and "Stock</h2>
+<p>Offset”.</p>
+<h2>Create body, what is it?</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p42_img2.png"/></figure>
+<p>Create body parameter</p>
+
+
+</section>
+<section class="manual-page" id="page-43">
+<h2>Stock offset, what is it?</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p43_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p43_img3.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p43_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p43_img5.png"/></figure>
+<p>Stock offset parameter (EBD CTh = Edgebander calibration thickness, EB Th = Edgeband thickness )</p>
+<h2>Appearance</h2>
+<p>Allows to control the visual effect of the edgeband.</p>
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Color</h2>
+<p>Edgeband colour.</p>
+<h2>Texture</h2>
+<p>Edgeband texture on the panel application.</p>
+<p>Appearance parameters</p>
+<h2>Shape</h2>
+<p>This part is dedicated to the shape of the edgeband. The shape libraries or a sketch can</p>
+<p>be used to define the edge profile.</p>
+<h2>Note : These parameters are usable only on edgebands configured with the option</h2>
+<p>“Create Body: Add” or “Create Body: Remove”.</p>
+
+
+</section>
+<section class="manual-page" id="page-44">
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Shaping</h2>
+<p>Choice of shape to apply.</p>
+<h2>End shaping</h2>
+<p>Choice of shape to apply to the ends.</p>
+<h2>Profile</h2>
+<p>Allows you to apply an imported sketch shape.</p>
+<h2>Use miter-cut</h2>
+<p>When two edges follow each other, allows to create a</p>
+<p>miter-cut instead of an overlap of one on the other.</p>
+<h2>Available only if “Create body” is “Add”</h2>
+<p>Shape parameters</p>
+<h2>Edgeband shape library</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p44_img6.png"/></figure>
+<p>This library is available by clicking</p>
+<p>on the toolbar.</p>
+<p>It allows to define rounded or chamfered shapes on the top and bottom</p>
+<p>of an edgeband.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p44_img4.png"/></figure>
+<p>Edgeband shape library window</p>
+
+
+</section>
+<section class="manual-page" id="page-45">
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Name</h2>
+<p>Name of shape.</p>
+<h2>Description</h2>
+<p>Optional description.</p>
+<h2>TOP / BOTTOM</h2>
+<h2>Shape</h2>
+<p>Choice of the shape to be applied to the top / bottom</p>
+<h2>( Round or Chamfer ).</h2>
+<h2>Width (Chamfer)</h2>
+<p>Chamfer Width.</p>
+<h2>Height (Chamfer)</h2>
+<p>Chamfer Height.</p>
+<h2>X offset (Round)</h2>
+<p>Lateral offset removal applied.</p>
+<h2>Y offset (Round)</h2>
+<p>Vertical offset removal applied.</p>
+<h2>Radius (Round)</h2>
+<p>Radius of fillet.</p>
+<p>Edgeband shape parameters</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p45_img8.png"/></figure>
+<h2>Edgeband end shaping library</h2>
+<p>This library is available by clicking</p>
+<p>on the toolbar.</p>
+<p>It makes it possible to define rounded or chamfered shapes on the ends of</p>
+<p>an edgeband.</p>
+<h2>Note : The end shaping is not applied if the option “Use miter-cut” is on.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p45_img6.png"/></figure>
+<p>Edgeband end shaping library window</p>
+
+
+</section>
+<section class="manual-page" id="page-46">
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Name</h2>
+<p>Name of shape.</p>
+<h2>Description</h2>
+<p>Optional description.</p>
+<h2>Shape</h2>
+<h2>Choice of the shape to be applied ( Round or Cut ).</h2>
+<h2>Distance (Cut)</h2>
+<p>Distance cut</p>
+<h2>Radius (Round)</h2>
+<p>Radius of fillet.</p>
+<p>Edgeband end shaping parameters</p>
+<h2>Additional shape</h2>
+<p>Defining an additional shape allows you to associate, to the edgeband, a material removal</p>
+<p>profile that follows the face on which it is applied.</p>
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Additional shape</h2>
+<p>Shape from the library.</p>
+<h2>User can change additional</h2>
+<h2>shape</h2>
+<p>Allows to change the shape when editing an</p>
+<p>edgeband after insertion.</p>
+<h2>Not allowed edge behaviour</h2>
+<p>Type of alert that signals the user when the face on</p>
+<p>which the edge is inserted does not correspond to</p>
+<p>the additional shape options: None, Warning or Error.</p>
+<p>Additional shape parameters</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p46_img4.png"/></figure>
+<h2>Edge band additional shape library</h2>
+<p>This library is available by clicking</p>
+<p>on the toolbar.</p>
+
+
+</section>
+<section class="manual-page" id="page-47">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p47_img2.png"/></figure>
+<p>Edgeband additional shape library window</p>
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Name</h2>
+<p>Name of the shape.</p>
+<h2>Description</h2>
+<p>Optional description.</p>
+<h2>Position</h2>
+<p>Reference position of the profile: Top, Middle or Bottom</p>
+<h2>Allowed edges</h2>
+<p>Choice of stock faces to which to apply the shape:</p>
+<h2>- All edges : shape applied on all types of edges.</h2>
+<h2>- All straight edges : shape applied only on straight</h2>
+<p>edges.</p>
+<h2>- Stock edges: shape applied only on the chosen</h2>
+<p>edges in “Allowed stock edges » parameter.</p>
+<h2>Allowed stock edges</h2>
+<p>Multiple choice of stock faces to which to apply the</p>
+<p>shape (Front, Right, Back and/or Left).</p>
+<h2>Available only if “Allowed edges” is set on</h2>
+<h2>“Stock edges”.</h2>
+<h2>Remove from edgeband</h2>
+<p>Removes the shape on neighbouring edgebands.</p>
+<h2>Shape</h2>
+<p>Imported shape from a sketch.</p>
+<p>Edgeband additional shape parameters</p>
+
+
+</section>
+<section class="manual-page" id="page-48">
+<h2>Extended properties:</h2>
+<p>Additional variables can be created by using</p>
+<p>on the toolbar. It is possible to create</p>
+<h2>variable types : String / Integer / Real / Boolean . Those variables are exported when</h2>
+<p>creating the SWOOD report.</p>
+<h2>Note : Extended properties applied to edgebands and/or shapes of edgebands can</h2>
+<p>be later used during export “csv” or “xml”.</p>
+<h2>Create a new edgeband</h2>
+<p>Now we have seen the global settings of the edgebands, it is time to create it.</p>
+<h2>1. Open the edgebands library.</h2>
+<h2>2. Right-click on the “Edgebands” node, select “New folder” then name the folder</h2>
+<p>“Training”.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p48_img5.png"/></figure>
+<h2>3. Right-click on the new folder and select “New” to create a new edgeband.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p48_img7.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-49">
+<h2>4. Complete your new edgeband like below:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p49_img2.png"/></figure>
+<h2>5. Open the Edgeband shape library by clicking</h2>
+<p>on the toolbar.</p>
+<h2>6. Create a new shape by clicking</h2>
+<p>on the toolbar and fill your new shape like below:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p49_img11.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p49_img12.png"/></figure>
+<h2>7. Click</h2>
+<p>to save your library and exit the window.</p>
+<h2>8. Apply your new edgeband shape on your edgeband.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p49_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-50">
+<h2>9. Open the Edgeband additional shape library by clicking</h2>
+<p>on the toolbar.</p>
+<h2>10. Create a new additional shape by clicking</h2>
+<p>on the toolbar.</p>
+<h2>11. Click</h2>
+<p>on the “Shape” parameter to define the profile of the additional shape.</p>
+<h2>12. Select the file GrooveSketch.SLDPRT available on the exercise folder.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p50_img13.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p50_img14.png"/></figure>
+<h2>13. Click</h2>
+<p>and fill the other parameters like below:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p50_img4.png"/></figure>
+<h2>14. Apply your new additional shape on your edgeband.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p50_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-51">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p51_img1.png"/></figure>
+<h2>15. Now the edgeband is finished. Click</h2>
+<p>to save the library and return in the</p>
+<p>SOLIDWORKS window.</p>
+<h2>16. Create a new SWOOD Panel using the template file.</h2>
+<h2>17. Apply the new edgeband on the SWOOD Panel by dragging and dropping from the</h2>
+<p>library to the edge of the panel.</p>
+<h2>Apply it in the following order: 1.Front  2.Back  3.Right  4.Left</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p51_img9.png"/></figure>
+<h2>18. The result that can be observed:</h2>
+<ul><li>The shape of the top and bottom of each edgeband.</li><li>The overlapping of the edges, which depends on the order of insertion.</li><li>The groove applied only on the back edge and its extension on the neighbouring</li></ul>
+
+
+
+
+
+<p>edgebands.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p51_img7.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-52">
+<h2>IMPORTANT : Be careful to the order in which you apply your edgebands, as this influences</h2>
+<p>how they overlap on one another at the corners.</p>
+<p>With the impact on solid bodies “Remove”, the first edgeband inserted covers the other</p>
+<p>ones:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p52_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p52_img3.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-53">
+<h1>SWOOD Panel</h1>
+<p>SWOOD supports different types of panels: single, curved and multi-body. This section will</p>
+<p>examine the panel edit command and how to change the properties of a SWOOD Panel.</p>
+<p>Then we will see how to add parameters to panels and how to easily make copies of</p>
+<p>existing panels in the library.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p53_img3.png"/></figure>
+<p>A SWOOD Panel is a SOLIDWORKS part to which a SWOOD material is added.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p53_img2.png"/></figure>
+<p>Edit Panel Command</p>
+
+
+</section>
+<section class="manual-page" id="page-54">
+<h2>Edit Panel Command Interface</h2>
+<p>The</p>
+<p>command is available in the SWOOD Design menu.</p>
+<p>It gives a quick visual of the panel properties, but also allows to modify them easily. It also</p>
+<p>gives access to the dimensions of the panel, its orientation and the different materials</p>
+<p>which it is composed of. It is also possible to associate parameters to the panel and</p>
+<p>control them in this command.</p>
+<h2>Dimensions</h2>
+<h2>In the first group of parameters, the dimensions of the panel can be observed if the</h2>
+<h2>custom properties have been defined (see the first exercise of this chapter). These</h2>
+<p>dimensions are editable, but if the panel has a material with a defined thickness, then the</p>
+<p>thickness of the panel cannot be changed.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p54_img4.png"/></figure>
+<p>Dimensions properties of a panel with material</p>
+<h2>Panel</h2>
+<p>In this section, it is possible to define the direction of the thickness and the direction of the</p>
+<p>right side of the panel.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p54_img6.png"/></figure>
+<p>Panel section interface</p>
+
+
+</section>
+<section class="manual-page" id="page-55">
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Top direction</h2>
+<p>Orients the Z axis of the panel along the selected</p>
+<p>SOLIDWOKRS axis (Along X, Along Y or Along Z).</p>
+<p>Use the icon</p>
+<p>to reverse the direction .</p>
+<h2>Length direction</h2>
+<p>Orients the X axis of the panel by specifying an angle value</p>
+<p>that corresponds to a rotation around the Z axis of the</p>
+<p>panel.</p>
+<p>It is possible to set the parameter with custom values.</p>
+<p>Panel section parameters</p>
+<p>To change these directions, there are two ways:</p>
+<p>1. Modifying it with SWOODPanel parameters:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p55_img3.png"/></figure>
+<p>Predefined parameters for panel orientation</p>
+
+
+</section>
+<section class="manual-page" id="page-56">
+<p>2. Selecting a flat face or an edge in the SOLIDWORKS view and clicking on the</p>
+<p>arrow icon</p>
+<p>next to the direction we want to define.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p56_img14.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p56_img17.png"/></figure>
+<h2>Face</h2>
+<h2>Edge</h2>
+<p>Manual selection for panel orientation</p>
+<h2>Curved panel</h2>
+<p>It is possible to choose the type of panel by clicking on</p>
+<p>In SWOOD, a panel can be defined as a curved panel. To do this, simply select a</p>
+<p>SOLIDWORKS sketch to define its curvature:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p56_img12.png"/></figure>
+<p>Curved panel section interface</p>
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Support sketch</h2>
+<p>References to a SOLIDWORKS sketch that defines</p>
+<p>the support of the panel.</p>
+<h2>Angle</h2>
+<p>Defines the front face of the panel as tangent to the</p>
+<p>sketch (Along sketch) or normal to the sketch</p>
+<p>(Opposite to sketch).</p>
+<p>Curved panel section parameters</p>
+
+
+</section>
+<section class="manual-page" id="page-57">
+<h2>Multiple stocks</h2>
+<p>It is possible to choose the type of panel by clicking on</p>
+<p>In SWOOD, a multibody part can be defined as a multiple stocks panel. Then it is possible</p>
+<p>to define each body as a simple panel or a curved panel and fill in the information for each</p>
+<p>one:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p57_img15.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p57_img16.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p57_img17.png"/></figure>
+<p>Multiple stocks section interface</p>
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Material</h2>
+<p>Defines the SWOOD material to be applied to</p>
+<p>the panel.</p>
+<p>The icon</p>
+<p>allows you to delete the materials</p>
+<p>The icon</p>
+<p>opens the material library in a</p>
+<p>new window.</p>
+<h2>Top direction</h2>
+<p>Direction of the top panel according to the</p>
+<p>selected SOLIDWORKS reference (an edge or</p>
+<p>a face)s</p>
+<h2>(ONLY FOR SIMPLE PANEL)</h2>
+<p>The icon</p>
+<p>reverses the direction.</p>
+<h2>Edgeband</h2>
+<p>Orientation of the desired face/edgeband</p>
+<p>according to the selected SOLIDWORKS</p>
+<p>reference (an edge or a face).</p>
+<h2>(</h2>
+<h2>)</h2>
+<h2>(ONLY FOR SIMPLE PANEL)</h2>
+<p>The icon</p>
+<p>reverses the direction.</p>
+<p>The icon</p>
+<p>allows you to select the face you</p>
+<p>want to orientate: Front, Right, Rear or Left.</p>
+<h2>Support sketch</h2>
+<p>References to a SOLIDWORKS sketch that</p>
+<p>defines the support of the panel.</p>
+<h2>(ONLY FOR CURVED PANEL)</h2>
+
+
+</section>
+<section class="manual-page" id="page-58">
+<h2>Grain direction</h2>
+<p>Defines the grain angle of the material</p>
+<p>specifying an angle value.</p>
+<h2>Stock extension</h2>
+<p>Defines an equal stock extension all around the</p>
+<p>panel.</p>
+<p>Multiple stocks section parameters</p>
+<h2>Materials</h2>
+<h2>This section is not available for the Multiple stocks panels; it is possible to apply a main</h2>
+<p>material to the panel as well as laminates.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p58_img2.png"/></figure>
+<p>Materials section interface</p>
+<p>At the top of the section, a toolbar allows to manage the different materials applied to the</p>
+<p>panel. The different actions of the buttons are explained in the table below :</p>
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Top laminate</h2>
+<p>Displays the parameters to manage the top</p>
+<p>laminate.</p>
+<h2>Main</h2>
+<p>Displays the parameters to manage the main</p>
+<p>material.</p>
+<h2>Bottom laminate</h2>
+<p>Displays the parameters to manage the</p>
+<p>bottom laminate.</p>
+<h2>Reverse</h2>
+<p>Reverses the laminates of the panel.</p>
+<h2>Delete</h2>
+<p>Deletes the selected laminate.</p>
+<h2>Display stock</h2>
+<p>Displays or not a graphical representation of</p>
+<p>the stock in the SOLIDWORKS view.</p>
+<h2>Display stock</h2>
+<p>Displays or not a graphical representation of</p>
+<p>the curved panel stock in the SOLIDWORKS</p>
+<p>view.</p>
+<h2>(ONLY FOR CURVED PANEL)</h2>
+<p>Materials section toolbar</p>
+
+
+</section>
+<section class="manual-page" id="page-59">
+<p>To define a material, it is possible to select one from the drop-down list, but it is also possible</p>
+<p>to click on the arrow icon</p>
+<p>to open the material library in a new window and select the</p>
+<p>desired material.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p59_img5.png"/></figure>
+<p>Pop-up window to select material</p>
+<p>It is useful to display the window when the library contains a lot of material. Indeed, the library</p>
+<p>is organized in folders; a search bar allows to find the material more quickly and filters allow</p>
+<p>to display only the desired types of material.</p>
+<p>The parameters available for the main material are listed in the following table:</p>
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Material</h2>
+<p>Applies a SWOOD material from the library to the</p>
+<p>panel.</p>
+<p>The scissor icon</p>
+<p>allows to delete the material</p>
+<p>once applied.</p>
+<h2>Grain is vertical</h2>
+<p>When a material has a grain, the direction of the</p>
+<p>grain is along the X axis of the panel if the box is</p>
+<p>unchecked, and along the Y axis of the panel if the</p>
+<p>box is checked.</p>
+<h2>Stock extension</h2>
+<p>Adds an equal extension all around the stock.</p>
+<p>When this parameter is being edited, clicking on</p>
+<h2>(ONLY FOR MATERIAL</h2>
+<h2>WITH GRAIN)</h2>
+<p>the arrow icon</p>
+<p>opens a window that allows to</p>
+<p>add extensions of different sizes on the different</p>
+<p>sides.</p>
+<p>Main material parameters</p>
+
+
+</section>
+<section class="manual-page" id="page-60">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p60_img1.png"/></figure>
+<p>Pop-up window for stock extension</p>
+<p>The parameters available for the laminates are listed in the table below:</p>
+<h2>Parameters</h2>
+<h2>Definition</h2>
+<h2>Material</h2>
+<p>Applies a SWOOD laminate from the library to the</p>
+<p>panel.</p>
+<p>The scissor icon</p>
+<p>allows to delete the material</p>
+<p>once applied.</p>
+<h2>Grain/Stock angle</h2>
+<p>Defines a specific orientation for the laminate. It is</p>
+<p>possible to orient it along the X or Y axis of the panel</p>
+<p>but also to set a custom angle.</p>
+<h2>Stock extension</h2>
+<p>Adds an equal extension all around the laminate</p>
+<p>stock.</p>
+<p>Laminate parameters</p>
+<h2>Parameters</h2>
+<p>This section lists all the custom properties of the document that are not specific to SWOOD.</p>
+<p>This allows to modify them directly from the panel edit command.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p60_img3.png"/></figure>
+<p>Parameters section interface</p>
+
+
+</section>
+<section class="manual-page" id="page-61">
+<h2>Add an extra parameter</h2>
+<p>This exercise is about how to set additional parameters in a panel.</p>
+<h2>We will edit the panel named Generic+DrillsBlind in order to create a parameter that will</h2>
+<p>drive the interaxial distance.</p>
+<h2>1. Edit the Generic+DrillsBlind panel from the panel library.</h2>
+<h2>2. Open Custom properties window:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p61_img2.png"/></figure>
+<h2>3. Add a new custom property “ Interaxial distance ” then set it to 64:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p61_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-62">
+<h2>4. Select the “LPattern1” feature in the Feature Manager to display the dimensions. Then</h2>
+<h2>double-click on the blue bubble of one of the Smart dimension 32 to open the setting</h2>
+<p>window:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p62_img4.png"/></figure>
+<h2>5. Write "=" instead of the distance value and select the custom property created</h2>
+<p>previously. Then validate to apply the modification.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p62_img2.png"/></figure>
+<h2>6. Repeat the process on the second Smart dimension 32.</h2>
+<h2>7. This value 32 is used in the equations in the document. Open the equation manager</h2>
+<p>to replace it with the custom property.</p>
+
+
+</section>
+<section class="manual-page" id="page-63">
+<p>Right-click on the Equations folder on the Feature Manager then select “Manage</p>
+<p>Equations…”:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p63_img2.png"/></figure>
+<h2>8. Replace the value 32 with the name of the custom property:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p63_img4.png"/></figure>
+<h2>9. Edit the panel. You can now see and control the added custom property from the</h2>
+<p>Parameters section:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p63_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-64">
+<h2>10. Try changing the values of the parameters to see the result.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p64_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-65">
+<h1>FRAMES</h1>
+<h1>At the end of this chapter, you'll be able to:</h1>
+<h1>Insert easily a panel into an assembly</h1>
+<h1>Understand how a panel is constrained to</h1>
+<h1>follow the dimensions of a frame</h1>
+<h1>Create different types of frames</h1>
+</section>
+<section class="manual-page" id="page-66">
+<h2>What is a SWOOD Frame?</h2>
+<p>A SWOOD Frame is a parametric SOLIDWORKS assembly which allows to quickly build a</p>
+<p>piece of furniture. There are, by default, several parameters to drive a SWOOD Frame.</p>
+<p>For example: width, height and depth. It is also possible to add additional parameters to</p>
+<p>drive more specific dimensions (for example: a plinth height).</p>
+<p>When creating a SWOOD Frame with all the parameters, it is possible to save it in the</p>
+<p>library and re-use it for a new project.</p>
+<p>This section will examine:</p>
+<p>•</p>
+<p>How to create a frame;</p>
+<p>•</p>
+<p>How to configure it;</p>
+<p>•</p>
+<p>How to save a template in the library.</p>
+<p>In SWOOD Design, there are 2 important functions called “SWOOD Frame” and</p>
+<p>“SWOODBox”. The difference between these 2 functions is important and must be</p>
+<p>understood for future projects.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p66_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p66_img2.png"/></figure>
+<p>SWOOD Frame is the carcase of the</p>
+<p>furniture. It can be mainly the top,</p>
+<p>bottom, left and right of the furniture.</p>
+<p>SWOODBox</p>
+<p>is</p>
+<p>the</p>
+<p>parametric</p>
+<p>assemblies for components insertion</p>
+<p>in the SWOOD Frame. For example:</p>
+<p>shelf, feet and drawer.</p>
+<p>Difference between SWOOD Frame (1) and SWOOD Box (2)</p>
+
+
+</section>
+<section class="manual-page" id="page-67">
+<p>As seen in the SWOOD Panels, the dimensions are linked to custom properties:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p67_img2.png"/></figure>
+<p>Custom properties of the assembly to control the frame dimensions</p>
+<h2>The SWOODBox dimensions will change if the dimensions of the carcase are modified.</h2>
+<p>A frame is composed of SWOOD Panels to which mates and equations are added so that</p>
+<p>they follow the dimensions of the frame. Here below is a quick description of the interfaces</p>
+<p>used for the frames.</p>
+<h2>Useful Interfaces</h2>
+<h2>Library</h2>
+<p>In the SWOOD Data, a folder is reserved for the frames and allows direct access to SWOOD</p>
+<p>Frames in the library present in the TaskPane.</p>
+<h2>Edit Frame</h2>
+<p>The “Edit Frame” command allows control of the dimensions of the frames or any properties</p>
+<p>associated with it. It is divided into three parts:</p>
+<h2>Categories</h2>
+<h2>Description</h2>
+<h2>Size</h2>
+<p>View and control of the length, width and thickness of</p>
+<p>the frame.</p>
+<h2>Material</h2>
+<p>List of materials present in the frame</p>
+<h2>Parameters</h2>
+<p>Control of custom properties specific to the frame.</p>
+<p>The different parts of the panel editing command</p>
+
+
+</section>
+<section class="manual-page" id="page-68">
+<h2>Inserting Command</h2>
+<p>The "Create a New Panel" command is useful to easily insert and constrain a panel in a frame.</p>
+<p>It offers a simple representation of the panel defined by its dimensions which can be modified,</p>
+<p>moved or oriented using manipulators. The command is divided into four parts:</p>
+<h2>Categories</h2>
+<h2>Description</h2>
+<h2>Keyboard Shortcuts</h2>
+<p>List of some useful shortcuts.</p>
+<h2>Buttons</h2>
+<p>Three buttons to manage panels (free insertion, specific</p>
+<p>position insertion and delete) and an option button.</p>
+<h2>Panel</h2>
+<p>Information about the selected panel.</p>
+<h2>Design Tree</h2>
+<p>List of inserted panels and associated mates.</p>
+<p>The different parts of the panel editing command</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p68_img2.png"/></figure>
+<p>Panel during insertion with manipulators (top face = purple / front face = red).</p>
+
+
+</section>
+<section class="manual-page" id="page-69">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p69_img3.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p69_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p69_img4.png"/></figure>
+<p>Create a new panel command</p>
+<p>Edit Frame command</p>
+<p>Frame library</p>
+
+
+</section>
+<section class="manual-page" id="page-70">
+<h2>Inserting a panel into a frame</h2>
+<p>In this exercise, we will see how to insert a panel into a frame and constrain it both in size</p>
+<p>and position. We will use the general method to understand in detail how this works.</p>
+<h2>1. Create a new frame from SOLIDWORKS “New SOLIDWORKS Document” or right-click</h2>
+<p>on the frame library, then select New:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p70_img9.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p70_img7.png"/></figure>
+<h2>2. When you want to create a frame from square one, you need to save the file before</h2>
+<p>inserting the panel. Save it as “Training Frame 1”.</p>
+<h2>3. Now you will have a new assembly (from a SWOOD</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p70_img11.png"/></figure>
+<p>template)</p>
+<p>which</p>
+<p>includes</p>
+<p>several</p>
+<p>planes</p>
+<p>(Top/Bottom;</p>
+<p>Right/Left;</p>
+<p>Front/Back).</p>
+<p>These</p>
+<p>planes will be useful for the following steps.</p>
+<h2>Frame orientation:</h2>
+<h2>Width along X</h2>
+<h2>Depth along Y</h2>
+<h2>Height along Z</h2>
+<p>New empty frame</p>
+<h2>4. Select</h2>
+<p>in the SWOOD Design Tab (the command appears on</p>
+<h2>the left, in the Property Manager).</h2>
+<h2>5. Insert a new panel by clicking</h2>
+<p>. This will add a schematic panel in the</p>
+<p>SOLIDWORKS view.</p>
+
+
+</section>
+<section class="manual-page" id="page-71">
+<h2>6. The panel has no defined place in the frame. The orientation needs to be changed, with</h2>
+<p>the circular arc in front of the panel and the correct dimensions defined with the</p>
+<p>orange arrows:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p71_img7.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p71_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p71_img1.png"/></figure>
+<h2>7. Exit the command by clicking</h2>
+<p>. This will insert the panel anywhere into the</p>
+<p>assembly as a SOLIDWORKS part (if a summary window opens, close it; this will be</p>
+<p>seen later):</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p71_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-72">
+<h2>8. The goal now is to constrain the position and dimensions of our panel.</h2>
+<p>For the position, we will use the basic SOLIDWORKS constraint mates. Make these</p>
+<p>different planes with a constraint mate to obtain the right result:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p72_img9.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p72_img10.png"/></figure>
+<p>1. Front assembly plane with Front panel plane</p>
+<p>2. Left assembly plane with Bottom panel plane</p>
+<p>3. Top assembly plane with Left panel plane</p>
+<h2>9. We will use the "Edit panel" command to assign the dimensions. Open the command</h2>
+<p>and select the panel.</p>
+<h2>10. Next to the dimensions "Length" and "Width" there is the icon</h2>
+<p>that allows you</p>
+<p>to add an equation in order to control them.</p>
+<p>To define an equation, select the entities you want to use for the distance and click on</p>
+<p>the icon. You can use different type of entities like points, edges, planes.</p>
+
+
+</section>
+<section class="manual-page" id="page-73">
+<h2>11. To constrain the Length dimension, select Top and Bottom assembly planes. Then</h2>
+<p>create the Length equation:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p73_img2.png"/></figure>
+<h2>12. Constrain the Width dimension the same way: select Front and Back assembly planes.</h2>
+<p>Then create the Width equation:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p73_img10.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-74">
+<h2>13. As you may have noticed, the panel has adapted itself to the side of the frame. In order</h2>
+<p>to see what these equations do, we will modify the dimensions of the frame.</p>
+<h2>14. Open the</h2>
+<p>command and redefine the dimensions of the frame. The</p>
+<p>panels follow the dimension of the frame.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p74_img4.png"/></figure>
+<p>This method is generally used for adding dimensional constraints to the panels in a frame.</p>
+<p>Planes, edges or points can be used to define the equations.</p>
+<p>In the following exercise, we will see how to use the panel insertion command to speed up</p>
+<p>insertion in the case of constraints on planes.</p>
+
+
+</section>
+<section class="manual-page" id="page-75">
+<h2>Step to create a SWOOD Frame</h2>
+<p>Now, in order to see how to do the panel insertion, add a parameter, save in the library,</p>
+<p>re-use an existent frame and modify it, we will work on the conception of a basic piece of</p>
+<p>furniture.</p>
+<h2>1. Create a new frame using the SWOODFrame Template.</h2>
+<h2>2. Save it as “Training Frame”.</h2>
+<h2>3. Select</h2>
+<h2>in the SWOOD Design Tab.</h2>
+<h2>4. Insert a new panel by clicking</h2>
+<p>and define the library panel file you want to use</p>
+<p>for the insertion:</p>
+<p>1. Click the arrow icon in the Panel group to open the panel library</p>
+<h2>2. Select the Generic panel</h2>
+<p>3. Click the validate button to apply your choice</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p75_img7.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-76">
+<h2>Just after you click on “new panel”, do not forget to select a panel! It is important if</h2>
+<h2>you want a specific panel from the library, otherwise the inserted panel will be the</h2>
+<h2>SWOOD Panel template.</h2>
+<h2>Note : you can also right-click on a panel in the library and select “ Insert copy ”. It will</h2>
+<p>automatically select the material of the panel.</p>
+<h2>5. Now we must place our panel correctly to the left of our SWOOD Frame .</h2>
+<p>First, rotate your panel by 90° using the selected arc (highlighted in blue):</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p76_img3.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-77">
+<h2>6. For the dimensions and the position, you must use the orange arrows of each faces.</h2>
+<p>Drag and drop a dimension arrow or a face to a plane to create a mate with it. When</p>
+<p>a face is constrained, a red dot appears on it.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p77_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p77_img13.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p77_img15.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p77_img18.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p77_img6.png"/></figure>
+<p>Position the panel as follows:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p77_img7.png"/></figure>
+<p>1.</p>
+<p>Drag the arrow on the back plane</p>
+<p>2.</p>
+<p>Drag the arrow on the front plane</p>
+<p>3.</p>
+<p>Drag the arrow on the top plane</p>
+<p>4.</p>
+<p>Drag the arrow on the bottom</p>
+<p>plane</p>
+<p>5.</p>
+<p>Drag the bottom panel face</p>
+<p>(opposite to the top/purple face)</p>
+<p>The panel is inside</p>
+<p>the frame</p>
+<p>on the left plane</p>
+
+
+</section>
+<section class="manual-page" id="page-78">
+<h2>7. Now the left panel is fully constraint in position and dimensions.</h2>
+<h2>8. Click</h2>
+<p>to choose between predefined positions. It will put the panel at the</p>
+<p>correct angle orientation but without mates.</p>
+<h2>9. Click on the right panel to insert it with predefined dimension:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p78_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p78_img7.png"/></figure>
+<h2>10. When the panel appears, just press “C” on your keyboard and all mates of the panel</h2>
+<p>will be defined according to the planes available:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p78_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-79">
+<h2>11. Insert the top panel, pull on the left and right orange arrows to put it between the</h2>
+<p>panels.</p>
+<h2>12. Define all the other mates by pressing “C” . Stay in the menu, do not validate yet .</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p79_img2.png"/></figure>
+<h2>13. If you have a defined panel, you can copy it with all the mates except for the copy’s</h2>
+<p>direction. Select the top panel, press “CTRL”, drag it to the bottom and release by left-</p>
+<h2>clicking before releasing the “CTRL” key:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p79_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-80">
+<h2>14. A copy of the original panel will be created with all the mates already previously set</h2>
+<p>except the top mate. Finish to constrain the bottom panel. Drag the purple face on the</p>
+<p>bottom plane to fully defined the last panel:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p80_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p80_img6.png"/></figure>
+<h2>15. Note that in the schematic panels, the pink face is for the front of the panel and the</h2>
+<h2>purple face is for the top of the panel .</h2>
+<h2>16. The bottom panel seen above has a wrong Z orientation. We need to switch the</h2>
+<h2>orientation of the bottom panel. For this, select the bottom panel and press “T” on</h2>
+<p>your keyboard. The top/bottom orientation is switched. Make sure to have all top</p>
+<p>panels inside the frame:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p80_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-81">
+<h2>17. Now let’s create a distance (50mm) between the bottom panel and the bottom plane</h2>
+<p>to add a plinth in the frame.</p>
+<h2>18. Click on the middle red button: a window appears to allow modification of  the type of</h2>
+<p>mate. Select a distance</p>
+<p>, enter it, flip the direction with</p>
+<p>and validate.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p81_img7.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p81_img8.png"/></figure>
+<h2>19. We will add a plinth in our frame using a front panel. Insert a front panel and constrain</h2>
+<p>it to fill in the area under the bottom panel:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p81_img11.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p81_img10.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-82">
+<h2>20. Edit the front mate of your plinth. Make a distance (50mm) with the front plane.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p82_img2.png"/></figure>
+<h2>21. The frame is now finished. It is however necessary to check everything before</h2>
+<p>validating the insertion command. Use the Design Tree to have a quick view of your</p>
+<p>panels.</p>
+<h2>- Make sure all your panels have an associated panel file (generic).</h2>
+<h2>- Make sure all your panels have an appropriated and logical name.</h2>
+<h2>- Make sure all your panels have the correct orientation (check the color faces in the</h2>
+<h2>SOLIDWORKS view: purple = top face and pink = front face).</h2>
+<h2>- Make sure all your panels are constrained (panel icon in Design Tree must be blue</h2>
+<h2>and schematic panel color in SOLIDWORKS view must be dark grey).</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p82_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p82_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-83">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p83_img1.png"/></figure>
+<h2>22. Exit the command by clicking</h2>
+<p>. SWOOD will create all the panels with all the mates</p>
+<p>and dimensions’ equations. A summary window appears to see if there are any</p>
+<p>problems that happened during insertion.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p83_img7.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p83_img8.png"/></figure>
+<h2>23. Close the summary window and check if everything correctly does what it is supposed</h2>
+<p>to when changing the dimensions of the frame.</p>
+<h2>24. Open the</h2>
+<p>command and set the following dimensions.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p83_img10.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p83_img11.png"/></figure>
+<h2>25. Now we will see how to drive the plinth depth and height. By default, SWOOD drives</h2>
+<p>the custom properties Width, Height and Depth. However, we can also drive another</p>
+<p>custom property if we fill it up manually.</p>
+
+
+</section>
+<section class="manual-page" id="page-84">
+<h2>26. Open the Files Properties window of your assembly by clicking</h2>
+<p>and add 2 custom</p>
+<p>properties (“Plinth Depth” and Plinth Height” properties on the assembly file) to drive</p>
+<p>the plinth depth and height:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p84_img7.png"/></figure>
+<h2>27. Now we must associate these parameters to the dimensions we want to drive on</h2>
+<p>SWOOD.</p>
+<h2>Plinth Depth :</h2>
+<p>1. Click on the “Value/Text Expression” of “Plinth Depth”</p>
+<p>2. Select the mate in the Feature Tree that drives the depth plinth distance</p>
+<p>3. Click on the dimension</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p84_img9.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-85">
+<h2>Plinth Height:</h2>
+<p>1. Click on the “Value/Text Expression” of “Plinth Height”</p>
+<p>2. Select the mate in the Feature Tree that drives the depth plinth distance</p>
+<p>3. Click on the dimension</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p85_img8.png"/></figure>
+<p>Then click OK to exit the window.</p>
+<h2>28. Open the</h2>
+<p>command. Now we can drive and change the dimensions of</p>
+<p>the plinth in the Parameters Group (you can play with the dimensions of the plinth to</p>
+<p>see the results).</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p85_img6.png"/></figure>
+<h2>29. “Save As” your Frame in the SWOOD Data Frames folder and rename it S1 . We will</h2>
+<p>reuse it in the Layout section of the manual.</p>
+
+
+</section>
+<section class="manual-page" id="page-86">
+<h2>30. (OPTIONAL) If you want to play with the panel insertion command, you can continue</h2>
+<p>your frame by adding separations and shelves like the following example:</p>
+<p>1. Add a separator with a distance mate of 500mm from the left of the frame.</p>
+<p>2. Add a shelf in the left compartment with a distance mate of 200mm from the</p>
+<p>bottom of the frame.</p>
+<p>3. Add a second shelf in the left compartment with a distance mate of 200mm</p>
+<p>from the previous shelf.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p86_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p86_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p86_img3.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-87">
+<h2>Create a curved frame in context</h2>
+<h2>In order to understand and learn how to build complex furniture, a curved frame will be</h2>
+<p>realised in this present exercise. In this exercise we will use a file provided in the exercise</p>
+<p>folder, which contains an already existing sketch.</p>
+<h2>1. To start with, we are going to record an empty panel in the library. In order to do so,</h2>
+<p>create a new SOLIDWORKS file and select the template previously created in the</p>
+<p>Panels Chapter.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p87_img4.png"/></figure>
+<h2>2. Save the panel in the Panel Library:</h2>
+<h2>SWOODData\SWOODDesign\Panels\Specials Panels\ Empty Panel.SLDPRT</h2>
+<h2>3. Close the panel file and open the file in:</h2>
+<p>Exercises\Exercises_Frames\SWOODDesign\Exercises\C2.SLDASM</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p87_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-88">
+<h2>4. Right-Click on the previously saved panel in the Panel Library and click “Insert copy”:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p88_img4.png"/></figure>
+<h2>5. Insert a Top panel and a Bottom panel. Then validate the command to insert the two</h2>
+<h2>empty panels:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p88_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-89">
+<h2>6. Select the Bottom plane of the Bottom panel and the Bottom_Offset plane of the</h2>
+<h2>assembly and create a coincident mate:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p89_img2.png"/></figure>
+<h2>7. Right-Click on the Bottom panel in the Feature Manager and click “Fix” to mate the</h2>
+<p>part in its position. Then do the same for the Top panel:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p89_img4.png"/></figure>
+<h2>8. Click on the Bottom panel in the Feature Manager and edit it in the context of the</h2>
+<p>assembly:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p89_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-90">
+<h2>9. Edit the Sketch1 and delete all the lines:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p90_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p90_img5.png"/></figure>
+<h2>10. Select the contour (interior for left/right; exterior for front/back) and “Convert</h2>
+<p>Entities”:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p90_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-91">
+<h2>11. The contour will be created on the sketch. Use the function “Trim entities” on the edges</h2>
+<p>that exceed (just drag on the edge that is exceeding):</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p91_img2.png"/></figure>
+<h2>12. Now the sketch is created. Extrude it with the option Up to surface selecting Top plane</h2>
+<p>inside the part.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p91_img7.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-92">
+<h2>13. Note that if the material is changed the thickness will adapt itself. Drag and drop the</h2>
+<p>GENERIC 16 on the panel:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p92_img4.png"/></figure>
+<h2>14. Click on the Top panel in the Feature Manager and edit it in the context of the</h2>
+<p>assembly:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p92_img6.png"/></figure>
+<h2>15. Edit Sketch1 and delete all the lines. Then select the exterior contour and convert the</h2>
+<p>entities:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p92_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-93">
+<h2>16. Extrude it with the option Up to surface selecting Top plane inside the part.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p93_img2.png"/></figure>
+<h2>17. Apply GENERIC 16 on the top panel:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p93_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-94">
+<h2>18. Insert a new plane, referenced with the selected point (in pink) and the Front plane of</h2>
+<p>the assembly:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p94_img2.png"/></figure>
+<h2>19. Insert a similar plane but in the back:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p94_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-95">
+<h2>20. Click on</h2>
+<p>to open the panel insertion command then add a</p>
+<p>partition:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p95_img4.png"/></figure>
+<h2>21. Insert the panel between both planes previously created, as well as between the</h2>
+<p>bottom plane of the assembly and the bottom face of the bottom panel:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p95_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-96">
+<h2>22. Validate the command to insert the panel. The new panel has no mate in X axis,</h2>
+<p>therefore add a coincident mate with the centre line of the Main Sketch and the Half-</p>
+<p>thickness plane of the panel:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p96_img2.png"/></figure>
+<h2>23. In a standard SWOODBox insertion, the furniture is rectangular. Here, the furniture is</h2>
+<p>curved so it is necessary to create panels with machining. Therefore, for the following</p>
+<p>left, right and middle separation, “Generic+Drills” will be used.</p>
+<h2>24. “Insert copy” of “Generic+DrillsBlind” to insert it to the left and right of the furniture:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p96_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-97">
+<h2>25. Insert a left panel and use the triad to rotate the panel. Create a 45° rotation or use</h2>
+<p>the green tick:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p97_img2.png"/></figure>
+<h2>26. Put the top and bottom panels in the following position:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p97_img5.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p97_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-98">
+<h2>27. Put the left and right panels in the following position:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p98_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p98_img5.png"/></figure>
+<h2>28. Finally, put the back panel in the following position (the panel is inside plane 3):</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p98_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-99">
+<h2>29. Do the same thing for the right side of the furniture to obtain the following frame:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p99_img2.png"/></figure>
+<h2>30. Insert a “Generic+DrillsThrough” panel in the middle of the frame. Then constrain it</h2>
+<p>between top and bottom panels, followed by the front and back of the panel with the</p>
+<p>Front and Back planes. Then do the same with the bottom face of the panel with the</p>
+<p>bottom face of the partition panel above.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p99_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-100">
+<h2>31. Insert a new “Empty Panel” in the bottom plane and rename it “Plinth” before validating</h2>
+<p>the command:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p100_img4.png"/></figure>
+<h2>32. Fix the Plinth panel, edit its Sketch1 , delete all the lines, then select the line inside and</h2>
+<p>convert entities:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p100_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-101">
+<h2>33. Extrude this line as a thin feature of 16mm to the “Bottom_Offset” plane:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p101_img2.png"/></figure>
+<h2>34. Edit the panel and change it by clicking on “curved panel”:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p101_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-102">
+<h2>35. Select the sketch used to extrude the panel as the support curve and the dimensions</h2>
+<p>will change:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p102_img4.png"/></figure>
+<h2>36. Change the material of the panel selecting “GENERIC 16” in the drop-down list. Then</h2>
+<p>exit the command:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p102_img6.png"/></figure>
+<h2>37. Do the same for the back plinth. Insert an Empty Panel and fix it. Edit its Sketch1and</h2>
+<p>convert entities of the back interior, Extrude the sketch to the plane “Bottom Offset”</p>
+<p>inverting the direction of the thin feature. Then convert panel to “curved panel” and</p>
+<p>change the material to “GENERIC 16”.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p102_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-103">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p103_img2.png"/></figure>
+<h2>38. To add the shelves, start by showing the Shelves sketch (it will be useful for the next</h2>
+<p>steps):</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p103_img4.png"/></figure>
+<h2>39. Insert an Empty Panel as Shelf then constrain the Bottom plane of the panel with the</h2>
+<p>Shelves plane:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p103_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-104">
+<h2>40. Fix the shelf panel, edit its Sketch1, delete all the lines, then convert entities of the left</h2>
+<p>side of the Shelves sketch.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p104_img2.png"/></figure>
+<h2>41. Extrude to surface “Top” of the part and validate the extrusion:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p104_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-105">
+<h2>42. Apply the “GENERIC 16” on the panel by dragging and dropping:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p105_img2.png"/></figure>
+<h2>43. Use the “Mirror component” to copy the part on the other side using the MiddleL</h2>
+<p>plane:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p105_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-106">
+<h2>44. Use the option “Linear Component Pattern” to create the 2 other shelves by using</h2>
+<p>both previous ones spaced by 300mm to the top.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p106_img4.png"/></figure>
+<h2>45. The frame is now done. You can change the material (by dragging &amp; dropping), add</h2>
+<p>more shelves, add connectors.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p106_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-107">
+<h1>CONNECTORS</h1>
+<h1>At the end of this chapter, you'll be able to:</h1>
+<h1>Fill the library with new connectors</h1>
+<h1>Define rules in order to create custom</h1>
+<h1>connectors</h1>
+</section>
+<section class="manual-page" id="page-108">
+<h2>What is a SWOOD Connector?</h2>
+<p>In SWOOD Design, it is possible to create connections between different SWOOD Panels</p>
+<p>that have a contact surface. These elements are called Connectors and allow to create</p>
+<p>machinings on the panels and to insert hardwares into the Frames.</p>
+<p>Connectors have associated rules in order to fit the size of the assemblies’ contact</p>
+<p>surface.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p108_img2.png"/></figure>
+<p>Inserted hardwares and machinings created between two panels with a SWOOD Connector</p>
+<p>Many connectors are already present in the SWOOD Library, but it is possible to create</p>
+<p>and customise them and their rules. Before creating and inserting a connector, we must</p>
+<p>examine the interfaces used.</p>
+<h2>Command and Library Interfaces</h2>
+<h2>Library</h2>
+<p>In the SWOODDesign folder of the SWOODData, there are two useful connector folders:</p>
+<h2>the Connectors folder containing files with the Connectors library, and the Hardwares</h2>
+<p>folder containing the SOLIDWORKS parts used for the representation of the hardware in</p>
+<p>your furniture.</p>
+
+
+</section>
+<section class="manual-page" id="page-109">
+<p>The Connectors library is available in the SWOOD Design tab of TaskPane.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p109_img2.png"/></figure>
+<p>Connectors library in the TaskPane.</p>
+<h2>Insert Connectors Command</h2>
+<p>There is a command available in the SWOOD Design menu to insert connectors in a</p>
+<p>frame: this command can detect and display interferences between the different SWOOD</p>
+<p>Panels of the frame. It consists of two parts: one for the connector to be inserted and one</p>
+<p>for its placement.</p>
+<h2>Interferences are detected only between the SWOOD Panels, i.e. SOLIDWORKS parts</h2>
+<h2>with SWOOD Materials. If no interference is displayed, check the materials of your</h2>
+<h2>panels.</h2>
+<h2>Interference</h2>
+<p>This section provides the list of parameters to set the position and orientation of the</p>
+<p>connectors and their insertion in the contact surface, selected in the SOLIDWORKS view:</p>
+<h2>Parameters</h2>
+<h2>Description</h2>
+
+
+</section>
+<section class="manual-page" id="page-110">
+<p><strong>Reverse Z direction</strong></p>
+<p>To set the direction of the Z that is normal to the contact</p>
+<p>zone.</p>
+<p><strong>Reverse Y direction</strong></p>
+<p>To set the direction of the Y</p>
+<p><strong>Mirror</strong></p>
+<p>To create a mirror in the X direction with respect to a</p>
+<p>connector inserted opposite.</p>
+<p><strong>Rotation</strong></p>
+<p>To turn the contact area 90 degrees (when the surface is</p>
+<p>square).</p>
+<p><strong>Interference mode</strong></p>
+<p>To choose between 2 interference modes:</p>
+<p><strong>- Contact surface : takes the exact surface found between</strong></p>
+<p>panels</p>
+<p><strong>- Male face : uses the entire face of normal Z as contact</strong></p>
+<p>surface.</p>
+<p><strong>Added component auto</strong></p>
+<p>Automatically determines the additional components to</p>
+<p>which machining is applied (components different from those</p>
+<p>in contact).</p>
+<p><strong>Added part 1</strong></p>
+<p>Allows manual selection of the components to be machined</p>
+<p>through the Z- Part of the connector.</p>
+<p><strong>Added part 2</strong></p>
+<p>Allows manual selection of the components to be machined</p>
+<p>through the Z+ Part of the connector.</p>
+<p><strong>Extend/Trim</strong></p>
+<p>If the interference mode is Contact Surface, points can be</p>
+<p>selected to set the size of the surface according to X.</p>
+<p>Interference parameters</p>
+<h2>Connector</h2>
+<p>This section is to choose which connector to insert, as well as define the parameters’</p>
+<p>values, if any. See the following list:</p>
+<h2>Parameters</h2>
+<h2>Description</h2>
+<h2>Feature</h2>
+<p>If a connector is already inserted in the assembly, it is possible</p>
+<p>to link it to the corresponding feature and thus benefit from</p>
+<p>the changes made.</p>
+<h2>Connector</h2>
+<p>Allows to choose, in the library, which connector to insert</p>
+<h2>Parameters</h2>
+<p>If the selected connector has exposed parameters, it is</p>
+<p>possible to define their value.</p>
+<p>Connector parameters</p>
+
+
+</section>
+<section class="manual-page" id="page-111">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p111_img2.png"/></figure>
+<p>Insert connector command</p>
+<h2>Connectors Library Editing Window</h2>
+<p>The Connectors library window is used for editing. It can be accessed by right-clicking in</p>
+<p>the TaskPane and clicking on "Edit".</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p111_img4.png"/></figure>
+<p>Access to the Connectors library editing window</p>
+
+
+</section>
+<section class="manual-page" id="page-112">
+<p>This window is divided in 3 parts:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p112_img4.png"/></figure>
+<p>Connectors library edition window</p>
+<p>1. Library area</p>
+<p>2. Graphic representation of the selected library item area</p>
+<p>3. Parameters of the selected library item area</p>
+<h2>Library Area</h2>
+<p>In this area, all the connectors present in the library are accessible. It is possible to select</p>
+<p>them to edit them or create new connectors.</p>
+<p>On the top left of this area, there is a toolbar to allow (from left to right):</p>
+<p>1. Create new connectors, libraries, folders, etc.</p>
+<p>2. Copy the selected connector</p>
+<p>3. Paste the selected connector in the clipboard</p>
+<p>4. Delete the selected connector</p>
+<p>5. Update the language of the library</p>
+<p>6. Import connectors from another library</p>
+<p>Toolbar to manage the Connectors library</p>
+
+
+</section>
+<section class="manual-page" id="page-113">
+<p>When you click on</p>
+<p>, a list appears allowing the creation of different connectors:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p113_img7.png"/></figure>
+<p>- Section 1: possibility to create a new library and</p>
+<p>to create a subfolder.</p>
+<p>- Section 2: standard components such as</p>
+<p>Eccentric, Dowel, etc.</p>
+<p>- Section 3: possibility to create customised rules.</p>
+<p>Available Connector library items</p>
+<h2>Graphic area</h2>
+<p>The Graphic area is where the visual result of the selected library element can be seen.</p>
+<p>The context is a contact between two panels; a red on and a yellow one. This is useful to</p>
+<p>see how the connectors will position themselves and to test the rules created.</p>
+<p>In the top left of the area, a toolbar shows which controls will be displayed in the parameter</p>
+<p>area.</p>
+<h2>Parameter area</h2>
+<p>The parameter area is composed of 2 different sections: specific and generic. Both of</p>
+<p>them will display informations in the library selected items, according to the mode selected</p>
+<p>in the toolbar at the top left of the graphic area. This toolbar is composed of 5 setting</p>
+<p>modes and a test mode described below.</p>
+<p>Toolbar for parameter area mode selection</p>
+
+
+</section>
+<section class="manual-page" id="page-114">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p114_img2.png"/></figure>
+<p>Parameter area is divided in three sections to set the selected connector:</p>
+<p>1. Section for specific parameters</p>
+<p>2. Section for generic and custom settings</p>
+<p>3. Section for the values of the selected parameter</p>
+<h2>When setting up an item, section 1 always displays parameters related to the type of</h2>
+<p>item selected in the library. However, during the test mode, this section gives the list of</p>
+<p>the exposed variables. Here are the parameters according to each mode:</p>
+<h2>Parameter Mode</h2>
+<h2>This mode allows you to add custom settings to the selected connector. Section 2 gives</h2>
+<h2>the list of the standard parameter and the customized one. In Section 3 there are the</h2>
+<p>values directly linked to the selected parameter:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p114_img11.png"/></figure>
+<p>Section 2 in Parameter Mode</p>
+
+
+</section>
+<section class="manual-page" id="page-115">
+<p>On the left of this area, there is a list of buttons allowing the creation of customized</p>
+<p>settings:</p>
+<p>String parameter</p>
+<p>Distance parameter</p>
+<p>Angle parameter</p>
+<p>Integer parameter</p>
+<p>Boolean parameter</p>
+<p>Delete a parameter</p>
+<p>Parameters type</p>
+<h2>Validity Mode</h2>
+<p>In this mode, a complete list of all the available parameters is displayed and, on the right,</p>
+<p>there is a box where a condition script can be written to validate the insertion of the</p>
+<p>connector.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p115_img2.png"/></figure>
+<p>Section 2 on Validity Mode</p>
+<h2>Evaluation Mode</h2>
+<p>This mode displays a complete list of all available parameters, and on the right, there is a</p>
+<p>box where the insertion rules of the component are written according to the context</p>
+<p>parameters.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p115_img4.png"/></figure>
+<p>Section 2 on Evaluation Mode</p>
+
+
+</section>
+<section class="manual-page" id="page-116">
+<h2>Edit the Script Mode</h2>
+<p>The Script Editor Mode opens the script in another window, where the Parameter Mode</p>
+<p>and the Validity Mode are accessible.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p116_img2.png"/></figure>
+<p>Connector script window</p>
+<p>In this Script editor, only the condition can be written. The condition is built as follows:</p>
+<p><strong>IF Condition 1 THEN</strong></p>
+<p><strong>RESULT 1 if condition 1 is true</strong></p>
+<p><strong>IF Condition 1 THEN</strong></p>
+<p><strong>ELSEIF Condition 2 THEN</strong></p>
+<p><strong>RESULT 1 if condition 1 is true</strong></p>
+<p><strong>RESULT 2 if condition 2 is true</strong></p>
+<p>ELSE</p>
+<p><strong>ELSEIF Condition 3 THEN</strong></p>
+<p><strong>RESULT 2 if condition 2 is false</strong></p>
+<p><strong>RESULT 3 if condition 3 is true</strong></p>
+<p>ENDIF</p>
+<p>ELSE</p>
+<p><strong>RESULT 4 if no conditions are true</strong></p>
+<p>ENDIF</p>
+<p>Condition structures for the script</p>
+<p>In the connector, the script is mainly used to manage the location of a component or its</p>
+<p>activation.</p>
+
+
+</section>
+<section class="manual-page" id="page-117">
+<h2>Component Mode</h2>
+<p>This mode is only available when the item selected in the library is a standard component.</p>
+<p>It allows to link a SOLIDWORKS part to the connector in order to insert this component</p>
+<p>as hardware for the connector.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p117_img2.png"/></figure>
+<p>Section 2 on Component Mode</p>
+<h2>Test Mode</h2>
+<h2>This mode allows the testing of different configurations of the customised rules. The</h2>
+<p>context dimensions (section 2) can be changed, but also the defined custom settings</p>
+<p>(section 1):</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p117_img4.png"/></figure>
+<p>Connector edition window in Test mode</p>
+
+
+</section>
+<section class="manual-page" id="page-118">
+<p>In section 2, the dimensions of the insertion context can be changed to do the tests.  For</p>
+<p>advanced context parameters, click on</p>
+<p>and instead of images, there is a list of all</p>
+<p>the controllable context parameters.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p118_img4.png"/></figure>
+<p>Context parameters available in test mode</p>
+
+
+</section>
+<section class="manual-page" id="page-119">
+<h2>Dowel creation</h2>
+<p>Now that we are more familiar with the interface and the different features, we will apply</p>
+<h2>this new knowledge and see how to create a Dowel .</h2>
+<h2>1. First, open the Connector Editing Window.</h2>
+<h2>2. Then create a new library, in order to have everything needed in the same place, and</h2>
+<p>name it “TRAINING”.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p119_img2.png"/></figure>
+<h2>3. Now create a new folder by right-clicking on the new TRAINING library and name it</h2>
+<p>“Simple Element”.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p119_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-120">
+<h2>4. Repeat the process:  right-click on the Simple Element folder then create a new Dowel</h2>
+<p>and name it Dowel Ø8 L30 (Ø=Alt+157).</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p120_img2.png"/></figure>
+<h2>5. Select the new Dowel and modify its specific settings like below (note that the simple</h2>
+<p>element is now created into the graphic view).</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p120_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-121">
+<h2>6. The Dowel is now created. However, setting a rule to secure it is needed. Indeed, in</h2>
+<p>this case, if the panel thickness is too small, it will go through the complete panel.</p>
+<p>Therefore, the use of some script is also needed. Here below is a connector test with</p>
+<p>small panel thickness:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p121_img2.png"/></figure>
+<h2>7. To control this case, we must use the evaluation script. But before foreseeing what</h2>
+<p>needs to be written there, we must look at the useful aliases parameters for the</p>
+<p>Dowels (left) and their insertion context (right):</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p121_img5.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p121_img11.png"/></figure>
+<h2>8. Creation of conditions of the Panel 2 thickness:</h2>
+<ul><li>If is less than 10mm, the connector cannot be inserted;</li><li>If is less than 15mm, the hole made leaves 3mm of material;</li><li>If is greater than 15mm, the Dowel is decentred by 5mm.</li></ul>
+
+
+
+
+
+
+
+</section>
+<section class="manual-page" id="page-122">
+<p>This</p>
+<p>translates</p>
+<p>as</p>
+<p>a</p>
+<p>script</p>
+<p>algorythm</p>
+<p>in</p>
+<p>natural</p>
+<p>language:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p122_img10.png"/></figure>
+<p>IF Panel2 Thickness &lt; 10 THEN</p>
+<p>Connector not valid and display a message</p>
+<p>ELSEIF Panel2 Thickness &lt; 15</p>
+<p>Dowel Decentering = (Dowel Length + Depth Gap)/2 - Panel2 Thickness + 3</p>
+<p>ELSE</p>
+<p>Dowel Decentering = 5</p>
+<p>ENDIF</p>
+<p>To write a script, the parameters aliases must be used:</p>
+<p>IF A2E &lt; 10 THEN</p>
+<p>VALID = FALSE</p>
+<p>MSG = “Thickness of panel too small”</p>
+<p>ELSEIF A2E &lt; 15 THEN</p>
+<p>TDP = (TL + TJ)/2 – A2E + 3</p>
+<p>ELSE</p>
+<p>TDP = 5</p>
+<p>ENDIF</p>
+<h2>9. Click on</h2>
+<p>to open the script window and copy the above script in it.</p>
+<h2>10. Close the window and try to modify the panel thickness in the Test mode</h2>
+<p>to verify</p>
+<p>the results.</p>
+<h2>11. Now, in order to link a component to our connector, we need to create this component:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p122_img7.png"/></figure>
+<h2>12. Close the Connector edition window by clicking</h2>
+<p>and create a new SOLIDWORKS</p>
+<p>Part.</p>
+<h2>When creating new hardware, it is very important to keep in mind the 2 following</h2>
+<h2>points:</h2>
+<h2>- The contact surface corresponds to the plane with Z as normal.</h2>
+<h2>- The origin of the contact surface corresponds to the origin of the part.</h2>
+
+
+</section>
+<section class="manual-page" id="page-123">
+<h2>13. Extrude a cylinder from the Front plane using the Mid Plane condition. The dimensions</h2>
+<p>of the Dowel are 8 mm in diameter and 30 mm in length.</p>
+<p>Optional: you can create 1mm chamfer on both extremities.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p123_img6.png"/></figure>
+<p>The above Dowel component is well oriented.</p>
+<h2>14. Save</h2>
+<p>it</p>
+<p>as</p>
+<h2>“ Dowel_8X30_TRAINING ”</h2>
+<p>into</p>
+<p>the</p>
+<p>Hardware</p>
+<p>folder</p>
+<h2>(\SWOODData\SWOODDesign\Hardwares\Connectors\Dowels)</h2>
+<h2>15. Now that the hardware is created, we can link it to our connector using the</h2>
+<p>Component mode</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p123_img8.png"/></figure>
+<p>Then, find the file corresponding to the previously created Dowel.</p>
+<h2>16. Close the Connector edition window by clicking</h2>
+<p>. Now the connector is created</p>
+<p>and it can be applied in the frames.</p>
+<h2>17. To manually insert a connector in a frame, you can drag and drop it from the library</h2>
+<p>directly onto the contact surface. Open the S1 frame created in the frame lesson.</p>
+
+
+</section>
+<section class="manual-page" id="page-124">
+<h2>18. Drag the Dowel Ø8 L30 but, before dropping , hold the left button when close to the</h2>
+<p>contact surface to see a preview:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p124_img1.png"/></figure>
+<h2>19. You will have the possibility to choose the Z direction (left side or right side of the</h2>
+<p>contact surface) when inserting a component depending on the position of the mouse</p>
+<p>and in relation to the contact surface, in order to set your connector into the correct</p>
+<h2>mode. You also have the possibility to change de Y direction with the Tab key.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p124_img5.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p124_img6.png"/></figure>
+<h2>20. Drop the connector and SWOOD will automatically insert the hardware and create the</h2>
+<p>machinings:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p124_img3.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-125">
+<h2>Pattern connector</h2>
+<p>In the previous lesson, we saw how to create a simple element. We will now see how to</p>
+<p>insert and use this simple element into a pattern.</p>
+<h2>1. Open the Connector editing window.</h2>
+<h2>2. To create a new pattern, you must right click on the related library, click on New and</h2>
+<h2>on Component pattern , then create a new component pattern in the TRAINING</h2>
+<p>Library and name it Dowel Pattern:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p125_img2.png"/></figure>
+<h2>3. After creating the new component pattern, define the connector you want to pattern.</h2>
+<p>We can use the Dowel created in the previous exercise. Drag and drop the Dowel Ø8</p>
+<p>L30 on the Patterned object:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p125_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-126">
+<h2>4. You can now choose the kind of pattern you want to create by selecting the parameter</h2>
+<h2>Type Repeated to define it. Then define de repetition type of the connector as</h2>
+<h2>Distributed + Max Step :</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p126_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p126_img7.png"/></figure>
+<h2>5. In the contact surface, the items are inserted from the centre of the surface</h2>
+<p>dimension. Therefore, to manage the location of items into the connector, you must</p>
+<p>pay attention to the sign in your equation.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p126_img2.png"/></figure>
+<p>Positive Side</p>
+<p>Negative Side</p>
+
+
+</section>
+<section class="manual-page" id="page-127">
+<h2>6. The type of repetition selected will automatically insert the right number of</h2>
+<h2>components according to the predefined parameters Step and Direction Limit</h2>
+<p>(Positive and Negative). Below are the parameters for Distributed and Max Step</p>
+<p>repetition. Try changing their values to see their effect:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p127_img4.png"/></figure>
+<h2>7. In order to adapt these values to our context, we will control them directly from the</h2>
+<p>script.</p>
+<h2>Note that before writing a script, it is useful to have a schematic representation of</h2>
+<p>what you want to achieve.</p>
+<p>We want to create a repetition of our component on the whole contact surface with</p>
+<p>an offset (SOFF) which defines the limit in relation to the extremities of the surface.</p>
+<p>The desired result, with the parameters to be used, will show as follows:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p127_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p127_img7.png"/></figure>
+<p>SOFF</p>
+<p>AL/2</p>
+<p>AL</p>
+<p>Negative limit location</p>
+<p>By observing our schema, we can deduce the negative limit:</p>
+<h2>Negative Limit = - Half width + Offset from the side</h2>
+<p>By symmetry, we define our positive limit:</p>
+<h2>Positive Limit = - Negative Limit</h2>
+
+
+</section>
+<section class="manual-page" id="page-128">
+<h2>8. Once this is done, create a new distance parameter to control the offset from the side</h2>
+<p>of the surface, and fill its values like below:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p128_img7.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p128_img6.png"/></figure>
+<h2>By default, all aliases are set in uppercases without any space between letters.</h2>
+<h2>9.</h2>
+<h2>Now, expose the Step parameter in order to control it off the script:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p128_img9.png"/></figure>
+<h2>10. When we translate the equations defined above using aliases, we get:</h2>
+<p>RLXM = - (AL/2) + SOFF</p>
+<p>RLXP = - RLXM</p>
+<p>Click on the Evaluation mode</p>
+<p>and write this script in the box on the right.</p>
+<h2>11. As Side Offset and Step parameters are exposed, we can change their values in the</h2>
+<p>Test mode and during editing the connector after the insertion in a frame:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p128_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-129">
+<h2>Compound connector and customized rules</h2>
+<p>We have seen previously how to create a pattern. This allows you only to define the limit</p>
+<p>from the sides and the step between each component. By consequences, it does not drive</p>
+<p>the exact location of each connector item.</p>
+<p>By using the Compound method, it is possible to have different items, manage their exact</p>
+<p>location and each of their suppression status. This is what we will see in the present</p>
+<p>exercise.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p129_img2.png"/></figure>
+<h2>1. Open the Connector edition window.</h2>
+<h2>2. We are going to create a connector</h2>
+<p>consisting of Dowels and Eccentrics : we will</p>
+<p>use the Dowel created in a previous exercise</p>
+<p>and a Simple Rastex from the HETTICH</p>
+<p>library that we will copy into our TRAINING</p>
+<p>library.</p>
+<p><strong>CRTL+C</strong></p>
+<h2>3. Select the TRAINING library, right click and</h2>
+<p>create a new compound connector which</p>
+<p>you will name D&amp;R Pattern.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p129_img4.png"/></figure>
+<p><strong>CRTL+V</strong></p>
+
+
+</section>
+<section class="manual-page" id="page-130">
+<h2>4. To define the items that compose the compound connector, simply choose the</h2>
+<p>elements in the library and drag and drop them into the composition window on the</p>
+<p>right (dragging and dropping of 3 Eccentrics and 4 Dowels).</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p130_img2.png"/></figure>
+<h2>5. Create the SOFF distance parameter such as in the previous connector.</h2>
+<h2>6. We will create the following rule according to surface length:</h2>
+<p>E1</p>
+<p>E2</p>
+<p>E3</p>
+<p>SOF</p>
+<p>F</p>
+<p>AL ≥ 600 (step4)</p>
+<p>TO1</p>
+<p>TO3</p>
+<p>TO4</p>
+<p>TO2</p>
+<p>400 ≤ AL &lt; 600 (step3)</p>
+<p>E1</p>
+<p>E2</p>
+<p>E3</p>
+<p>TO1</p>
+<p>TO2</p>
+<p>96 ≤ AL &lt; 400 (step2)</p>
+<p>E1</p>
+<p>AL &lt; 96 (step1)</p>
+<p>TO1</p>
+<p>TO2</p>
+<p>TO1</p>
+<p>Dowel (TO)</p>
+<p>Rastex (E)</p>
+
+
+</section>
+<section class="manual-page" id="page-131">
+<h2>7. We will now study each case and define the position and suppression status of each</h2>
+<p>element. These two parameters are common to all elements.</p>
+<p>The suppression status is a Boolean value that defines whether the element is visible</p>
+<h2>or not. By default, this value is False. In the script it can be accessed with the alias S .</h2>
+<p>The position is a triplet of Distance (X, Y, Z) defining the position of the element from</p>
+<p>the origin of the contact surface. By default, this position is (0, 0, 0).</p>
+<h2>In the script the position can be accessed with the alias P ( P.X allows a direct access</h2>
+<p>to the X position, same for Y and Z).</p>
+<h2>8. Script condition for length less than 96mm : there is only one Dowel activated in the</h2>
+<p>origin of the surface contact. Therefore, we need to deactivate all the other</p>
+<p>components:</p>
+<p>TO2.S = TRUE</p>
+<p>TO3.S = TRUE</p>
+<p>TO4.S = TRUE</p>
+<p>E1.S = TRUE</p>
+<p>E2.S = TRUE</p>
+<p>E3.S = TRUE</p>
+<p>TO1</p>
+<h2>9. Script condition for length between 96mm and 400mm : we have 1 Eccentric at the</h2>
+<p>origin and 2 Dowels in each side, spaced by 32mm. We need to deactivate all the</p>
+<p>unneeded components and then define the position of the two needed Dowels</p>
+<p>(Eccentric position is by default 0 in X):</p>
+<p>TO3.S = TRUE</p>
+<p>TO4.S = TRUE</p>
+<p>E2.S = TRUE</p>
+<p>E3.S = TRUE</p>
+<p>E1</p>
+<p>TO2 TO1</p>
+<p>TO1.P.X = 32</p>
+<p>TO2.P.X = -TO1.P.X</p>
+<h2>10. Script condition for length between 400mm and 600mm : we deactivate 2 Dowels</h2>
+<p>in order to have 3 Eccentrics and 2 Dowels to be positioned. The space between</p>
+<p>Eccentrics is 128mm:</p>
+<p>TO3.S = TRUE</p>
+<p>TO4.S = TRUE</p>
+<p>E1</p>
+<p>E2</p>
+<p>E3</p>
+<p>TO1.P.X = 128+32</p>
+<p>TO2.P.X = -TO1.P.X</p>
+<p>E2.P.X = TO1.P.X-32</p>
+<p>E3.P.X = -E2.P.X</p>
+<p>TO1</p>
+<p>TO2</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p131_img18.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-132">
+<h2>11. Script condition for length more than 600mm (last step) is where we control the</h2>
+<p>position of all the items.</p>
+<p>TO1.P.X = AL/2-SOFF</p>
+<p>TO2.P.X = -TO1.P.X</p>
+<p>TO3.P.X = 32</p>
+<p>TO4.P.X = -TO3.P.X</p>
+<p>E2.P.X = TO1.P.X-32</p>
+<p>E3.P.X = -E2.P.X</p>
+<p>E1</p>
+<p>E2</p>
+<p>E3</p>
+<p>SOF</p>
+<p>F</p>
+<p>TO1</p>
+<p>TO3</p>
+<p>TO4</p>
+<p>TO2</p>
+<h2>12. We have examined all the cases, so now we are ready to write the script. Click</h2>
+<p>to</p>
+<p>open the Script window.</p>
+<h2>13. Write the script by placing each case in the right length conditions.</h2>
+<h2>14. Close the Script window and go in test mode to try the connector. Modify the AL value</h2>
+<p>to see the results. Here is the full script for the compound connector:</p>
+<p>IF (AL &lt; 96) THEN</p>
+<p>TO2.S = TRUE</p>
+<p>TO3.S = TRUE</p>
+<p>TO4.S = TRUE</p>
+<p>E1.S = TRUE</p>
+<p>E2.S = TRUE</p>
+<p>E3.S = TRUE</p>
+<p>ELSEIF (AL &gt;= 96) AND (AL &lt; 400) THEN</p>
+<p>TO3.S = TRUE</p>
+<p>TO4.S = TRUE</p>
+<p>E2.S = TRUE</p>
+<p>E3.S = TRUE</p>
+<p>TO1.P.X = 32</p>
+<p>TO2.P.X = -TO1.P.X</p>
+<p>ELSEIF (AL &gt;= 400) AND (AL &lt; 600) THEN</p>
+<p>TO3.S = TRUE</p>
+<p>TO4.S = TRUE</p>
+<p>TO1.P.X = 128+32</p>
+<p>TO2.P.X = -TO1.P.X</p>
+<p>E2.P.X = TO1.P.X-32</p>
+<p>E3.P.X = -E2.P.X</p>
+<p>ELSE</p>
+<p>TO1.P.X = AL/2-SOFF</p>
+<p>TO2.P.X = -TO1.P.X</p>
+<p>TO3.P.X = 32</p>
+<p>TO4.P.X = -TO3.P.X</p>
+<p>E2.P.X = TO1.P.X-32</p>
+<p>E3.P.X = -E2.P.X</p>
+<p>ENDIF</p>
+
+
+</section>
+<section class="manual-page" id="page-133">
+<h2>15. Now it’s time to use this connector in a real frame. Close the Connector editing window</h2>
+<p>by clicking</p>
+<h2>16. Open the S1 frame (if not already opened) and delete all the connectors in the Feature</h2>
+<p>Manager (if it has any).</p>
+<h2>17. Then use the</h2>
+<p>command to see all the contact</p>
+<p>surface of the frame:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p133_img6.png"/></figure>
+<h2>18. You can now select all the contact surface where you want to apply a connector:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p133_img8.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-134">
+<h2>19. Now, select the connector you want to apply by clicking on the arrow (select the D&amp;R</h2>
+<p>Pattern in the connector library):</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p134_img9.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p134_img11.png"/></figure>
+<h2>20. Valid the command by clicking</h2>
+<p>to insert the connectors.</p>
+<h2>21. You can change the dimensions of the frame with the</h2>
+<p>command and</p>
+<p>observe the results of the rules written in the script:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p134_img7.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-135">
+<h1>SWOODBox</h1>
+<h1>At the end of this chapter, you'll be able to:</h1>
+<h1>Create and control different types a</h1>
+<h1>SWOODBox</h1>
+<h1>Insert a SWOODBox into a frame</h1>
+</section>
+<section class="manual-page" id="page-136">
+<h2>What is a SWOODBox?</h2>
+<p>The SWOODBox is a parametric SOLIDWORKS sub-assembly. Is an insertable sub-</p>
+<p>assembly adaptable to a box area. It allows for the creation of a multitude of design</p>
+<p>scenarios, with built in rules and easily editable once inserted into the defined zone.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p136_img2.png"/></figure>
+<p>SWOODBox uses</p>
+
+
+</section>
+<section class="manual-page" id="page-137">
+<h2>Useful Interfaces</h2>
+<h2>Library</h2>
+<p>In the SWOOD Data, a folder is reserved for the SWOODBox and allows direct access to</p>
+<p>them in the library present in the TaskPane.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p137_img2.png"/></figure>
+<p>SWOODBox library</p>
+<h2>Insertion command</h2>
+<p>There are two methods to add SWOODBoxes to the assembly required.</p>
+<p>The first method is to select the desired SWOODBox in the SWOODBox library and drag</p>
+<p>into the graphics area of the assembly required. The area in the graphics area where the</p>
+<p>SWOODBox has been dragged will be visible in highlight blue to designate the area it will</p>
+<p>be assigned to.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p137_img4.png"/></figure>
+<p>Insertion of a SWOODBox by drag&amp;drop</p>
+
+
+</section>
+<section class="manual-page" id="page-138">
+<p>The second method for adding a SWOODBox is to right-click on the required SWOODBox</p>
+<p>and select “Insert SWOODBox” on the drop-down menu. Then select the volume areas</p>
+<p>similar to the drag and drop but also to manually assign faces:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p138_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p138_img2.png"/></figure>
+<p>Insertion of a SWOODBox by command</p>
+<h2>Edition command</h2>
+<p>Editing a SWOODBox, once it is added to an assembly, is the same as editing a normal</p>
+<p>SOLIDWORKS feature. In the SOLIDWORKS feature tree right-click on the SWOODBox</p>
+<p>feature and choose Edit:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p138_img4.png"/></figure>
+<p>Feature Edition</p>
+
+
+</section>
+<section class="manual-page" id="page-139">
+<p>The edit window for the SWOODBox is split into three sections:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p139_img2.png"/></figure>
+<p>Edit SWOODBox command</p>
+<h2>Size</h2>
+<p>This section allows you to re-associate the references used to define the SWOODBox area.</p>
+<h2>Rotation</h2>
+<p>The SWOODBox is always aligned with the coordinate system of the assembly in which it</p>
+<p>is inserted. Thus, the sides are always aligned along the X-axis, front and back with the Y-</p>
+<p>axis and top and bottom with the Z-axis.</p>
+<p>The Rotation section allows you to rotate the SWOODBox inside of the defined box area.</p>
+
+
+</section>
+<section class="manual-page" id="page-140">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p140_img3.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p140_img4.png"/></figure>
+<p>SWOODBox rotation example</p>
+<h2>Parameters</h2>
+<p>The parameters section shows the parameters that have been left as exposed in the</p>
+<p>SWOODBox set up. It serves to modify and control different rules.</p>
+<h2>Creation Tab</h2>
+<p>In a SWOODBox assembly, a tab is added above the SOLIDWORKS tree. This tab is divided</p>
+<p>by three main sections: to create, write and test the rules of the SWOODBox.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p140_img6.png"/></figure>
+<p>SWOODBox Property Page</p>
+
+
+</section>
+<section class="manual-page" id="page-141">
+<p>This tab is available in the SWOODBox templates but it is possible to transform any</p>
+<p>assembly into a SWOODBox by going to the SWOOD Design menu:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p141_img2.png"/></figure>
+<p>Defining an assembly as a SWOODBox</p>
+<h2>Parameters definition command</h2>
+<p>With this command, it is possible to create variables and parameters which will control</p>
+<p>the SWOODBox.</p>
+<p>The variable definition tab is divided into five sections:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p141_img5.png"/></figure>
+<p>Parameter definition interface</p>
+
+
+</section>
+<section class="manual-page" id="page-142">
+<h2>Parameters</h2>
+<p>Created parameters are listed in the parameters section (creation toolbar). By</p>
+<h2>default, there is the Creation toolbar as well as Configuration , Depth , Height and Width .</h2>
+<p>These should not be deleted unless specifically required.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p142_img14.png"/></figure>
+<p>Creation toolbar</p>
+<h2>Parameter types</h2>
+<h2>Description</h2>
+<h2>Distance</h2>
+<p>Used to control linear spacing between items.</p>
+<h2>Angle</h2>
+<p>Used to control angular dimensions.</p>
+<h2>String</h2>
+<p>Constant or variable value drop downs.</p>
+<h2>Integer</h2>
+<p>Used to control the instance count of an item.</p>
+<h2>Boolean</h2>
+<p>Used to control the suppression slate of an item.</p>
+<h2>Decimal</h2>
+<p>Used to control a decimal value.</p>
+<h2>Delete</h2>
+<p>Used to delete a parameter.</p>
+<p>SWOODBox parameters</p>
+<h2>Properties</h2>
+<p>The properties that can be created and assigned to parameters are listed below. These</p>
+<p>properties may vary depending on the type of parameters used.</p>
+<h2>Parameters</h2>
+<h2>Description</h2>
+<h2>Name</h2>
+<p>Name of the parameter.</p>
+<h2>Description</h2>
+<p>Description of the parameter.</p>
+<h2>Alias</h2>
+<p>Alias assigned to the parameter to be used in the script.</p>
+<h2>Category</h2>
+<p>Allows the parameters to be grouped together based on the</p>
+<p>same name category</p>
+<h2>Exposed</h2>
+<p>If ticked, it will be shown in the edit feature and test mode.</p>
+
+
+</section>
+<section class="manual-page" id="page-143">
+<h2>Exposed read only</h2>
+<p>If ticked, it will be shown in the edit feature and test mode but</p>
+<p>will not be editable (only available when “Exposed” is checked).</p>
+<h2>Initial value</h2>
+<p>Default value of the parameter when first added to the project.</p>
+<h2>Possible values</h2>
+<p>Provides a drop-down list of pre-determined values.</p>
+<h2>Allow free input</h2>
+<p>If ticked, it will allow any valid input for the parameter; if un-</p>
+<p>ticked, only values specified in possible values are available.</p>
+<h2>Limits Minimum</h2>
+<p>Determines minimum value. No smaller value may be entered.</p>
+<h2>Limits Maximum</h2>
+<p>Determines maximum value. No larger value may be entered.</p>
+<h2>Limits Increment</h2>
+<p>Sets the increments for the spin button.</p>
+<p>Parameters properties</p>
+<h2>SOLIDWORKS Links</h2>
+<p>SOLIDWORKS Links allows the creation of a link between the SWOOD parameters and</p>
+<p>the values within the SOLIDWORKS model which needs to be controlled. Below is a list of</p>
+<p>the links that are available. However, depending on the parameter type, the links may vary.</p>
+<h2>SOLIDWORKS links type</h2>
+<h2>Description</h2>
+<h2>Custom property</h2>
+<p>Allows a SWOOD parameter to read or write data</p>
+<p>from SOLIDWORKS custom properties.</p>
+<h2>Equation</h2>
+<p>Allows a SWOOD parameter to read or write data</p>
+<p>from SOLIDWORKS global variables.</p>
+<h2>Dimension</h2>
+<p>Allows a SWOOD parameter to read or write data</p>
+<p>from SOLIDWORKS linear dimensions or offsets.</p>
+<h2>Mate</h2>
+<p>Allows a SWOOD parameter to read or write data</p>
+<p>from SOLIDWORKS mates.</p>
+<h2>Configuration</h2>
+<p>Allows a SWOOD parameter to create, change or set</p>
+<p>SOLIDWORKS configurations.</p>
+<h2>Edgeband</h2>
+<p>Allows a SWOOD parameter to control the</p>
+<p>suppression state of SWOOD edge bands.</p>
+<h2>Features</h2>
+<p>Allows a SWOOD parameter to control the</p>
+<p>suppression state of features or components.</p>
+<h2>Materials</h2>
+<p>Allows a SWOOD parameter to read or change</p>
+<p>material of a component.</p>
+<p>SOLIDWORKS links type</p>
+
+
+</section>
+<section class="manual-page" id="page-144">
+<p>Each SOLIDWORKS link will have a tick box for the option “Driving”. If “Driving” is ticked,</p>
+<p>then the SWOOD parameter will control the SOLIDWORKS value it is linked to. If “Driving”</p>
+<p>is not ticked, it will only read the value the SOLIDWORKS link is assigned to.</p>
+<h2>Function</h2>
+<p>The functions section is where the rules for the SWOODBox are written. Expanding the</p>
+<p>section allows the code to be written directly in the property manager. By default, three</p>
+<h2>lines of code will be present in the script (script interface below). These control the height,</h2>
+<h2>width and depth of the SWOODBox and should not be removed.</h2>
+<p>The pop-up icon</p>
+<p>can also be selected to open a secondary window in order to open</p>
+<p>the script in a separate window.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p144_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p144_img5.png"/></figure>
+<p>Script interfaces</p>
+<h2>Settings</h2>
+<p>At the bottom of the variables definition section, there is a settings area.</p>
+<h2>Settings</h2>
+<h2>Description</h2>
+<h2>Edit when inserted</h2>
+<p>Opens the SWOODBox edit window as soon as the SWOODBox is</p>
+<p>inserted.</p>
+<h2>Double rebuild</h2>
+<p>Rebuilds the SWOODBox twice automatically to ensure</p>
+<p>parameters are correct.</p>
+
+
+</section>
+<section class="manual-page" id="page-145">
+<h2>Allow null length</h2>
+<p>Length of the SWOODBox can be zero (for example when applying</p>
+<p>a handle on the sides left and right)</p>
+<h2>Allow null depth</h2>
+<p>Depth of the SWOODBox can be zero (for example when applying</p>
+<p>a handle on the front)</p>
+<h2>Allow null height</h2>
+<p>Height of the SWOODBox can be zero (for example when applying</p>
+<p>legs on the bottom) .</p>
+<p>Settings description</p>
+<h2>Machining Definition command</h2>
+<p>Machining definition is separated into three sections: Machining, Machining definition and</p>
+<p>Drilling pattern:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p145_img4.png"/></figure>
+<p>Machining definition interface</p>
+
+
+</section>
+<section class="manual-page" id="page-146">
+<h2>Machining</h2>
+<p>The Machining section allows the user to specify the side of the SWOODBox to which apply</p>
+<p>the machining. The icons used match the icons used by SOLIDWORKS and have each their</p>
+<p>drop-down list. In order, Left, Right, Front, Back, Bottom and Top:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p146_img2.png"/></figure>
+<p>Dop-down list selection for each side</p>
+<p>Each drop-down also has a symmetry option to ensure a chosen side is symmetrical to</p>
+<p>the opposite side.</p>
+<h2>Machining Definition</h2>
+<p>The Machining Definition section allows for the creation of the machining. Here are the</p>
+<p>types available:</p>
+<h2>Machining type</h2>
+<h2>Description</h2>
+<h2>New drilling</h2>
+<p>Used to create a new single drilling or drilling based on a</p>
+<p>saved drilling pattern</p>
+<h2>New compound machining</h2>
+<p>Allows multiple machining to be grouped together to allow a</p>
+<p>single side to have multiple machining sizes, positions or types</p>
+<h2>Drillings driven by sketch</h2>
+<p>Drillings created based of a SOLIDWORKS sketch of points or</p>
+<p>circles</p>
+<h2>Extruded cut</h2>
+<p>Cuts created based of a SOLIDWORKS closed contour sketch</p>
+<h2>Copy intelligent machining</h2>
+<p>Allows a machining to be duplicated</p>
+<p>Machining types available</p>
+<h2>Drilling Pattern</h2>
+<p>The Drilling pattern section allows the creation of saveable and repeatable drilling</p>
+<p>patterns. These patterns can be created in the SWOOD interface or imported from a</p>
+<p>sketch. The toolbar for drilling patterns management is as follows:</p>
+
+
+</section>
+<section class="manual-page" id="page-147">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p147_img2.png"/></figure>
+<p>Toolbar for drilling patterns management</p>
+<h2>Test command</h2>
+<p>The test mode allows for testing without the need to save, close and insert into assembly.</p>
+<p>By default, the width, depth and height of the possible box area can be controlled to</p>
+<p>simulate the area where the SWOODBox will be inserted. Parameters set to exposed will</p>
+<p>be shown in a list arranged via the category. However, parameters can be dragged in this</p>
+<p>window to be reorder.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p147_img4.png"/></figure>
+<p>Test interface</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p147_img5.png"/></figure>
+<p>When a parameter is changed, the rebuild button</p>
+<p>must be clicked to reflect the</p>
+<p>changes.</p>
+
+
+</section>
+<section class="manual-page" id="page-148">
+<h2>Creating a SWOODBox: SHELF</h2>
+<p>The following SWOODBox lesson will include the construction of a SWOODBox shelf from</p>
+<p>square one.</p>
+<h2>1. In the SWOODBox library, right-click the “SWOODBox” option, select a new folder and</h2>
+<p>rename it “Training”:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p148_img2.png"/></figure>
+<h2>2. Right-click on the “Training” folder and select New to create a new SWOODBox.</h2>
+<p>Rename the SWOODBox as “Training_Shelves”:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p148_img4.png"/></figure>
+<h2>3. Double-click or right-click on “Edit” to open the SWOODBox:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p148_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-149">
+<h2>4. Once opened, select “Create a new panel” in the SWOOD Design menu :</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p149_img2.png"/></figure>
+<h2>5. This will open the new panel property manager. Select the central icon “New panel</h2>
+<p>positioned” and select the shelf from the pop-up image.</p>
+<p>This will add a new panel approximately positioned into the horizontal center of the</p>
+<p>SWOODBox. By default, it is simply positioned without any mate or link to the</p>
+<p>SWOODBox.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p149_img4.png"/></figure>
+<h2>6. As we have seen in the Frame’s chapter, use the arrows attached to the panel in the</h2>
+<p>graphics area (offsets planes) to link the size and position to the SWOODBox. Only the</p>
+<p>left, right, front and back position need to be constrained at this stage, as we are going</p>
+<p>to add a distance mate to control the height and position of the shelf. Use the arrows</p>
+<p>or press “C” to create the mates.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p149_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p149_img8.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-150">
+<h2>7. Add a distance mate from the “Bottom” plane of the SWOODBox to the plane located</h2>
+<p>on the underside of the shelf panel. Set this to 150mm for the moment.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p150_img2.png"/></figure>
+<h2>8. Change the panel name to “Shelf”:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p150_img5.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p150_img6.png"/></figure>
+<h2>9. Click the green tick</h2>
+<p>to close the command and insert the new panel.</p>
+<h2>10. To check if the panel size follows the SWOODBox size, change the dimensions of the</h2>
+<p>SWOODBox in the Test mode tab.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p150_img8.png"/></figure>
+<p>Click</p>
+<p>after changing the dimensions to rebuild the SWOODBox.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p150_img11.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-151">
+<h2>11. We will now create machining linked to our SWOODBox. Click on the shelf in the</h2>
+<p>SOLIDWORKS view and click</p>
+<p>in the pop-up window to open it in a separate file.</p>
+<h2>12. Create the sketch below on the right plane to define the position of the different holes.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p151_img9.png"/></figure>
+<p>Use the sketch points to define the position of the holes.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p151_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p151_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p151_img5.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p151_img7.png"/></figure>
+<h2>Be careful to constrain sketches by only using planes or sketches. Do not use faces</h2>
+<h2>and edges.</h2>
+<h2>13. Save and close the file to return in the SWOODBox assembly.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p151_img11.png"/></figure>
+<h2>14. In the Drilling Pattern section of the Machining</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p151_img13.png"/></figure>
+<p>Definition tab, click</p>
+<p>to create a new Drilling</p>
+<p>pattern then click</p>
+<p>to define a new hole.</p>
+<p>If the parameters do not appear, click on</p>
+<p>and fill out the information like below:</p>
+<h2>15. In the Machining Definition section, click on</h2>
+<h2>to create a new machining Drillings driven by</h2>
+<h2>sketch and name it “3 holes”.</h2>
+
+
+</section>
+<section class="manual-page" id="page-152">
+<h2>16. To define the sketch to use, select it in the Feature Manager.</h2>
+<p>Then define the Pattern selecting the hole drilling pattern defined before.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p152_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-153">
+<h2>17. Now the machining is created, so it can be applied on the faces of the SWOODBox.</h2>
+<p>Apply it on the left and on the right sides.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p153_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p153_img3.png"/></figure>
+<h2>18. Click on</h2>
+<p>in the SWOODBox Test Tab to see the machining application.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p153_img6.png"/></figure>
+<h2>19. Now link the position of the shelf with a SWOODBox parameter. In the Parameters</h2>
+<p>Definition tab, click on</p>
+<p>to create a new distance parameter.</p>
+<p>Fill in the properties’ part like below. Then create a driving SOLIDWORKS Link with the</p>
+<p>distance mate by selecting it in the SOLIDWORKS view (if the dimension does not</p>
+<p>appear in the view, first select it in the Feature Manager).</p>
+
+
+</section>
+<section class="manual-page" id="page-154">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p154_img4.png"/></figure>
+<h2>20. In the Test tab, the new parameter appears, and can be controlled. Change the value</h2>
+<p>of the shelf position to show how to drive it.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p154_img2.png"/></figure>
+<h2>21. Create a new distance parameter to seize the thickness of the shelf.</h2>
+<p>This parameter does not need to be exposed to drive the thickness because it is only</p>
+<p>to pick the value.</p>
+<p>Use the Top plane of the shelf to display the thickness and link it to the new distance</p>
+<p>parameter.</p>
+
+
+</section>
+<section class="manual-page" id="page-155">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p155_img6.png"/></figure>
+<h2>22. In the Parameter Definition tab, open the script editor by clicking</h2>
+<h2>23. Use the parameter aliases to write the code below to centre the shelf position.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p155_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-156">
+<h2>24. Change the exposed read-only value of the shelf distance parameter to True .</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p156_img2.png"/></figure>
+<h2>25. Now test the SWOODBox by modifying its height in the Test tab, then save it.</h2>
+
+
+</section>
+<section class="manual-page" id="page-157">
+<h2>Creating a SWOODBox: SHELVES</h2>
+<p>We will now see how to improve the previous SWOODBox to choose the number of</p>
+<p>shelves and to manage the type of machining.</p>
+<h2>1. Open the SWOODBox created in the previous exercise.</h2>
+<h2>2. Create a new sketch in the right plane in the main assembly .</h2>
+<h2>3. Reproduce the following sketch starting from the middle of the height in order to</h2>
+<p>centre the holes top and bottom.</p>
+<p>Use two different SOLIDWORKS sketch pattern to define the holes number and the</p>
+<p>position on the top and the bottom.</p>
+<p>In the sketch patterns, check “Dimension X spacing” and “Display instance count”.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p157_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p157_img3.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p157_img5.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p157_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-158">
+<h2>4. Set the top pattern’s distance and number equal to the bottom’s using the equation.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p158_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p158_img6.png"/></figure>
+<h2>5. In the Machining Definition tab, click on</h2>
+<p>to create a new machining “Drillings</p>
+<p>driven by sketch” and name it “Range”.</p>
+<p>Select the previous sketch in the Feature Manager to define the sketch to use.</p>
+<p>Then define the Pattern by selecting the hole drilling pattern set in the previous</p>
+<p>exercise.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p158_img8.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-159">
+<h2>6. Change the machining to apply on SWOODBox sides, to check if it works:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p159_img2.png"/></figure>
+<h2>7. Create a new</h2>
+<p>distance parameters in the Parameters Definition tab.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p159_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-160">
+<h2>8. Create a new</h2>
+<p>distance parameters in the Parameters Definition tab.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p160_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p160_img5.png"/></figure>
+<h2>9. Create a new integer parameter by clicking on</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p160_img8.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-161">
+<h2>10. Now that these parameters are created, write a script that controls the number of</h2>
+<p>holes (NH) according to the height of the SWOOD Box (H), the spacing of the holes</p>
+<p>(STP) and the distance of the last hole from the top of the SWOODBox (LH).</p>
+<p>Open the script window and write this script at the end:</p>
+<h2>11. Check if the number of drilling is managed correctly by changing the height of the</h2>
+<p>SWOODBox and the last hole position in the Test tab.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p161_img3.png"/></figure>
+<h2>12. Create a new string parameter by clicking on</h2>
+<p>in the Parameter Definition tab.</p>
+<p>This parameter will be used to list the possible machining operations using the</p>
+<p>Possible Values property.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p161_img6.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p161_img8.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-162">
+<h2>13. In the Machining Definition tab, click on</h2>
+<p>to create a new compound machining</p>
+<p>and call it “Drilling”.</p>
+<p>Then drag and drop the “3 Holes” and then the “Range” machining in in their definition.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p162_img6.png"/></figure>
+<h2>14. Click on</h2>
+<p>in the Machining Definition section to display the script of “Drilling” and</p>
+<h2>fill it out like above .</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p162_img8.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-163">
+<h2>15. Define “Drilling” as the machining for the left and the right sides of the SWOODBox.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p163_img2.png"/></figure>
+<h2>16. Change the value of “Machining” in the Test tab and rebuild the SWOODBox to observe</h2>
+<p>how the machining changes.</p>
+<h2>17. Create a linear component pattern to repeat the shelf.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p163_img6.png"/></figure>
+<h2>18. Repeat three time to have a total of four shelves, with a distance mate between each</h2>
+<p>shelf.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p163_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-164">
+<h2>19. Create a new distance parameter to control the linear pattern distance.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p164_img2.png"/></figure>
+<h2>20. Create a new integer parameter to control the number of shelves.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p164_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-165">
+<h2>21. Open the script editor of the SWOODBox by clicking</h2>
+<p>, then complete the script</p>
+<p>as follows in order to centre the shelves:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p165_img4.png"/></figure>
+<h2>22. Test the SWOODBox by changing its parameters, then save it.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p165_img8.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p165_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-166">
+<h2>Creating a SWOODBox: GROOVED BACK</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p166_img5.png"/></figure>
+<p>The role of the SWOODBox grooved back is to:</p>
+<p>•</p>
+<p>Insert the back panel into the frame;</p>
+<p>•</p>
+<p>Adapt the size of the back panel according</p>
+<p>the size of the frame;</p>
+<p>•</p>
+<p>Create the groove into the parts of the</p>
+<p>frame.</p>
+<h2>1. Create a new SOLIDWORKS file and select the SWOODBox template including the</h2>
+<p>offsets planes.</p>
+<p>Modify the four  planes (Left, Back, Right and Front) in order to have an offset plane</p>
+<p>for each side. The offset values of these four planes must be 10mm to the outside of</p>
+<p>the SWOODBox.</p>
+<p>To do so, flip the offset dimension on the planes OFF_BK ; OFF_L ; OFF_F and OFF_R.</p>
+<p>For the Left and Front planes, check the Flip offset case.</p>
+<p>For the Right and Back planes, uncheck the Flip offset case.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p166_img1.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p166_img3.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-167">
+<h2>2. Then, in the SWOODBox Parameters Defenition command, expose the parameters</h2>
+<p>Offset Back [OFF_BK] ; OffsetFront [OFF_F] ; Offset Left [OFF_L] and Offset Right</p>
+<p>[OFF_R].</p>
+<h2>3. In the test, change the dimension offset esposed before to have 10mm on each side.</h2>
+<p>Be careful the offset planes are outside the box.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p167_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p167_img3.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-168">
+<h2>4. Insert a panel in the back of the SWOODBox and name it Back.</h2>
+<p>Use the Offset planes to create the mates:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p168_img2.png"/></figure>
+<h2>5. Test the SWOODBox, in the Test tab, to ensure the panel follows the dimensions.</h2>
+<h2>6. On the bottom plane of the assembly, create a new sketch named “Groove Bottom”.</h2>
+<p>Create a corresponding rectangle on the panel side with a 1mm offset in the sides</p>
+<p>and the back to define the groove:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p168_img4.png"/></figure>
+<h2>Be careful to constrain the sketches only using planes of SWOODBox and of the part.</h2>
+<h2>7. Link the sides offsets dimensions with a value defined as “GapSides”.</h2>
+<p>To do so Right click in one dimension, select “Link Values” then type “GapSides” in</p>
+<p>the Shared Values dialog box. Do the same for the second dimension.</p>
+
+
+</section>
+<section class="manual-page" id="page-169">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p169_img1.png"/></figure>
+<h2>8. On the left plane of the assembly, create a new sketch named “Grooved Left”.</h2>
+<p>Create a corresponding rectangle on to the panel side with a 1mm offset in the top,</p>
+<p>the bottom and the back for the groove.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p169_img3.png"/></figure>
+<h2>Be careful to constrain sketches only using planes of SWOODBox and of the part.</h2>
+<h2>9. Link the top and bottom offsets dimensions with a value defined as “GapTopBtm”.</h2>
+<p>To do so Right-click on the top dimension, select “Link Values” then type “GapTopBtm”</p>
+<p>in the Shared Values dialog box. Do the same for the bottom dimension.</p>
+
+
+</section>
+<section class="manual-page" id="page-170">
+<h2>10. In the Machining Definition tab, create two Extruded Cut machinings with 5mm depth</h2>
+<p>linked to the two sketches created before.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p170_img4.png"/></figure>
+<h2>11. Associate the corresponding machinings to the left and the bottom sides of the</h2>
+<p>SWOODBox. Use the Symmetry option for the opposite sides:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p170_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-171">
+<h2>12. Rebuild the SWOODBox in the Test tab to display the machinings.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p171_img2.png"/></figure>
+<h2>13. Create a new dimension parameter named “ExtraLength Groove H” and link it to the</h2>
+<p>“GapTopBtm” dimension to drive it:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p171_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-172">
+<h2>14. Create a new exposed distance parameter to allow, after the SWOODBox insertion,</h2>
+<p>to control the gap depth from the SWOODBox Edition interface.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p172_img2.png"/></figure>
+<h2>15. Create a boolean parameter to choose the type of extension after the SWOODBox</h2>
+<p>insertion.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p172_img3.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-173">
+<h2>16. In the Function part of the Parameters Definition tab, write the script below to set the</h2>
+<p>“ExtraLength Groove H” parameter following the type of extension chosen:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p173_img2.png"/></figure>
+<h2>17. In the Test tab, you can change the type of the extension using the “Mullions Priority”</h2>
+<p>parameter to see the result of the script:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p173_img5.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p173_img7.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-174">
+<h2>18. You can save the SWOODBox in the library and insert it in a frame to observe the</h2>
+<p>results when you change the sides or mullions priority.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p174_img3.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p174_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-175">
+<h2>Filling a frame with SWOODBoxes</h2>
+<p>In this exercise, different SWOODBoxes will be inserted in a frame to complete it.</p>
+<h2>1. Create a copy of the S1 frame (created in the Frames lesson) in the Training folder</h2>
+<p>and rename it S2.</p>
+<p>To do a copy, select the frame in the library, press Ctrl+C, select the Training folder</p>
+<p>in the library and press Ctrl+V.</p>
+<h2>2. Edit the S2 frame.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p175_img2.png"/></figure>
+<h2>3. Right-click on the Back SWOODBox in the library and click “Insert SWOODBox”.</h2>
+<p>When the command opens, select the inside of the frame and validate the command</p>
+<p>to insert the SWOODBox:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p175_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-176">
+<h2>4. Drag and drop the Multiple Inside SWOODBox from the library into the frame:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p176_img2.png"/></figure>
+<h2>5. Edit the new inserted SWOODBox to change Face Number parameter to 2:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p176_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-177">
+<h2>6. In the rotation section, click on</h2>
+<p>to rotate the SWOODBox by 90° and validate the</p>
+<p>command. Two doors for the frame are created:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p177_img6.png"/></figure>
+<h2>7. Now insert the hinges. Hide the back of the frame and Insert the “BlCtD_107°”</h2>
+<p>SWOODBox into the frame:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p177_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-178">
+<h2>8. Edit the new inserted SWOODBox to change some parameters. In the “C. Layout”</h2>
+<p>parameter category, change the Hinge Side to Both:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p178_img4.png"/></figure>
+<h2>9. The face of one of the doors is used as a reference for the size of the SWOODBox.</h2>
+<p>Therefore, the machining of the SWOODBox will be applied on this door but not on the</p>
+<p>second one.</p>
+<p>Click the front icon</p>
+<p>in the Additional Machined Bodies section and select the</p>
+<p>second door to apply machining operations to it:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p178_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-179">
+<h2>10. Validate the command to insert the hinges and create the machining.</h2>
+<h2>11. Drag and drop the Shelves SWOODBox into the frame:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p179_img2.png"/></figure>
+<h2>12. Change the parameters before validating the command.</h2>
+<p>Define the Quantity of shelves to 1 and the Machining type to “3 Holes”:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p179_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-180">
+<h2>13. Drag and drop the “Hafele_Handle_Barkston” SWOODBox in the front face of the right</h2>
+<p>door:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p180_img2.png"/></figure>
+<h2>14. Edit the SWOODBox and change the Orientation parameter to Vertical and the Left</h2>
+<p>Dimension to 100mm:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p180_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-181">
+<h2>15. Insert the same SWOODBox on the left door, edit it and change the parameters.</h2>
+<p>First change the Orientation to Vertical, then set Side to Right and finally change the</p>
+<p>Right Dimension to 100mm:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p181_img2.png"/></figure>
+<h2>16. The frame is now completed with all the machinings.</h2>
+
+
+</section>
+<section class="manual-page" id="page-182">
+<h1>LAYOUT</h1>
+<h1>At the end of this chapter, you'll be able to:</h1>
+<h1>Insert a frame into an assembly</h1>
+<h1>Control the dimensions of a frame with</h1>
+<h1>references</h1>
+</section>
+<section class="manual-page" id="page-183">
+<p>When furniture is created and saved in the library, it can easily be inserted into other</p>
+<p>assemblies to create a layout. SWOOD allows you to create a parametric layout inserting</p>
+<p>a copy of a frame and constraining it using points in the assembly to define the position</p>
+<p>and dimensions of the frame.</p>
+<h2>Layout Command Interface</h2>
+<p>The command to insert a frame into a project layout is only available when a SOLIDWORKS</p>
+<p>assembly is open. It can be accessed by right-clicking on a frame in the library and</p>
+<p>selecting "Insert copy".</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p183_img6.png"/></figure>
+<p>Insertion of a frame in a project layout</p>
+<p>With this command, it is possible to define the position and dimensions of the frame in</p>
+<p>the project by directly selecting sketch points in the assembly, defining the origin point, the</p>
+<p>width along X, the depth along Y and the height along Z.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p183_img1.png"/></figure>
+<p>The validation of the command</p>
+<p>creates a copy of the frame in the assembly and</p>
+<p>adds a feature in the Feature Manager which allows to re-edit the layout.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p183_img3.png"/></figure>
+<p>On the other hand, if the command is cancelled</p>
+<p>, only the copy of the frame is made.</p>
+
+
+</section>
+<section class="manual-page" id="page-184">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p184_img2.png"/></figure>
+<p>Command for the frame insertion in a project layout</p>
+<h2>Layout creation</h2>
+<h2>1. Copy and paste the “Layout.SLDASM” file from the exercise folder to your frame library</h2>
+<p>and edit it. It will give you the layout project where to insert the frames created before.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p184_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-185">
+<h2>2. Insert a copy of the S1 frame in the project layout. When the command opens, select</h2>
+<p>the four following points in the same order to define the position and the dimensions</p>
+<p>of your frame:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p185_img5.png"/></figure>
+<h2>3. After insertion, a frame is always customisable with SWOODBoxes without modifying</h2>
+<p>the frame in the library since it is a copy. This makes it possible to create simple and</p>
+<p>reusable frames in the library and then adapt them to a context by adding elements</p>
+<p>such as shelves, doors, etc.</p>
+<p>Select the frame S1 subassembly in the Feature Manager and open it in a separate</p>
+<p>file:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p185_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-186">
+<h2>4. Start by adding a back to it, by dragging and dropping the Back SWOODBox from the</h2>
+<p>library to the frame:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p186_img2.png"/></figure>
+<h2>5. Now, to create two drawers, drag and drop the Multiple Inside SWOODBox from the</h2>
+<p>library in the frame. After insertion, edit the SWOODBox and modify the number of</p>
+<p>faces to 2:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p186_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-187">
+<h2>6. To add handles to the front, use Hafele_Handle_Barkston SWOODBox (herebelow) but</h2>
+<p>you can also choose the simple Handles SWOODBox. Simply drag and drop two Handle</p>
+<p>SWOODBox onto the front of each of the front panels:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p187_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p187_img6.png"/></figure>
+<h2>7. To insert the drawers, you will need access to</h2>
+<p>the inside of the frame. Therefore, hide the</p>
+<p>back of it.</p>
+<h2>8. When inserting the top drawer, the automatic</h2>
+<p>detection (when dragging and dropping) would</p>
+<p>detect the whole inside of the frame. However,</p>
+<p>what we want to do is to insert only the drawer.</p>
+<h2>Therefore, choose the insertion box before</h2>
+<p>adding the SWOODBox to the frame. Right-click</p>
+<p>on the BLUMOTION F SWOODBox and click</p>
+<p>“insert SWOODBox”.</p>
+<h2>9. The SWOODBox environment selection command opens. Define the box environment</h2>
+<p>for the top drawer by selecting the interior of the frame, in order to automatically add</p>
+<p>a maximum reference. Then change the lower reference by selecting a point on the</p>
+<p>upper front panel:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p187_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-188">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p188_img1.png"/></figure>
+<h2>10. Confirm</h2>
+<p>twice to insert the SWOODBox.</p>
+<h2>11. The first drawer is well inserted. The second drawer can be added: drag and drop a</h2>
+<p>second BLUMOTION F drawer into the empty space to complete the frame:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p188_img4.png"/></figure>
+<h2>12. Display the back of the cabinet again and save the file. The frame is finished.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p188_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-189">
+<h2>13. We can now close the file and return to the Layout. The file rebuilds itself and we can</h2>
+<p>have a visual of the furniture made.</p>
+<h2>14. We will now continue our layout by inserting the S2 frame next to the one we just</h2>
+<p>modified. When the command opens, select the four following points in the same order</p>
+<p>to define the position and the dimensions of your frame:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p189_img9.png"/></figure>
+<h2>15. Now insert the B1 frame in the project layout selecting just one point. This frame is</h2>
+<p>not parametric, so the point selection is only used for the position and orientation of</p>
+<p>the furniture (if the dimensions of the yellow box are not the same, it doesn't matter).</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p189_img1.png"/></figure>
+<p>Click the cancel button</p>
+<p>to insert the frame without SWOODLayout feature.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p189_img7.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-190">
+<h2>16. Insert a copy of C2 frame. When the layout command opens, click the cancel button</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p190_img1.png"/></figure>
+<p>to add the copy of your frame in the assembly without a linked macro feature.</p>
+<h2>17. The inserted frame is locked by default to its position. To unlock it, right-click on the</h2>
+<p>component in the Feature Manager and click “Float”:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p190_img7.png"/></figure>
+<h2>18. Create the three following mates to constrain the frame (manual constraint to position</h2>
+<p>the C2 frame):</p>
+<h2>1. Coincident Mate : between the bottom plane of your component and the</h2>
+<p>bottom plane of the layout assembly.</p>
+<h2>2. Concentric Mate : between the front bottom arc of your C2 frame and the</h2>
+<p>outside circle sketch in the layout assembly.</p>
+<h2>3. Coincident Mate : between the left bottom straight edge of your frame and</h2>
+<p>a radial edge in the circle sketch of your layout assembly.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p190_img10.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-191">
+<h2>19. Insert a second copy of your C2 frame in the project layout and constrain it in order</h2>
+<p>to have the same disposition as follows:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p191_img2.png"/></figure>
+<h2>20. Insert a copy of the C3 frame in the project layout and constrain it in order to have the</h2>
+<p>same disposition as follows:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p191_img4.png"/></figure>
+<h2>21. We will now build a wall by inserting panels present in the exercise folder. Click on the</h2>
+<p>Wall_Copy_Layout component in the Feature Manager and open the subassembly</p>
+<p>(don’t edit it in the assembly).</p>
+<h2>22. Right-click on the W panel in your panel library and click “Insert a copy”.</h2>
+<p>The panel insertion command opens.</p>
+
+
+</section>
+<section class="manual-page" id="page-192">
+<h2>23. Insert the left panel and press “C” to automatically create mates.</h2>
+<p>Insert the right panel and press “C”. The result will be totally defined right and left panels</p>
+<p>on the frame:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p192_img2.png"/></figure>
+<h2>24. Insert a front panel, rotate the front face of your panel pressing “R”.</h2>
+<h2>It is very important that the orientation of the panel's triad is as shown in the picture</h2>
+<h2>below. The red face defining the front of the panel must face to the right (drag the</h2>
+<h2>right arrow on the Plane1 and press “C”):</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p192_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-193">
+<h2>25. Hold the “Ctrl” key and drag the red face of the last panel. A copy of the panel is created</h2>
+<h2>( do not release the “Ctrl’ key ), drag it in the Right plane and press “C”. Then always</h2>
+<h2>release the mouse button first when creating a panel copy:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p193_img2.png"/></figure>
+<h2>26. Do the same thing again by creating the constraint between the red face and the</h2>
+<h2>Plane2. Remember, release the mouse button first :</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p193_img5.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-194">
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p194_img1.png"/></figure>
+<h2>27. Close the command by clicking</h2>
+<p>, to insert the panels, the mates and the</p>
+<p>equations.</p>
+<h2>28. The inserted W panels are defined with parameters that can be changed directly while</h2>
+<p>editing the panel. These parameters are shown in the following picture:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p194_img4.png"/></figure>
+<h2>29. To insert the two missing panels, use the SOLIDWORKS’s Linear Component Pattern</h2>
+<p>command, to create two linear copies of the middle panel spaced by 1000m:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p194_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-195">
+<h2>30. Change the parameters of all the panels, using the</h2>
+<p>command:</p>
+<p><strong>Panel</strong></p>
+<p><strong>Left_Angle</strong></p>
+<p><strong>Left_Offset</strong></p>
+<p><strong>Right_Angle</strong></p>
+<p><strong>Right_Offset</strong></p>
+<p>1.Left side</p>
+<p>0°</p>
+<p>0mm</p>
+<p>45°</p>
+<p>68mm</p>
+<p>2.Left front</p>
+<p>45°</p>
+<p>18mm</p>
+<p>0°</p>
+<p>0mm</p>
+<p>3.Middle ones</p>
+<p>0°</p>
+<p>0mm</p>
+<p>0°</p>
+<p>0mm</p>
+<p>4.Right front</p>
+<p>0°</p>
+<p>0mm</p>
+<p>45°</p>
+<p>18mm</p>
+<p>5.Right side</p>
+<p>0°</p>
+<p>0mm</p>
+<p>45°</p>
+<p>68mm</p>
+<h2>Here is a view of before and after parameter changes (top view of the wall):</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p195_img4.png"/></figure>
+<h2>31. The wall is now finished. Save the file, close it and return to the layout project to see</h2>
+<p>the results.</p>
+<p>Optional: you can add the SWOOD letters (from exercise folder) in the front of the wall.</p>
+<h2>32. You now have the layout of the finished project:</h2>
+
+
+</section>
+<section class="manual-page" id="page-196">
+<h1>SWOOD REPORT</h1>
+<h1>CONFIGURATION</h1>
+<h1>At the end of this chapter, you'll be able to:</h1>
+<h1>Run a SWOOD Report</h1>
+<h1>Extract the production data</h1>
+<h1>Do the essential modifications to change its</h1>
+<h1>configuration</h1>
+</section>
+<section class="manual-page" id="page-197">
+<h2>Presentation</h2>
+<p>At the end of a project, the information for production needs to be extracted, in order to</p>
+<p>collect it for future reference. Thus, a SWOOD Report can be generated.</p>
+<h2>It can include all the following types of documents :</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p197_img1.png"/></figure>
+<h2>The report is based on objects’ information. They are different possible types of objects,</h2>
+<p>structured like on the picture below:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p197_img3.png"/></figure>
+<p>Parameters accessible</p>
+<p>Parameters not accessible</p>
+<p>The standard SWOODData is provided with a default SWOOD Report, but it is completely</p>
+<p>customisable. For more information, please contact your reseller.</p>
+
+
+</section>
+<section class="manual-page" id="page-198">
+<h2>Report Interfaces</h2>
+<p>The report can be generated from a SWOOD Design task plane as well as from a SWOOD</p>
+<p>Design and SWOOD Cam toolbar. All of them are the same and give the same result.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p198_img2.png"/></figure>
+<p>SWOOD Report button in the SWOOD Design command bar</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p198_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p198_img5.png"/></figure>
+<p>SWOOD Report button in the SWOOD Design and SWOOD Cam menu</p>
+
+
+</section>
+<section class="manual-page" id="page-199">
+<p>After generating a report, the following window appears. It can be used as a debug window</p>
+<p>as well as a quick access to the report’s results.</p>
+<p>Show the object display</p>
+<p>Show the object data</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p199_img2.png"/></figure>
+<p>Click on this</p>
+<p>to access the</p>
+<p>documents</p>
+<p>SWOOD Report window</p>
+<p>On the object display,</p>
+<h2>right-click</h2>
+<p>on</p>
+<p>this</p>
+<p>window to access the</p>
+<p>picture attributes.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p199_img4.png"/></figure>
+<p>Picture attribute window after right click</p>
+
+
+</section>
+<section class="manual-page" id="page-200">
+<h2>Prerequisites</h2>
+<p>The report requests specific material and edge band extended properties:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p200_img2.png"/></figure>
+<p>Material extended properties needed</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p200_img4.png"/></figure>
+<p>Edge band extended properties needed</p>
+<h2>The description can be changed as desired, only the name needs to exactly be the same .</h2>
+
+
+</section>
+<section class="manual-page" id="page-201">
+<h2>HTML report</h2>
+<p>The standard report is the HTML one. It includes the following pages:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p201_img2.png"/></figure>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h2>Panels page</h2>
+<h2>The Panels page includes all the list of panels used in the project. The main   information of</h2>
+<p>the panel can be seen on this page, such as its size, material and quantity but it is also</p>
+<p>possible</p>
+<p>to</p>
+<p>click</p>
+<p>on</p>
+<p>the</p>
+<p>picture</p>
+<p>to</p>
+<p>enter</p>
+<p>in</p>
+<p>the</p>
+<p>panel</p>
+<p>detail</p>
+<p>page.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p201_img6.png"/></figure>
+<h1>*</h1>
+<p>Information accessible in Panels page</p>
+
+
+</section>
+<section class="manual-page" id="page-202">
+<h2>Hardware page</h2>
+<h2>The Hardware page displays the list of hardware, with their information available such as</h2>
+<p>Supplier,</p>
+<p>Reference,</p>
+<p>Cost.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p202_img5.png"/></figure>
+<h1>*</h1>
+<p>Information accessible in Hardware page</p>
+<h2>To fill these informations, use the custom properties task pane</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p202_img3.png"/></figure>
+<p>Hardware information filled by custom properties form</p>
+<h2>Programs page</h2>
+<h2>The list of programs is available on the Programs page. As in the Panels page, a more</h2>
+<p>detailed program page is accessible when clicking on the program picture.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p202_img8.png"/></figure>
+<h1>*</h1>
+<p>Information accessible in Programs page</p>
+
+
+</section>
+<section class="manual-page" id="page-203">
+<h2>Summary page</h2>
+<h2>The Summary page is a summary of the project needs. It includes the total of each</h2>
+<h2>material evaluated according to the Costing type defined in the material library.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p203_img8.png"/></figure>
+<h1>*</h1>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p203_img7.png"/></figure>
+<p>Information accessible in Summary page</p>
+<h2>Messages page</h2>
+<h2>The Messages page displays all the errors contained in the configuration of report.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p203_img11.png"/></figure>
+<h1>*</h1>
+<p>Information accessible in Messages page</p>
+<p>The errors can be linked to:</p>
+<p>•</p>
+<p>The size of the part – if oversize the board dimensions (defined in extended</p>
+<p>properties of the material)</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p203_img5.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-204">
+<p>•</p>
+<p>The length of edge band – a minimum value is</p>
+<p>defined to 120 mm in the report.</p>
+<p>•</p>
+<p>The dimension of the part to sustain it when edge</p>
+<p>banding - a minimum value is defined to 80 mm in</p>
+<p>the report.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p204_img11.png"/></figure>
+<p>•</p>
+<p>When using a material with grain direction, “Grain is vertical” cannot be</p>
+<h2>checked. The grain direction is defined by the length direction .</h2>
+<p>•</p>
+<h2>If a part is not recognized as a panel or a hardware , then a warning message</h2>
+<p>will appear to inform that a part wasn’t recognized. This allows to detect if a</p>
+<p>material is missing on a part.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p204_img5.png"/></figure>
+<h2>Use typed object and counters in a report</h2>
+<h2>1. Open the assembly “Layout” created for the project. Run a report to see the result.</h2>
+<h2>2. By default, the page “Panels” includes all the list of panels of the project. But if you</h2>
+<h2>declare all the “ products ”, the panels can be classified by products. For this, select</h2>
+<p>each top-level assembly from the project and declare them as products.</p>
+<h2>3. For example, select S1_Layout_1, open custom properties task pane</h2>
+<h2>4. In Type of object, choose “PRODUCT”:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p204_img8.png"/></figure>
+<h2>5. Click on apply:</h2>
+
+
+</section>
+<section class="manual-page" id="page-205">
+<h2>6. Do the same for the other elements, then run a report.</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p205_img4.png"/></figure>
+<h1>*</h1>
+<p>S1_Layout_1</p>
+<p>S1_Layout_2</p>
+<p>B1</p>
+<p>C2</p>
+<p>C3</p>
+<p>Wall</p>
+<p>Swood part</p>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h1>*</h1>
+<h2>7. The page Panels is replaced by the page Panels By Products .</h2>
+<p>The panels are now classified by products.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p205_img2.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-206">
+<h2>EXCEL report</h2>
+<h2>It is also possible to generate an Excel report for Excel 64 bits version only.</h2>
+<h2>To allow this, change the variable REPORT_EXCEL from 0 to 1 in the report configuration</h2>
+<p>file:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p206_img2.png"/></figure>
+<p>Variable to change in the Report.Cfg file</p>
+<p>The result is an Excel report containing all information separated by sheets:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p206_img4.png"/></figure>
+<p>Excel Report Example</p>
+<h2>Common model used to detail all the objects possible</h2>
+<h2>All the examples used below come from the assembly LayoutMod available in the folder:</h2>
+<h2>SWOOD_PARTNERS_TECHNICAL\2_TRAINING\1_PARTNERS\Exercises\Exercise</h2>
+<h2>s_Frames\SWOODDesign\Examples</h2>
+
+
+</section>
+<section class="manual-page" id="page-207">
+<h2>Hardware object</h2>
+<p>By default, in the Report.Cfg, all the SOLIDWORKS files stored into a folder named</p>
+<h2>“ Hardwares ” are extracted in the hardware list.</h2>
+<p>If not, the part does not appear in the hardware list.</p>
+<p>For example, when using SOLIDWORKS Pack and Go, SOLIDWORKS also pack the</p>
+<h2>hardware files. After this, they are not stored in the Hardwares folder from the SWOOD</h2>
+<p>Design library. That is why, if a reported is generated, the part will not be recognized as a</p>
+<p>HARDWARE.</p>
+<h2>1. As an example, the following part as been saved on the Desktop:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p207_img2.png"/></figure>
+<h2>2. If a report is generated, the part will not be displayed in the Hardware list, and a</h2>
+<p>warning message will be visible to show that the part was not recognized as a specific</p>
+<p>object:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p207_img4.png"/></figure>
+<h2>3. This message can help users to identify if a part was not recognized as:</h2>
+<p>•</p>
+<p>A SWOOD panel (no SWOODDesign material has been applied on it).</p>
+<p>•</p>
+<h2>A SWOOD hardware (the part is stored outside the Hardwares folder from</h2>
+<p>the library).</p>
+<h2>4. In order to force the part to be recognized as a HARDWARE , it must be defined as a</h2>
+<p>specific object: HARDWARE.</p>
+<h2>Note: The object “ HARDWARE ” can be defined as well on an assembly or a part .</h2>
+<h2>5. The part appears now in the Hardware list:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p207_img8.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-208">
+<h2>Not Hardware object</h2>
+<p>As explained in the HARDWARE object, all the SOLIDWORKS files stored into a folder</p>
+<h2>named “ Hardwares ” are extracted in the hardware list.</h2>
+<p>In order to filter which SOLIDWORKS file needs to appear in this list, it is possible to force</p>
+<p>a file to not be recognized as a Hardware.</p>
+<p>Here is a very simple example:</p>
+<h2>1. Some hardware in the library are defined in a main assembly driven by SOLIDWORKS</h2>
+<p>configurations. For example, the hinges:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p208_img9.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p208_img2.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p208_img7.png"/></figure>
+<h2>2. If not filtered, the information about the Hinge in the report is duplicated. One time</h2>
+<p>coming from the assembly another time from the part:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p208_img11.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p208_img13.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p208_img4.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-209">
+<h2>3. The information coming from the assembly can be excluded by defining the assembly</h2>
+<h2>as “ NOT_HARDWARE ”:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p209_img2.png"/></figure>
+<h2>Note: The object “ NOT_HARDWARE ” can be defined as well on an assembly or a part .</h2>
+<h2>4. The result in the report then includes only the information from the part:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p209_img8.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p209_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-210">
+<h2>Parts linked to a main part</h2>
+<p>When parts are too small to be machined on a CNC machine, or to be banded on an edge</p>
+<p>banding machine, the working process is different. A first part grouping all parts together</p>
+<p>needs to be used, then the small parts need to be cut by a manual process.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p210_img2.png"/></figure>
+<p>Small parts linked to a main part in SOLIDWORKS</p>
+<p>The result in the report needs to display a link between a main part and children parts:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p210_img4.png"/></figure>
+<p>Small parts linked to the main part in the Report</p>
+
+
+</section>
+<section class="manual-page" id="page-211">
+<p>In the same way when a part is composed by several parts to be machined first, and a</p>
+<p>main program of parts grouped needs to be created, the same result can be expected.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p211_img2.png"/></figure>
+<p>Multiple parts machined linked to a main part in SOLIDWORKS</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p211_img4.png"/></figure>
+<p>Multiple parts machined linked to a main part in the Report</p>
+
+
+</section>
+<section class="manual-page" id="page-212">
+<p>Also, if parts must be aligned with grain direction, the methodology will be identical.</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p212_img15.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p212_img13.png"/></figure>
+<p>To obtain this result follow the next steps:</p>
+<h2>1. Place all your parts into a SOLIDWORKS assembly which can be virtual or not:</h2>
+<p>Note: the name of the assembly does not matter.</p>
+<h2>2. The result should be something like this:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p212_img11.png"/></figure>
+<h2>3. Declare the assembly as “ASM_PARTS_LINKED”:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p212_img17.png"/></figure>
+<h2>4. Declare the parts as “CHILD_PART”:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p212_img6.png"/></figure>
+
+
+</section>
+<section class="manual-page" id="page-213">
+<h2>5. Now insert a new part to create the main part and name it “PGrouped”:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p213_img2.png"/></figure>
+<p>Note: The name of the new part doesn’t matter, it just needs to be clear.</p>
+<h2>6. The result should be something like this:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p213_img13.png"/></figure>
+<h2>7. Edit this new part as “PGrouped”:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p213_img9.png"/></figure>
+<h2>8. Use the feature “ Join… ”:</h2>
+<h2>9. Select all the parts to be joined and validate:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p213_img4.png"/></figure>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p213_img6.png"/></figure>
+<p>Note: It is not necessary to hide parts.</p>
+
+
+</section>
+<section class="manual-page" id="page-214">
+<h2>10. Apply the material on the part joined:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p214_img8.png"/></figure>
+<h2>11. Declare the part joined as “MAIN_PART”:</h2>
+<h2>12. Open the part joined and create the SWOOD CAM program:</h2>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p214_img4.png"/></figure>
+<h2>13. When running the report, the result will display the link between the main part and the</h2>
+<p>children parts:</p>
+<figure><img alt="" loading="lazy" src="content/swood-design/images/p214_img6.png"/></figure>
+
+
+</section>
